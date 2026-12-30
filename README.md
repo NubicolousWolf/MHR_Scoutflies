@@ -1,3 +1,11 @@
+游戏版本：v16.0.2.0
+前置：REFramework
+安装方式：1.单独下载rise_scoutflies.lua，放到<MonsterHunterRise游戏根目录>\reframework\autorun\。没有此目录的话手动新建即可。
+或者2.单独下载RiseScoutflies-v1.2.zip，解压到游戏根目录。
+以下内容是Gemini Neon写的。
+
+---
+
 # Rise Scoutflies（《怪物猎人：崛起 曙光》导虫寻路 Mod）
 
 基于 Steam `v16.0.2.0` + REFramework `v1.5.9.1`（标准 Lua `5.4.3`）构建的 **3D 地形导虫引路 Mod**。
@@ -29,18 +37,26 @@ MHR_Scoutflies/
 - **废神社（`mapNo=1`）**：400 m 绕障路径，`1.0–7.0 ms`；
 - **熔岩洞（`mapNo=5`）**：地下 `y=3.5` → 地表 `y=79.1`，946 m 跨层走洞口路径一次通过（最坏 `63 ms`，正常移动 `0 ms` 原生调用）。
 
-## v1.0 功能特性
+## v1.2 功能特性（对照《世界》实机的星河密度与视觉重构）
 
 - **自动联动目标**：优先跟随右上角锁定怪物（`TargetCameraManager.GetTargetEnemy`）；未锁定时自动指向最近的任务目标怪（探索模式指最近大型怪）。
 - **零卡顿自适应重算**：路径缓存为纯 Lua 折线，每帧只做纯 Lua 投影推进；仅在目标大幅移动、偏离路线（翔虫抄近路/飞营地）、切目标或周期到期时重算。
-- **脱网与场景安全**：自动在村庄/切换地图/过场动画时停用并清理引用；翔虫腾空/大本营/怪物飞天潜地时优雅保持旧路径 `6s` 不报错不闪烁。
-- **近战/进战自动隐藏**：靠近目标（默认 `18 m`）或进战且距目标 `≤ 45 m` 时自动隐藏。
-- **导虫流光渲染**：前方 `35 m` Chaikin 平滑曲线导引带 + 36 只螺旋飞行带辉光与拖尾的萤火虫群，支持 3 套配色（经典绿 `MHW Green` / 古龙青 `Elder Cyan` / 琥珀金 `Golden Amber`）和紧凑距离高差 HUD。
+- **180 粒暖黄绿繁星光河（固定对象池，支持三档密度切换）**：
+  - 菜单提供 **轻量（28+80）/ 标准（40+140，默认）/ 高密度（48+200）** 一键切换；
+  - **40 只主虫**（6 近身 + 22 引导 + 12 领头，独立弹簧阻尼）+ **140 粒星尘/花粉**（96 路径星尘 + 32 领头星尘 + 12 脱落花粉，稳定在场循环，高速骑乘不断流）；
+  - 横截面 `1.2–1.6 m` 宽 × `0.7–1.1 m` 厚近似高斯分布，**75%+ 粒子集中在猎人与领头光核之间**；领头距离动态落在 `12–24 m`（遇更近显著拐角优先锚在拐角）。
+- **《世界》同款暖黄绿配色 + 三遍分层绘制**：
+  - 暖白黄炽芯 `#FFFFEE` + 柠檬黄绿中晕 `#D4FF40` + 荧光星尘 `#DCFF75` + 极淡外晕 `#80F020`，白昼沙地与树荫下均清晰可见；
+  - 严格按 **外晕/微丝 → 中晕/星尘 → 炽亮白黄芯** 三遍绘制，避免普通 Alpha 混合把核心压暗。
+- **近目标盘旋（`ARRIVAL`）与猎人中心红星惊散**：
+  - 默认关闭 `hide_near`：靠近未进战怪物（`≤ 10 m`）时导虫持续流到怪物身周盘旋（带高度差保护防跨层误吸）；
+  - 进战瞬间复用 48 个星尘槽位在**猎人腰胸周围 `0.5–1.2 m` 起爆、广角飞散至 `1.5–4 m`**（暖红橙 `#FF6644` + 白粉芯 `#FFD8CC`），`0.65 s` 内熄灭。
+- **配置平滑升级**：自动迁移至 `cfg_version = 3`；默认关闭硬实线和左上角文字 HUD，菜单仍保留全部开关。
 
 ## 使用说明
 
 已部署至：`F:\steam\steamapps\common\MonsterHunterRise\reframework\autorun\rise_scoutflies.lua`
 
 1. 无需重启游戏：按 **`Insert`** → **`ScriptRunner`** → **`Reset Scripts`**（或下次重启游戏自动加载）。
-2. 进入任意狩猎或探索任务即可自动出现导虫（按 **`Insert`** → **`Script Generated UI`** → **`Rise Scoutflies`** 调整长度、数量、速度、配色、HUD 位置、进战隐藏距离等，配置自动保存至 `reframework/data/rise_scoutflies_config.json`）。
+2. 进入任意狩猎或探索任务即可看到暖黄绿星河与前方领头光核；按 **`Insert`** → **`Script Generated UI`** → **`Rise Scoutflies`** 可切换密度档位（`Light / Standard / High`）、配色主题（`MHW Green` / `Elder Cyan` / `Golden Amber`）、或调整各项开关与参数，配置自动保存至 `reframework/data/rise_scoutflies_config.json`。
 3. 卸载方法：删除 `reframework/autorun/rise_scoutflies.lua`（及可选 `reframework/data/rise_scoutflies_config.json`）。

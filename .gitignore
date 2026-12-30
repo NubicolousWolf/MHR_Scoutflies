@@ -13,3 +13,6 @@ __pycache__/
 # OS clutter
 .DS_Store
 Thumbs.db
+
+# Local screenshots and recordings
+实机/
