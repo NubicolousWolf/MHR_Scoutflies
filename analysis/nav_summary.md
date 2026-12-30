@@ -1,0 +1,2123 @@
+# MHRise v16.0.2.0 Navigation TDB Summary
+
+- Scanned `250728` total types in `11.77s`
+- Raw `via.navigation.*` types found: `312` (kept `190` non-clutter in `nav_via_types.json`)
+- `snow.*` refs + helper types kept: `46` in `nav_snow_refs.json`
+
+## All Extracted `via.navigation.*` Type Names
+
+- `via.navigation.AIMap`
+- `via.navigation.AIMapAttributeResource`
+- `via.navigation.AIMapAttributeResourceHolder`
+- `via.navigation.AIMapAutoScan`
+- `via.navigation.AIMapAutoScan.AutoState`
+- `via.navigation.AIMapBaseResource`
+- `via.navigation.AIMapBaseResourceHolder`
+- `via.navigation.AIMapEffector`
+- `via.navigation.AIMapEffector.EdgeCreateType`
+- `via.navigation.AIMapEffector.EdgePrecisionType`
+- `via.navigation.AIMapEffector.EffectType`
+- `via.navigation.AIMapEffector.NeedUpdate`
+- `via.navigation.AIMapEffector.ShapeType`
+- `via.navigation.AIMapNavMeshResource`
+- `via.navigation.AIMapNavMeshResourceHolder`
+- `via.navigation.AIMapNavMeshSectionManagerResource`
+- `via.navigation.AIMapNavMeshSectionManagerResourceHolder`
+- `via.navigation.AIMapResource`
+- `via.navigation.AIMapResourceHolder`
+- `via.navigation.AIMapSection`
+- `via.navigation.AIMapToolHandle`
+- `via.navigation.AIMapVolumeSpaceResource`
+- `via.navigation.AIMapVolumeSpaceResourceHolder`
+- `via.navigation.AIMapVolumeSpaceSectionManagerResource`
+- `via.navigation.AIMapVolumeSpaceSectionManagerResourceHolder`
+- `via.navigation.AIMapWaypointResource`
+- `via.navigation.AIMapWaypointResourceHolder`
+- `via.navigation.AIMapWaypointSectionManagerResource`
+- `via.navigation.AIMapWaypointSectionManagerResourceHolder`
+- `via.navigation.AdjustPrio`
+- `via.navigation.AttributeInfo`
+- `via.navigation.AutoButton`
+- `via.navigation.AutoDirct`
+- `via.navigation.AutoLStick`
+- `via.navigation.AutoNavigation`
+- `via.navigation.AutoRound`
+- `via.navigation.AutoTest`
+- `via.navigation.CostValueType`
+- `via.navigation.DebugDrawAttribute`
+- `via.navigation.DrawHandle`
+- `via.navigation.DrawManagedPrimitiveHandle`
+- `via.navigation.DrawMapGraphHandle`
+- `via.navigation.DrawNavMeshHandle`
+- `via.navigation.DrawNavMeshTriangleHandle`
+- `via.navigation.DrawPrimitiveHandle`
+- `via.navigation.DrawSimpleShapeHandle`
+- `via.navigation.DrawTrianglesHandle`
+- `via.navigation.EffectorAttributeInfo`
+- `via.navigation.ExtraLinkBoundaryBoxHandle`
+- `via.navigation.ExtraLinkBoundaryFreeHandle`
+- `via.navigation.ExtraLinkBoundaryHandle`
+- `via.navigation.FailReport`
+- `via.navigation.FailReport.FailAttribute`
+- `via.navigation.FailReport.FailLevel`
+- `via.navigation.FilterInfo`
+- `via.navigation.FilterInfo.FilterType`
+- `via.navigation.FilterInfo.TraceDestination`
+- `via.navigation.FilterSet`
+- `via.navigation.FilterSetHandle`
+- `via.navigation.FilterTarget`
+- `via.navigation.GraphDrawMode`
+- `via.navigation.ManagedColorList`
+- `via.navigation.ManagedPrimitiveAABB`
+- `via.navigation.ManagedPrimitiveAABB2`
+- `via.navigation.ManagedPrimitiveHandle`
+- `via.navigation.ManagedPrimitiveIndexedTriangle`
+- `via.navigation.ManagedPrimitiveLinkArrow`
+- `via.navigation.ManagedPrimitiveLinkPrimArrow`
+- `via.navigation.ManagedPrimitiveMeshTile`
+- `via.navigation.ManagedPrimitiveSphere`
+- `via.navigation.MapAttributeHandle`
+- `via.navigation.MapBoundaryFreeHandle`
+- `via.navigation.MapBoundaryShapeHandle`
+- `via.navigation.MapHandle`
+- `via.navigation.MapHandleBase`
+- `via.navigation.Navigation`
+- `via.navigation.Navigation.AdjustPositionType`
+- `via.navigation.Navigation.DetectBaseType`
+- `via.navigation.Navigation.LegacySetting`
+- `via.navigation.Navigation.NoMapAction`
+- `via.navigation.Navigation.NoNodeSearch`
+- `via.navigation.Navigation.OnFindingNavigationVectorType`
+- `via.navigation.Navigation.State`
+- `via.navigation.Navigation.StopType`
+- `via.navigation.Navigation.TraceLineOptimizeTiming`
+- `via.navigation.NavigationDelegateHandle`
+- `via.navigation.NavigationEntry`
+- `via.navigation.NavigationFilterSettingResource`
+- `via.navigation.NavigationFilterSettingResourceHolder`
+- `via.navigation.NavigationInfo`
+- `via.navigation.NavigationManager`
+- `via.navigation.NavigationObstacle`
+- `via.navigation.NavigationObstacle.ObstacleRegion`
+- `via.navigation.NavigationSurface`
+- `via.navigation.NavigationSurface.LineAdjustSideType`
+- `via.navigation.NavigationSurface.PortalOffsetDirectionType`
+- `via.navigation.NavigationSurface.PortalOffsetSizeType`
+- `via.navigation.NavigationSurface.UnderSearchSettingType`
+- `via.navigation.NavigationVolumeSpace`
+- `via.navigation.NavigationVolumeSpace.ShapeType`
+- `via.navigation.NavigationWaypoint`
+- `via.navigation.NavigationWaypoint.EndNodeUsage`
+- `via.navigation.NavigationWaypoint.RegionShapeType`
+- `via.navigation.NavigationWaypoint.SearchRegion`
+- `via.navigation.NavigationWaypoint.TraceTarget`
+- `via.navigation.NodeFilterInfo`
+- `via.navigation.NodeFilterInfo.FilterType`
+- `via.navigation.NodePickPriority`
+- `via.navigation.NodeQueryInfo`
+- `via.navigation.NodeQueryInfo.RegionType`
+- `via.navigation.ObstacleAttributeInfo`
+- `via.navigation.ObstacleFilterInfo`
+- `via.navigation.ObstacleFilterInfo.FilterType`
+- `via.navigation.ObstacleFilterSet`
+- `via.navigation.PathObjectOperatorType`
+- `via.navigation.PathQueryInfo`
+- `via.navigation.PathQueryReport`
+- `via.navigation.PickableObb`
+- `via.navigation.PickablePosition`
+- `via.navigation.PrimitiveAABB2`
+- `via.navigation.PrimitiveHandle`
+- `via.navigation.PrimitiveHandleType`
+- `via.navigation.PrimitiveIndexedPolygon`
+- `via.navigation.PrimitiveIndexedTriangle`
+- `via.navigation.PrimitiveLinkPrimArrow`
+- `via.navigation.PrimitiveOBB`
+- `via.navigation.PrimitivePosBasedLinkPrimArrow`
+- `via.navigation.PrimitiveSphere`
+- `via.navigation.QueryObject`
+- `via.navigation.QueryPathSurface`
+- `via.navigation.QueryPathVolumeSpace`
+- `via.navigation.ReciprocalActionAgent`
+- `via.navigation.RelationMapInfo`
+- `via.navigation.RelationMapInfo.Attribute`
+- `via.navigation.RelationMapInfo.Operation`
+- `via.navigation.SectionManagerHandle`
+- `via.navigation.UpdateTiming`
+- `via.navigation.WarningStatus`
+- `via.navigation.WarningType`
+- `via.navigation.WaypointShapeHandle`
+- `via.navigation.map.ContentGroupMapAABB`
+- `via.navigation.map.ContentGroupMapBoundary`
+- `via.navigation.map.ContentGroupMapPoint`
+- `via.navigation.map.ContentGroupPolygon`
+- `via.navigation.map.ContentGroupTriangle`
+- `via.navigation.map.ContentGroupWall`
+- `via.navigation.map.ContentMapAABB`
+- `via.navigation.map.ContentMapBoundary`
+- `via.navigation.map.ContentMapPoint`
+- `via.navigation.map.ContentPolygon`
+- `via.navigation.map.ContentTriangle`
+- `via.navigation.map.ContentWall`
+- `via.navigation.map.ExtendGraph`
+- `via.navigation.map.ExtendGraph.Bank`
+- `via.navigation.map.InteractionShape`
+- `via.navigation.map.InteractionShapeAABB`
+- `via.navigation.map.InteractionShapeBase`
+- `via.navigation.map.InteractionShapeColliderBoundary`
+- `via.navigation.map.InteractionShapeMeshOutline`
+- `via.navigation.map.InteractionShapeOBB`
+- `via.navigation.map.InteractionShapeSphere`
+- `via.navigation.map.LinkArray`
+- `via.navigation.map.LinkInfo`
+- `via.navigation.map.LinkInfoList`
+- `via.navigation.map.ManagedIndexedLink`
+- `via.navigation.map.ManagedIndexedPolygon`
+- `via.navigation.map.ManagedIndexedTriangle`
+- `via.navigation.map.MapType`
+- `via.navigation.map.NodeArray`
+- `via.navigation.map.NodeCollectShape`
+- `via.navigation.map.NodeCollectShapeOBB`
+- `via.navigation.map.NodeCollectShapeSphere`
+- `via.navigation.map.NodeContent`
+- `via.navigation.map.NodeContentGroupBase`
+- `via.navigation.map.NodeInfo`
+- `via.navigation.map.NodeInfoList`
+- `via.navigation.map.NodeLinkInfoTupple`
+- `via.navigation.map.NodeShapeType`
+- `via.navigation.map.NodeUserData`
+- `via.navigation.map.NodeVertices`
+- `via.navigation.map.PathInfo`
+- `via.navigation.map.PathInfo.DistanceType`
+- `via.navigation.map.PathInfo.PathObjectAttribute`
+- `via.navigation.map.PathInfo.PathPointInfo`
+- `via.navigation.map.PathInfo.WallOverInfo`
+- `via.navigation.map.PathInfo.WallOverType`
+- `via.navigation.map.SectionType`
+- `via.navigation.map.SegmentLayer`
+- `via.navigation.map.VerticesMatrixType`
+- `via.navigation.map.node_content_group`
+
+## All Extracted `snow.*` / Helper Type Names
+
+- `snow.QuestManager`
+- `snow.QuestMapManager`
+- `snow.TrialNaviSignData`
+- `snow.TrialNaviSignToTargetMonster`
+- `snow.TrialNaviSignToTargetMonster.NaviCalcResult`
+- `snow.TrialNaviSignToTargetMonster.NaviDisplayCondition`
+- `snow.TrialNaviSignToTargetMonster.NaviSignEffect`
+- `snow.enemy.EnemyCharacterBase`
+- `snow.enemy.EnemyManager`
+- `snow.enemy.EnemyNaviFilterSetting.NaviMeshParam`
+- `snow.enemy.EnemyNaviFilterSetting.SnowNaviFilterInfo`
+- `snow.enemy.EnemyNaviParam.SnowNavigationInfo`
+- `snow.enemy.EnemyNaviParam.SnowNodeInfo`
+- `snow.enemy.EnemyNaviParam.SnowPathInfo`
+- `snow.enemy.EnemyNaviParam.SnowWallOverInfo`
+- `snow.envCreature.Ec024`
+- `snow.envCreature.EcSkillNaviNodeUserData`
+- `snow.envCreature.EnvironmentCreatureSkill`
+- `snow.npc.NpcWalkOneWay`
+- `snow.npc.NpcWalkSimple`
+- `snow.npc.navigation.Nid035Navigation`
+- `snow.npc.navigation.NpcDojoOtomoNavigation`
+- `snow.npc.navigation.NpcNavigation`
+- `snow.npc.otomo.NpcWelcomeOtomoNavigation`
+- `snow.otomo.OtomoBase`
+- `snow.otomo.OtomoManager`
+- `snow.otomo.OtomoQuestAirou`
+- `snow.player.AbstractPlayerAIControl`
+- `snow.player.PlayerAIControl`
+- `snow.player.PlayerAIControlNavi`
+- `snow.player.PlayerBase`
+- `snow.player.PlayerManager`
+- `snow.player.PlayerQuestBase`
+- `snow.stage.Fg027StateMachine`
+- `snow.stage.StageManager`
+- `snow.stage.StageObjectStateController.TargetObject`
+- `snow.stage.pop.WireLongJumpUnlock`
+- `snow.stage.props.TentVisualController`
+- `via.Component`
+- `via.GameObject`
+- `via.Scene`
+- `via.SceneManager`
+- `via.Transform`
+- `via.physics.CastRayQuery`
+- `via.physics.CastRayResult`
+- `via.physics.System`
+
+## Key `via.navigation.*` Signatures
+
+### `via.navigation.AIMap`
+- Parent: `via.Component`
+- Chain: `via.Object -> System.Object -> via.Component -> via.navigation.AIMap`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor | ManagedVTable`
+- Fields (1):
+  - `MapListSize: System.UInt32` (FamANDAssem | Family | Static | Literal)
+- Methods (24/24 shown):
+  - `.ctor() -> System.Void`
+  - `findMapHandle() -> via.navigation.MapHandle [native]`
+  - `findMapHandle(via.navigation.map.MapType type) -> via.navigation.MapHandle [native]`
+  - `findMapHandle(System.String name) -> via.navigation.MapHandle [native]`
+  - `findMapHandleBase() -> via.navigation.MapHandleBase [native]`
+  - `findMapHandleBase(via.navigation.map.MapType type) -> via.navigation.MapHandleBase [native]`
+  - `findMapHandleBase(System.String name) -> via.navigation.MapHandleBase [native]`
+  - `findMapHandleBaseByFlag(System.UInt32 map_flag) -> via.navigation.MapHandleBase [native]`
+  - `findMapHandleByFlag(via.navigation.map.MapType type) -> via.navigation.MapHandle [native]`
+  - `getManagers(System.UInt32 index) -> via.navigation.SectionManagerHandle [native]`
+  - `getManagersCount() -> System.UInt32 [native]`
+  - `getMaps(System.UInt32 index) -> via.navigation.MapHandle [native]`
+  - `getMapsCount() -> System.UInt32 [native]`
+  - `get_Managers() -> via.navigation.AIMap.WrappedArrayContainer_Managers`
+  - `get_Maps() -> via.navigation.AIMap.WrappedArrayContainer_Maps`
+  - `get_SectionMatrixType() -> via.navigation.map.VerticesMatrixType [native]`
+  - `hasLoadingMap(System.UInt32 map_flag) -> System.Boolean [native]`
+  - `loaded() -> System.Void [native, virtual]`
+  - `setManagers(System.UInt32 index, via.navigation.SectionManagerHandle map_ptr) -> System.Void [native]`
+  - `setManagersCount(System.UInt32 sz) -> System.Void [native]`
+  - `setMaps(System.UInt32 index, via.navigation.MapHandle map_ptr) -> System.Void [native]`
+  - `setMapsCount(System.UInt32 sz) -> System.Void [native]`
+  - `set_SectionMatrixType(via.navigation.map.VerticesMatrixType value) -> System.Void [native]`
+  - `unloaded() -> System.Void [native, virtual]`
+
+### `via.navigation.AIMapSection`
+- Parent: `via.Component`
+- Chain: `via.Object -> System.Object -> via.Component -> via.navigation.AIMapSection`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor`
+- Fields (1):
+  - `MapListSize: System.UInt32` (FamANDAssem | Family | Static | Literal)
+- Methods (9/9 shown):
+  - `.ctor() -> System.Void`
+  - `getMaps(System.UInt32 index) -> via.navigation.MapHandle [native]`
+  - `getMapsCount() -> System.UInt32 [native]`
+  - `get_Maps() -> via.navigation.AIMapSection.WrappedArrayContainer_Maps`
+  - `setMaps(System.UInt32 index, via.navigation.MapHandle map_ptr) -> System.Void [native]`
+  - `setMapsCount(System.UInt32 sz) -> System.Void [native]`
+  - `unloaded() -> System.Void [native, virtual]`
+  - `update(via.Scene scenePtr) -> System.Void [native]`
+  - `updateResource(via.Scene scenePtr) -> System.Void [native]`
+
+### `via.navigation.MapHandle`
+- Parent: `via.navigation.MapHandleBase`
+- Chain: `via.Object -> System.Object -> via.navigation.MapHandleBase -> via.navigation.MapHandle`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor | ManagedVTable`
+- Methods (3/3 shown):
+  - `.ctor() -> System.Void`
+  - `get_Resource() -> via.navigation.AIMapBaseResourceHolder [native]`
+  - `set_Resource(via.navigation.AIMapBaseResourceHolder value) -> System.Void [native]`
+
+### `via.navigation.MapHandleBase`
+- Parent: `System.Object`
+- Chain: `via.Object -> System.Object -> via.navigation.MapHandleBase`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor`
+- Methods (96/96 shown):
+  - `.ctor() -> System.Void`
+  - `checkOutOfMap(via.navigation.NodeQueryInfo query_info) -> System.Boolean [native]`
+  - `getRelationMaps(System.UInt32 index) -> via.navigation.RelationMapInfo [native]`
+  - `getRelationMapsCount() -> System.UInt32 [native]`
+  - `get_Boundary() -> via.AABB [native]`
+  - `get_CreationID() -> System.Guid [native]`
+  - `get_DebugID() -> System.UInt32 [native]`
+  - `get_DisableDrawBoundaryNode() -> System.Boolean [native]`
+  - `get_DisableDrawTriangleNode() -> System.Boolean [native]`
+  - `get_DisableDrawWallNode() -> System.Boolean [native]`
+  - `get_DisplayName() -> System.String [native]`
+  - `get_DrawAttribute() -> System.UInt64 [native]`
+  - `get_DrawLower() -> System.Boolean [native]`
+  - `get_DrawLowerID() -> System.Boolean [native]`
+  - `get_DrawLowerLink() -> System.Boolean [native]`
+  - `get_DrawRemoveNode() -> System.Boolean [native]`
+  - `get_DrawToolIgnoreZTest() -> System.Boolean [native]`
+  - `get_DrawToolLower() -> System.Boolean [native]`
+  - `get_DrawToolLowerContour() -> System.Boolean [native]`
+  - `get_DrawToolLowerContourOnly() -> System.Boolean [native]`
+  - `get_DrawToolLowerID() -> System.Boolean [native]`
+  - `get_DrawToolLowerLink() -> System.Boolean [native]`
+  - `get_DrawToolUpper() -> System.Boolean [native]`
+  - `get_DrawToolUpperContour() -> System.Boolean [native]`
+  - `get_DrawToolUpperContourOnly() -> System.Boolean [native]`
+  - `get_DrawToolUpperID() -> System.Boolean [native]`
+  - `get_DrawToolUpperLink() -> System.Boolean [native]`
+  - `get_DrawToolWithBoundary() -> System.Boolean [native]`
+  - `get_DrawUpper() -> System.Boolean [native]`
+  - `get_DrawUpperID() -> System.Boolean [native]`
+  - `get_DrawUpperLink() -> System.Boolean [native]`
+  - `get_DrawWallNodeNormal() -> System.Boolean [native]`
+  - `get_DrawWithBoundary() -> System.Boolean [native]`
+  - `get_EnableDrawAttributeFilter() -> System.Boolean [native]`
+  - `get_IgnoreZTest() -> System.Boolean [native]`
+  - `get_ManagerID() -> System.Guid [native]`
+  - `get_MapName() -> System.String [native]`
+  - `get_MapType() -> via.navigation.map.MapType [native]`
+  - `get_RelationMaps() -> via.navigation.MapHandleBase.WrappedArrayContainer_RelationMaps`
+  - `get_SectionID() -> System.UInt32 [native]`
+  - `get_SectionType() -> via.navigation.map.SectionType [native]`
+  - `get_ToolWallLinkColor() -> via.Color [native]`
+  - `loaded() -> System.Void [native]`
+  - `queryAttributeBitNo(System.String name) -> System.Int32 [native]`
+  - `queryAttributeName(System.Int32 bitNo) -> System.String [native]`
+  - `queryClosestNode(via.vec3 pos) -> via.navigation.map.NodeInfo [native]`
+  - `queryClosestNode(via.vec3 pos, via.navigation.NodeQueryInfo query_info) -> via.navigation.map.NodeInfo [native]`
+  - `queryNode() -> via.navigation.map.NodeInfoList [native]`
+  - `queryNode(via.navigation.NodeQueryInfo query_info) -> via.navigation.map.NodeInfoList [native]`
+  - `setRelationMaps(System.UInt32 index, via.navigation.RelationMapInfo info_ptr) -> System.Void [native]`
+  - `setRelationMapsCount(System.UInt32 sz) -> System.Void [native]`
+  - `set_DebugID(System.UInt32 value) -> System.Void [native]`
+  - `set_DisableDrawBoundaryNode(System.Boolean value) -> System.Void [native]`
+  - `set_DisableDrawTriangleNode(System.Boolean value) -> System.Void [native]`
+  - `set_DisableDrawWallNode(System.Boolean value) -> System.Void [native]`
+  - `set_DrawAttribute(System.UInt64 value) -> System.Void [native]`
+  - `set_DrawLower(System.Boolean value) -> System.Void [native]`
+  - `set_DrawLowerID(System.Boolean value) -> System.Void [native]`
+  - `set_DrawLowerLink(System.Boolean value) -> System.Void [native]`
+  - `set_DrawRemoveNode(System.Boolean value) -> System.Void [native]`
+  - `set_DrawToolIgnoreZTest(System.Boolean value) -> System.Void [native]`
+  - `set_DrawToolLower(System.Boolean value) -> System.Void [native]`
+  - `set_DrawToolLowerContour(System.Boolean value) -> System.Void [native]`
+  - `set_DrawToolLowerContourOnly(System.Boolean value) -> System.Void [native]`
+  - `set_DrawToolLowerID(System.Boolean value) -> System.Void [native]`
+  - `set_DrawToolLowerLink(System.Boolean value) -> System.Void [native]`
+  - `set_DrawToolUpper(System.Boolean value) -> System.Void [native]`
+  - `set_DrawToolUpperContour(System.Boolean value) -> System.Void [native]`
+  - `set_DrawToolUpperContourOnly(System.Boolean value) -> System.Void [native]`
+  - `set_DrawToolUpperID(System.Boolean value) -> System.Void [native]`
+  - `set_DrawToolUpperLink(System.Boolean value) -> System.Void [native]`
+  - `set_DrawToolWithBoundary(System.Boolean value) -> System.Void [native]`
+  - `set_DrawUpper(System.Boolean value) -> System.Void [native]`
+  - `set_DrawUpperID(System.Boolean value) -> System.Void [native]`
+  - `set_DrawUpperLink(System.Boolean value) -> System.Void [native]`
+  - `set_DrawWallNodeNormal(System.Boolean value) -> System.Void [native]`
+  - `set_DrawWithBoundary(System.Boolean value) -> System.Void [native]`
+  - `set_EnableDrawAttributeFilter(System.Boolean value) -> System.Void [native]`
+  - `set_IgnoreZTest(System.Boolean value) -> System.Void [native]`
+  - `set_ToolWallLinkColor(via.Color value) -> System.Void [native]`
+  - ... (+16 more in JSON)
+
+### `via.navigation.SectionManagerHandle`
+- Parent: `via.navigation.MapHandleBase`
+- Chain: `via.Object -> System.Object -> via.navigation.MapHandleBase -> via.navigation.SectionManagerHandle`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor`
+- Methods (3/3 shown):
+  - `.ctor() -> System.Void`
+  - `get_Resource() -> via.navigation.AIMapBaseResourceHolder [native]`
+  - `set_Resource(via.navigation.AIMapBaseResourceHolder value) -> System.Void [native]`
+
+### `via.navigation.Navigation`
+- Parent: `via.Component`
+- Chain: `via.Object -> System.Object -> via.Component -> via.navigation.Navigation`
+- Flags: `Public | Abstract | BeforeFieldInit | NativeType | NativeCtor`
+- Fields (3):
+  - `LegacySettingBitNum: System.UInt32` (FamANDAssem | Family | Static | Literal)
+  - `NavigationPathCacheSize: System.UInt32` (FamANDAssem | Family | Static | Literal)
+  - `QueryPathCacheSize: System.UInt32` (FamANDAssem | Family | Static | Literal)
+- Methods (141/141 shown):
+  - `.ctor() -> System.Void`
+  - `adjust() -> System.Void [native]`
+  - `adjust(via.navigation.AdjustPrio adjust_prio) -> System.Void [native]`
+  - `adjust(via.vec3 pos) -> System.Void [native]`
+  - `adjust(via.vec3 pos, via.navigation.AdjustPrio adjust_prio) -> System.Void [native]`
+  - `clearAvoidNodes() -> System.Void [native]`
+  - `clearFilterGroups() -> System.Void [native]`
+  - `clearFilters() -> System.Void [native]`
+  - `costUnitWeight() -> System.Single [native]`
+  - `getFilterGroups(System.UInt32 index) -> via.navigation.FilterSet [native]`
+  - `getFilterGroupsCount() -> System.UInt32 [native]`
+  - `getFilters(System.UInt32 index) -> via.navigation.FilterInfo [native]`
+  - `getFiltersCount() -> System.UInt32 [native]`
+  - `getNoMapAction() -> via.navigation.Navigation.NoMapAction [native]`
+  - `getObstacleFilterGroups(System.UInt32 index) -> via.navigation.ObstacleFilterSet [native]`
+  - `getObstacleFilterGroupsCount() -> System.UInt32 [native]`
+  - `getState() -> via.navigation.Navigation.State [native]`
+  - `get_AgentOffsetPosition() -> via.vec3 [native]`
+  - `get_ApplySmoothing() -> System.Boolean [native]`
+  - `get_CheckAroundTargetBack() -> System.Boolean [native]`
+  - `get_Completed() -> System.Boolean [native]`
+  - `get_CostValueType() -> via.navigation.CostValueType [native]`
+  - `get_DelegateHandle() -> via.navigation.NavigationDelegateHandle [native]`
+  - `get_Draw() -> System.Boolean [native]`
+  - `get_EnableAutoFollow() -> System.Boolean [native]`
+  - `get_EnableAutoModify() -> System.Boolean [native]`
+  - `get_EnableCheckOnPath() -> System.Boolean [native]`
+  - `get_EnableRecalcNodeDeformed() -> System.Boolean [native]`
+  - `get_EnableRecalcPathOut() -> System.Boolean [native]`
+  - `get_EnabledAgentOffsetPosition() -> System.Boolean [native]`
+  - `get_EnabledObstacleAvoidance() -> System.Boolean [native]`
+  - `get_EndNodeSearchRange() -> System.Single [native]`
+  - `get_FilterGroups() -> via.navigation.Navigation.WrappedArrayContainer_FilterGroups`
+  - `get_Filters() -> via.navigation.Navigation.WrappedArrayContainer_Filters`
+  - `get_FindTimeLimit() -> System.UInt32 [native]`
+  - `get_IsObstacle() -> System.Boolean [native]`
+  - `get_MapName() -> System.String [native]`
+  - `get_NavigationFilterGroup() -> System.UInt32 [native]`
+  - `get_NavigationFilterTarget() -> via.navigation.FilterTarget [native]`
+  - `get_NavigationObstacleFilterGroup() -> System.UInt32 [native]`
+  - `get_NoEndNodeSearch() -> via.navigation.Navigation.NoNodeSearch [native]`
+  - `get_NoStartNodeSearch() -> via.navigation.Navigation.NoNodeSearch [native]`
+  - `get_ObstacleAvoidanceMaxAccel() -> System.Single [native]`
+  - `get_ObstacleAvoidanceMinAccel() -> System.Single [native]`
+  - `get_ObstacleAvoidanceRange() -> System.Single [native]`
+  - `get_ObstacleFilterGroups() -> via.navigation.Navigation.WrappedArrayContainer_ObstacleFilterGroups`
+  - `get_OnFindingNavigationType() -> via.navigation.Navigation.OnFindingNavigationVectorType [native]`
+  - `get_OnPath() -> System.Boolean [native]`
+  - `get_OutputObstacleAvoidanceInfo() -> System.Boolean [native]`
+  - `get_OutputPathfindFailedWarning() -> System.Boolean [native]`
+  - `get_OutputQueryNodeWarning() -> System.Boolean [native]`
+  - `get_PathfindInterruptDist() -> System.Single [native]`
+  - `get_PortalThroughSizeRatio() -> System.Single [native]`
+  - `get_PossibleNearComplete() -> System.Boolean [native]`
+  - `get_RequestedAdjust() -> System.Boolean [native]`
+  - `get_RequestedRecalc() -> System.Boolean [native]`
+  - `get_Speed() -> System.Single [native]`
+  - `get_StartNodeSearchRange() -> System.Single [native]`
+  - `get_TargetGameObject() -> via.GameObject [native]`
+  - `get_TargetObject() -> via.GameObjectRef [native]`
+  - `get_TargetOutOfMesh() -> System.Boolean [native]`
+  - `get_TargetPos() -> via.vec3 [native]`
+  - `get_TryPossibleNearNavigation() -> System.Boolean [native]`
+  - `get_UpdateTiming() -> via.navigation.UpdateTiming [native]`
+  - `get_UseFindTimeLimit() -> System.Boolean [native]`
+  - `get_UseNavigationPathCache() -> System.Boolean [native]`
+  - `get_UseQueryPathCache() -> System.Boolean [native]`
+  - `hasValidMap() -> System.Boolean [native]`
+  - `loaded() -> System.Void [native, virtual]`
+  - `queryCurrentNode() -> via.navigation.map.NodeInfo [native]`
+  - `queryNextLink() -> via.navigation.map.LinkInfo [native]`
+  - `queryNextLink(via.navigation.map.NodeInfo node) -> via.navigation.map.LinkInfo [native]`
+  - `queryNextNode(via.navigation.map.LinkInfo link) -> via.navigation.map.NodeInfo [native]`
+  - `queryNextNode(via.navigation.map.NodeInfo node) -> via.navigation.map.NodeInfo [native]`
+  - `setAvoidNode(System.UInt32 index, System.UInt32 id) -> System.Void [native]`
+  - `setAvoidNodes(System.Collections.Generic.List`1<System.UInt32> nodes) -> System.Void`
+  - `setAvoidNodesCount(System.UInt32 sz) -> System.Void [native]`
+  - `setFilter(System.String name, via.navigation.FilterInfo.FilterType type) -> System.Void [native]`
+  - `setFilter(System.Int32 bitNo, via.navigation.FilterInfo.FilterType type) -> System.Void [native]`
+  - `setFilter(System.String name, via.navigation.FilterInfo.FilterType type, System.Single cost) -> System.Void [native]`
+  - ... (+61 more in JSON)
+
+### `via.navigation.NavigationSurface`
+- Parent: `via.navigation.Navigation`
+- Chain: `via.Object -> System.Object -> via.Component -> via.navigation.Navigation -> via.navigation.NavigationSurface`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor`
+- Fields (1):
+  - `PreStringPullingDivisionCount: System.Int32` (FamANDAssem | Family | Static | Literal)
+- Methods (79/79 shown):
+  - `.ctor() -> System.Void`
+  - `get_AgentDetectHeight() -> System.Single [native]`
+  - `get_AgentDetectRad() -> System.Single [native]`
+  - `get_AgentHeight() -> System.Single [native]`
+  - `get_AgentRad() -> System.Single [native]`
+  - `get_AroundVerticalEdgeNotifyDelegate() -> bool__via_navigation_map_NodeInfo____via_navigation_map_NodeInfo___ [native]`
+  - `get_AvoidSideSmallNode() -> System.Boolean [native]`
+  - `get_CheckStuckRadRatio() -> System.Single [native]`
+  - `get_CheckWallNodeStuck() -> System.Boolean [native]`
+  - `get_CornerCloseRad() -> System.Single [native]`
+  - `get_CullingBack() -> System.Boolean [native]`
+  - `get_DetectAccuracy() -> System.Single [native]`
+  - `get_DetectBase() -> via.navigation.Navigation.DetectBaseType [native]`
+  - `get_DisableUseWallSameLevel() -> System.Boolean [native]`
+  - `get_EndNodePickPriority() -> via.navigation.NodePickPriority [native]`
+  - `get_GroundBase() -> System.Boolean [native]`
+  - `get_IgnoreAgentRotation() -> System.Boolean [native]`
+  - `get_IgnoreTargetRotation() -> System.Boolean [native]`
+  - `get_LineAdjustSide() -> via.navigation.NavigationSurface.LineAdjustSideType [native]`
+  - `get_LineOptimizeTiming() -> via.navigation.Navigation.TraceLineOptimizeTiming [native]`
+  - `get_NotifyAroundVerticalEdge() -> System.Boolean [native]`
+  - `get_NotifyVerticalEdgeDistance() -> System.Single [native]`
+  - `get_ObstacleAvoidanceExtendRad() -> System.Single [native]`
+  - `get_PathOptimizeContourRadWeight() -> System.Single [native]`
+  - `get_PortalOffset() -> System.Single [native]`
+  - `get_PortalOffsetDirectionSetting() -> via.navigation.NavigationSurface.PortalOffsetDirectionType [native]`
+  - `get_PortalOffsetSizeSetting() -> via.navigation.NavigationSurface.PortalOffsetSizeType [native]`
+  - `get_StartNodePickPriority() -> via.navigation.NodePickPriority [native]`
+  - `get_UnderSearchLength() -> System.Single [native]`
+  - `get_UseAgentDetectHeight() -> System.Boolean [native]`
+  - `get_UseCustomCornerCloseRad() -> System.Boolean [native]`
+  - `get_UseDetectAccuracy() -> System.Boolean [native]`
+  - `queryPath(via.vec3 start_pos, via.vec3 end_pos, void__via_navigation_PathQueryReport___ result, System.Boolean is_async) -> System.Void [native]`
+  - `queryPath(via.vec3 start_pos, via.vec3 end_pos, void__via_navigation_PathQueryReport___ result, System.Single interrupt_dist, System.Boolean is_async) -> System.Void [native]`
+  - `queryPath(via.vec3 start_pos, via.vec3 end_pos, void__via_navigation_PathQueryReport___ result, via.navigation.PathQueryInfo info_ptr, System.Boolean is_async) -> System.Void [native]`
+  - `queryPath(via.vec3 start_pos, via.navigation.NodePickPriority start_node_prio, via.vec3 end_pos, via.navigation.NodePickPriority end_node_prio, void__via_navigation_PathQueryReport___ result, System.Boolean is_async) -> System.Void [native]`
+  - `queryPath(via.vec3 start_pos, via.navigation.NodePickPriority start_node_prio, via.vec3 end_pos, via.navigation.NodePickPriority end_node_prio, void__via_navigation_PathQueryReport___ result, System.Single interrupt_dist, System.Boolean is_async) -> System.Void [native]`
+  - `queryPath(via.vec3 start_pos, via.navigation.NodePickPriority start_node_prio, via.vec3 end_pos, via.navigation.NodePickPriority end_node_prio, void__via_navigation_PathQueryReport___ result, via.navigation.PathQueryInfo info_ptr, System.Boolean is_async) -> System.Void [native]`
+  - `queryPathSync(via.vec3 start_pos, via.vec3 end_pos, via.navigation.PathQueryReport report) -> System.Boolean [native]`
+  - `queryPathSync(via.vec3 start_pos, via.vec3 end_pos, via.navigation.PathQueryReport report, via.navigation.PathQueryInfo info_ptr) -> System.Boolean [native]`
+  - `queryPathSync(via.vec3 start_pos, via.vec3 end_pos, via.navigation.PathQueryReport report, System.Single interrupt_dist) -> System.Boolean [native]`
+  - `queryPathSync(via.vec3 start_pos, via.navigation.NodePickPriority start_node_prio, via.vec3 end_pos, via.navigation.NodePickPriority end_node_prio, via.navigation.PathQueryReport report) -> System.Boolean [native]`
+  - `queryPathSync(via.vec3 start_pos, via.navigation.NodePickPriority start_node_prio, via.vec3 end_pos, via.navigation.NodePickPriority end_node_prio, via.navigation.PathQueryReport report, via.navigation.PathQueryInfo info_ptr) -> System.Boolean [native]`
+  - `queryPathSync(via.vec3 start_pos, via.navigation.NodePickPriority start_node_prio, via.vec3 end_pos, via.navigation.NodePickPriority end_node_prio, via.navigation.PathQueryReport report, System.Single interrupt_dist) -> System.Boolean [native]`
+  - `setEndUnderSearchLength(System.Single l) -> System.Void [native]`
+  - `setStartUnderSearchLength(System.Single l) -> System.Void [native]`
+  - `setUnderSearchSettingType(via.navigation.NavigationSurface.UnderSearchSettingType t) -> System.Void [native]`
+  - `set_AgentDetectHeight(System.Single value) -> System.Void [native]`
+  - `set_AgentDetectRad(System.Single value) -> System.Void [native]`
+  - `set_AgentHeight(System.Single value) -> System.Void [native]`
+  - `set_AgentRad(System.Single value) -> System.Void [native]`
+  - `set_AroundVerticalEdgeNotifyDelegate(bool__via_navigation_map_NodeInfo____via_navigation_map_NodeInfo___ value) -> System.Void [native]`
+  - `set_AvoidSideSmallNode(System.Boolean value) -> System.Void [native]`
+  - `set_CheckStuckRadRatio(System.Single value) -> System.Void [native]`
+  - `set_CheckWallNodeStuck(System.Boolean value) -> System.Void [native]`
+  - `set_CornerCloseRad(System.Single value) -> System.Void [native]`
+  - `set_CullingBack(System.Boolean value) -> System.Void [native]`
+  - `set_DetectAccuracy(System.Single value) -> System.Void [native]`
+  - `set_DetectBase(via.navigation.Navigation.DetectBaseType value) -> System.Void [native]`
+  - `set_DisableUseWallSameLevel(System.Boolean value) -> System.Void [native]`
+  - `set_EndNodePickPriority(via.navigation.NodePickPriority value) -> System.Void [native]`
+  - `set_GroundBase(System.Boolean value) -> System.Void [native]`
+  - `set_IgnoreAgentRotation(System.Boolean value) -> System.Void [native]`
+  - `set_IgnoreTargetRotation(System.Boolean value) -> System.Void [native]`
+  - `set_LineAdjustSide(via.navigation.NavigationSurface.LineAdjustSideType value) -> System.Void [native]`
+  - `set_LineOptimizeTiming(via.navigation.Navigation.TraceLineOptimizeTiming value) -> System.Void [native]`
+  - `set_NotifyAroundVerticalEdge(System.Boolean value) -> System.Void [native]`
+  - `set_NotifyVerticalEdgeDistance(System.Single value) -> System.Void [native]`
+  - `set_ObstacleAvoidanceExtendRad(System.Single value) -> System.Void [native]`
+  - `set_PathOptimizeContourRadWeight(System.Single value) -> System.Void [native]`
+  - `set_PortalOffset(System.Single value) -> System.Void [native]`
+  - `set_PortalOffsetDirectionSetting(via.navigation.NavigationSurface.PortalOffsetDirectionType value) -> System.Void [native]`
+  - `set_PortalOffsetSizeSetting(via.navigation.NavigationSurface.PortalOffsetSizeType value) -> System.Void [native]`
+  - `set_StartNodePickPriority(via.navigation.NodePickPriority value) -> System.Void [native]`
+  - `set_UnderSearchLength(System.Single value) -> System.Void [native]`
+  - `set_UseAgentDetectHeight(System.Boolean value) -> System.Void [native]`
+  - `set_UseCustomCornerCloseRad(System.Boolean value) -> System.Void [native]`
+  - `set_UseDetectAccuracy(System.Boolean value) -> System.Void [native]`
+  - `unloaded() -> System.Void [native, virtual]`
+
+### `via.navigation.NavigationWaypoint`
+- Parent: `via.navigation.Navigation`
+- Chain: `via.Object -> System.Object -> via.Component -> via.navigation.Navigation -> via.navigation.NavigationWaypoint`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor`
+- Methods (23/23 shown):
+  - `.ctor() -> System.Void`
+  - `getEndNodeUsage() -> via.navigation.NavigationWaypoint.EndNodeUsage [native]`
+  - `getTraceTarget() -> via.navigation.NavigationWaypoint.TraceTarget [native]`
+  - `get_AgentDetectRad() -> System.Single [native]`
+  - `get_NotifyPoint() -> System.Boolean [native]`
+  - `get_PointNotifyDelegate() -> bool__via_navigation_map_NodeInfo___ [native]`
+  - `get_PointPassRad() -> System.Single [native]`
+  - `get_StartNodeUsage() -> via.navigation.NavigationWaypoint.EndNodeUsage [native]`
+  - `get_StartRegionShape() -> via.navigation.map.NodeCollectShape [native]`
+  - `get_StartRegionShapeType() -> via.navigation.NavigationWaypoint.RegionShapeType [native]`
+  - `get_StartSearchRegion() -> via.navigation.NavigationWaypoint.SearchRegion [native]`
+  - `setEndNodeUsage(via.navigation.NavigationWaypoint.EndNodeUsage type) -> System.Void [native]`
+  - `setTraceTarget(via.navigation.NavigationWaypoint.TraceTarget target) -> System.Void [native]`
+  - `set_AgentDetectRad(System.Single value) -> System.Void [native]`
+  - `set_NotifyPoint(System.Boolean value) -> System.Void [native]`
+  - `set_PointNotifyDelegate(bool__via_navigation_map_NodeInfo___ value) -> System.Void [native]`
+  - `set_PointPassRad(System.Single value) -> System.Void [native]`
+  - `set_StartNodeUsage(via.navigation.NavigationWaypoint.EndNodeUsage value) -> System.Void [native]`
+  - `set_StartRegionShape(via.navigation.map.NodeCollectShape value) -> System.Void [native]`
+  - `set_StartRegionShapeType(via.navigation.NavigationWaypoint.RegionShapeType value) -> System.Void [native]`
+  - `set_StartSearchRegion(via.navigation.NavigationWaypoint.SearchRegion value) -> System.Void [native]`
+  - `start() -> System.Void [native, virtual]`
+  - `unloaded() -> System.Void [native, virtual]`
+
+### `via.navigation.NavigationVolumeSpace`
+- Parent: `via.navigation.Navigation`
+- Chain: `via.Object -> System.Object -> via.Component -> via.navigation.Navigation -> via.navigation.NavigationVolumeSpace`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor`
+- Methods (27/27 shown):
+  - `.ctor() -> System.Void`
+  - `get_AgentDetectRad() -> System.Single [native]`
+  - `get_AgentLower() -> System.Single [native]`
+  - `get_AgentRad() -> System.Single [native]`
+  - `get_AgentShapeType() -> via.navigation.NavigationVolumeSpace.ShapeType [native]`
+  - `get_AgentUpper() -> System.Single [native]`
+  - `get_CornerCloseRad() -> System.Single [native]`
+  - `get_IgnoreAgentRotation() -> System.Boolean [native]`
+  - `get_LineOptimizeTiming() -> via.navigation.Navigation.TraceLineOptimizeTiming [native]`
+  - `get_ObstacleAvoidanceExtendRad() -> System.Single [native]`
+  - `get_UseCustomCornerCloseRad() -> System.Boolean [native]`
+  - `queryPath(via.vec3 start_pos, via.vec3 end_pos, void__via_navigation_PathQueryReport___ result, System.Boolean is_async) -> System.Void [native]`
+  - `queryPath(via.vec3 start_pos, via.vec3 end_pos, void__via_navigation_PathQueryReport___ result, System.Single interrupt_dist, System.Boolean is_async) -> System.Void [native]`
+  - `queryPath(via.vec3 start_pos, via.vec3 end_pos, void__via_navigation_PathQueryReport___ result, via.navigation.PathQueryInfo info_ptr, System.Boolean is_async) -> System.Void [native]`
+  - `queryPathSync(via.vec3 start_pos, via.vec3 end_pos, via.navigation.PathQueryReport report) -> System.Boolean [native]`
+  - `queryPathSync(via.vec3 start_pos, via.vec3 end_pos, via.navigation.PathQueryReport report, System.Single interrupt_dist) -> System.Boolean [native]`
+  - `queryPathSync(via.vec3 start_pos, via.vec3 end_pos, via.navigation.PathQueryReport report, via.navigation.PathQueryInfo info_ptr) -> System.Boolean [native]`
+  - `set_AgentDetectRad(System.Single value) -> System.Void [native]`
+  - `set_AgentLower(System.Single value) -> System.Void [native]`
+  - `set_AgentRad(System.Single value) -> System.Void [native]`
+  - `set_AgentShapeType(via.navigation.NavigationVolumeSpace.ShapeType value) -> System.Void [native]`
+  - `set_AgentUpper(System.Single value) -> System.Void [native]`
+  - `set_CornerCloseRad(System.Single value) -> System.Void [native]`
+  - `set_IgnoreAgentRotation(System.Boolean value) -> System.Void [native]`
+  - `set_LineOptimizeTiming(via.navigation.Navigation.TraceLineOptimizeTiming value) -> System.Void [native]`
+  - `set_ObstacleAvoidanceExtendRad(System.Single value) -> System.Void [native]`
+  - `set_UseCustomCornerCloseRad(System.Boolean value) -> System.Void [native]`
+
+### `via.navigation.PathQueryReport`
+- Parent: `System.Object`
+- Chain: `via.Object -> System.Object -> via.navigation.PathQueryReport`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor`
+- Methods (5/5 shown):
+  - `.ctor() -> System.Void`
+  - `get_ChangedMap() -> System.Boolean [native]`
+  - `get_Exist() -> System.Boolean [native]`
+  - `get_FailReport() -> via.navigation.FailReport [native]`
+  - `get_PathInfo() -> via.navigation.map.PathInfo [native]`
+
+### `via.navigation.NodeQueryInfo`
+- Parent: `System.Object`
+- Chain: `via.Object -> System.Object -> via.navigation.NodeQueryInfo`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor | ManagedVTable`
+- Methods (18/18 shown):
+  - `.ctor() -> System.Void`
+  - `clearFilters() -> System.Void [native]`
+  - `clearRegion() -> System.Void [native]`
+  - `get_EnabledOnly() -> System.Boolean [native]`
+  - `get_SegmentLayer() -> via.navigation.map.SegmentLayer [native]`
+  - `get_UserDataFilterDelegate() -> bool__via_navigation_map_NodeInfo___ [native]`
+  - `setFilter(System.String name, via.navigation.NodeFilterInfo.FilterType type) -> System.Void [native]`
+  - `setFilter(System.String name, via.navigation.NodeFilterInfo.FilterType type, System.Boolean enabled) -> System.Void [native]`
+  - `setRegion(via.Sphere s) -> System.Void [native]`
+  - `setRegion(via.AABB aabb) -> System.Void [native]`
+  - `setRegion(via.OBB obb) -> System.Void [native]`
+  - `setRegion(via.Capsule c) -> System.Void [native]`
+  - `setRegion(via.Cylinder c) -> System.Void [native]`
+  - `setRegion(via.LineSegment ls) -> System.Void [native]`
+  - `setRegion(via.physics.Collidable collidable) -> System.Void [native]`
+  - `set_EnabledOnly(System.Boolean value) -> System.Void [native]`
+  - `set_SegmentLayer(via.navigation.map.SegmentLayer value) -> System.Void [native]`
+  - `set_UserDataFilterDelegate(bool__via_navigation_map_NodeInfo___ value) -> System.Void [native]`
+
+### `via.navigation.ExtraLinkBoundaryHandle`
+- Parent: `via.navigation.MapBoundaryShapeHandle`
+- Chain: `via.Object -> System.Object -> via.navigation.AIMapToolHandle -> via.navigation.MapBoundaryShapeHandle -> via.navigation.ExtraLinkBoundaryHandle`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor`
+- Methods (12/12 shown):
+  - `.ctor() -> System.Void`
+  - `getLinkEnabled(System.UInt32 index) -> System.Boolean [native]`
+  - `getLinkEnabledCount() -> System.UInt32 [native]`
+  - `get_Directed() -> System.Boolean [native]`
+  - `get_Direction() -> via.vec3 [native]`
+  - `get_Editable() -> System.Boolean [native, virtual]`
+  - `get_LinkEnabled() -> via.navigation.ExtraLinkBoundaryHandle.WrappedArrayContainer_LinkEnabled`
+  - `setLinkEnabled(System.UInt32 index, System.Boolean enabled) -> System.Void [native]`
+  - `setLinkEnabledCount(System.UInt32 cnt) -> System.Void [native]`
+  - `set_Directed(System.Boolean value) -> System.Void [native]`
+  - `set_Direction(via.vec3 value) -> System.Void [native]`
+  - `set_Editable(System.Boolean value) -> System.Void [native, virtual]`
+
+### `via.navigation.map.NodeInfo`
+- Parent: `System.Object`
+- Chain: `via.Object -> System.Object -> via.navigation.map.NodeInfo`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor`
+- Fields (1):
+  - `mLinkBoundaryEdgeCount: System.UInt32` (FamANDAssem | Family | Static | Literal)
+- Methods (30/30 shown):
+  - `.ctor() -> System.Void`
+  - `findIntersection(via.vec3 pos, via.LineSegment ls) -> System.Boolean [native]`
+  - `getGlobalVertex(System.UInt32 index) -> via.vec3 [native]`
+  - `getGlobalVertexCount() -> System.UInt32 [native]`
+  - `getVertex(System.UInt32 index) -> via.vec3 [native]`
+  - `getVertexCount() -> System.UInt32 [native]`
+  - `getVertices() -> via.navigation.map.NodeVertices`
+  - `get_Attribute() -> System.UInt64 [native]`
+  - `get_Enabled() -> System.Boolean [native]`
+  - `get_GlobalVertex() -> via.navigation.map.NodeInfo.WrappedArrayContainer_GlobalVertex`
+  - `get_ID() -> System.UInt32 [native]`
+  - `get_LinkBoundary() -> System.Boolean [native]`
+  - `get_LinkBoundaryEdgeCount() -> System.UInt32 [native]`
+  - `get_LinkBoundaryMaxY() -> System.Single [native]`
+  - `get_LinkBoundaryMinY() -> System.Single [native]`
+  - `get_Normal() -> via.vec3 [native]`
+  - `get_Pos() -> via.vec3 [native]`
+  - `get_ShapeType() -> via.navigation.map.NodeShapeType [native]`
+  - `get_UserData() -> via.navigation.map.NodeUserData [native]`
+  - `get_Vertex() -> via.navigation.map.NodeInfo.WrappedArrayContainer_Vertex`
+  - `get_Wall() -> System.Boolean [native]`
+  - `get_WallHeight() -> System.Single [native]`
+  - `hasAttribute(System.String name) -> System.Boolean [native]`
+  - `isSame(via.navigation.map.NodeInfo info_ptr) -> System.Boolean [native]`
+  - `queryClosestLinkBoundaryEdge(via.vec3 pos) -> via.LineSegment [native]`
+  - `queryLinkBoundaryEdge(System.UInt32 no) -> via.LineSegment [native]`
+  - `queryLinkToNodes() -> via.navigation.map.NodeInfoList [native]`
+  - `queryLinks() -> via.navigation.map.LinkInfoList [native]`
+  - `setAttribute(System.String name, System.Boolean flg) -> System.Void [native]`
+  - `set_Enabled(System.Boolean value) -> System.Void [native]`
+
+### `via.navigation.map.LinkInfo`
+- Parent: `System.Object`
+- Chain: `via.Object -> System.Object -> via.navigation.map.LinkInfo`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor`
+- Methods (9/9 shown):
+  - `.ctor() -> System.Void`
+  - `get_Attribute() -> System.UInt64 [native]`
+  - `get_Enabled() -> System.Boolean [native]`
+  - `get_Extra() -> System.Boolean [native]`
+  - `get_ID() -> System.UInt32 [native]`
+  - `hasAttribute(System.String name) -> System.Boolean [native]`
+  - `isSame(via.navigation.map.LinkInfo info_ptr) -> System.Boolean [native]`
+  - `queryFromNode() -> via.navigation.map.NodeInfo [native]`
+  - `queryToNode() -> via.navigation.map.NodeInfo [native]`
+
+### `via.navigation.map.NodeArray`
+- Parent: `System.Object`
+- Chain: `via.Object -> System.Object`
+- Flags: `Public | BeforeFieldInit | LocalHeap | ManagedVTable`
+- Fields (1):
+  - `_Owner: via.navigation.map.NodeInfoList`
+- Methods (6/6 shown):
+  - `.ctor() -> System.Void`
+  - `.ctor(via.navigation.map.NodeInfoList owner) -> System.Void`
+  - `GetEnumerator() -> System.Collections.Generic.IEnumerator`1<via.navigation.map.NodeInfo> [virtual]`
+  - `System.Collections.IEnumerable.GetEnumerator() -> System.Collections.IEnumerator [virtual]`
+  - `get_Count() -> System.Int32`
+  - `get_Item(System.Int32 i) -> via.navigation.map.NodeInfo`
+
+### `via.navigation.map.LinkArray`
+- Parent: `System.Object`
+- Chain: `via.Object -> System.Object`
+- Flags: `Public | BeforeFieldInit | LocalHeap | ManagedVTable`
+- Fields (1):
+  - `_Owner: via.navigation.map.PathInfo`
+- Methods (6/6 shown):
+  - `.ctor() -> System.Void`
+  - `.ctor(via.navigation.map.PathInfo owner) -> System.Void`
+  - `GetEnumerator() -> System.Collections.Generic.IEnumerator`1<via.navigation.map.LinkInfo> [virtual]`
+  - `System.Collections.IEnumerable.GetEnumerator() -> System.Collections.IEnumerator [virtual]`
+  - `get_Count() -> System.Int32`
+  - `get_Item(System.Int32 i) -> via.navigation.map.LinkInfo`
+
+### `via.navigation.map.NodeInfoList`
+- Parent: `System.Object`
+- Chain: `via.Object -> System.Object -> via.navigation.map.NodeInfoList`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor`
+- Methods (8/8 shown):
+  - `.ctor() -> System.Void`
+  - `BindNode(System.Int32 index, via.navigation.map.NodeInfo node) -> System.Boolean`
+  - `bindNode(System.UInt32 index, via.navigation.map.NodeInfo node_info) -> System.Boolean [native]`
+  - `clear() -> System.Void [native, virtual]`
+  - `getNode(System.Int32 i) -> via.navigation.map.NodeInfo`
+  - `getNodeCount() -> System.UInt32`
+  - `get_Node() -> via.navigation.map.NodeArray`
+  - `queryNodeCount() -> System.UInt32 [native]`
+
+### `via.navigation.map.LinkInfoList`
+- Parent: `System.Object`
+- Chain: `via.Object -> System.Object -> via.navigation.map.LinkInfoList`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor`
+- Methods (5/5 shown):
+  - `.ctor() -> System.Void`
+  - `clear() -> System.Void [native, virtual]`
+  - `getLink(System.UInt32 index) -> via.navigation.map.LinkInfo [native]`
+  - `getLinkCount() -> System.UInt32 [native]`
+  - `get_Link() -> via.navigation.map.LinkInfoList.WrappedArrayContainer_Link`
+
+### `via.navigation.map.PathInfo`
+- Parent: `via.navigation.map.NodeInfoList`
+- Chain: `via.Object -> System.Object -> via.navigation.map.NodeInfoList -> via.navigation.map.PathInfo`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor`
+- Methods (23/23 shown):
+  - `.ctor() -> System.Void`
+  - `BindLink(System.Int32 index, via.navigation.map.LinkInfo node) -> System.Void`
+  - `bindLink(System.UInt32 index, via.navigation.map.LinkInfo link_info) -> System.Void [native]`
+  - `calcDistance() -> System.Single [native]`
+  - `calcDistance(via.navigation.map.PathInfo.DistanceType type) -> System.Single [native]`
+  - `calcDistanceSq() -> System.Single [native]`
+  - `calcDistanceSq(via.navigation.map.PathInfo.DistanceType type) -> System.Single [native]`
+  - `checkWallOverFloor(via.navigation.map.NodeInfo start_node, via.navigation.map.NodeInfo next_node) -> via.navigation.map.PathInfo.WallOverType [native]`
+  - `clear() -> System.Void [native, virtual]`
+  - `createTraceLine() -> System.Void [native]`
+  - `getLink(System.Int32 i) -> via.navigation.map.LinkInfo`
+  - `getLinkCount() -> System.UInt32`
+  - `getPathObjectAttribute(System.UInt32 index) -> System.UInt32 [native]`
+  - `getPathPointInfo(System.UInt32 index) -> via.navigation.map.PathInfo.PathPointInfo`
+  - `getPortalNode(System.UInt32 index) -> via.navigation.map.NodeInfo [native]`
+  - `getPortalPos(System.UInt32 index) -> via.vec3 [native]`
+  - `get_Link() -> via.navigation.map.LinkArray`
+  - `get_PathPointCount() -> System.UInt32 [native]`
+  - `queryCurrentPortalNode() -> via.navigation.map.NodeInfo [native]`
+  - `queryLinkCount() -> System.UInt32 [native]`
+  - `queryNodeIndex(via.navigation.map.NodeInfo node) -> System.Int32 [native]`
+  - `queryPortalPosIndex(via.navigation.map.NodeInfo node) -> System.Int32 [native]`
+  - `queryWallOverFloor(via.navigation.map.NodeInfo currentNode) -> via.navigation.map.PathInfo.WallOverInfo`
+
+### `via.navigation.map.PathInfo.PathPointInfo`
+- Parent: `System.Object`
+- Flags: `NestedPublic | BeforeFieldInit | LocalHeap | ManagedVTable`
+- Fields (3):
+  - `IsSkiped: System.Boolean`
+  - `PortalNode: via.navigation.map.NodeInfo`
+  - `PortalPos: via.vec3`
+- Methods (1/1 shown):
+  - `.ctor() -> System.Void`
+
+### `via.navigation.map.NodeVertices`
+- Parent: `System.Object`
+- Flags: `Public | BeforeFieldInit | LocalHeap | ManagedVTable`
+- Fields (2):
+  - `Type: via.navigation.map.NodeShapeType`
+  - `Vertices: via.vec3[]`
+- Methods (1/1 shown):
+  - `.ctor() -> System.Void`
+
+### `via.navigation.DrawNavMeshHandle`
+- Parent: `via.navigation.DrawMapGraphHandle`
+- Chain: `via.Object -> System.Object -> via.navigation.AIMapToolHandle -> via.navigation.DrawHandle -> via.navigation.DrawMapGraphHandle -> via.navigation.DrawNavMeshHandle`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor`
+- Methods (6/6 shown):
+  - `.ctor() -> System.Void`
+  - `getPolygons(System.UInt32 index) -> via.navigation.map.ManagedIndexedPolygon [native]`
+  - `getPolygonsCount() -> System.UInt32 [native]`
+  - `get_Polygons() -> via.navigation.DrawNavMeshHandle.WrappedArrayContainer_Polygons`
+  - `setPolygons(System.UInt32 index, via.navigation.map.ManagedIndexedPolygon p) -> System.Void [native]`
+  - `setPolygonsCount(System.UInt32 cnt) -> System.Void [native]`
+
+### `via.navigation.DrawMapGraphHandle`
+- Parent: `via.navigation.DrawHandle`
+- Chain: `via.Object -> System.Object -> via.navigation.AIMapToolHandle -> via.navigation.DrawHandle -> via.navigation.DrawMapGraphHandle`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor`
+- Methods (17/17 shown):
+  - `.ctor() -> System.Void`
+  - `getLinks(System.UInt32 index) -> via.navigation.map.ManagedIndexedLink [native]`
+  - `getLinksCount() -> System.UInt32 [native]`
+  - `getVertices(System.UInt32 index) -> via.vec3 [native]`
+  - `getVerticesCount() -> System.UInt32 [native]`
+  - `get_AttributeColors() -> via.navigation.ManagedColorList [native]`
+  - `get_DrawMode() -> via.navigation.GraphDrawMode [native]`
+  - `get_Links() -> via.navigation.DrawMapGraphHandle.WrappedArrayContainer_Links`
+  - `get_Vertices() -> via.navigation.DrawMapGraphHandle.WrappedArrayContainer_Vertices`
+  - `get_WorldMatrix() -> via.mat4 [native]`
+  - `setLinks(System.UInt32 index, via.navigation.map.ManagedIndexedLink l) -> System.Void [native]`
+  - `setLinksCount(System.UInt32 cnt) -> System.Void [native]`
+  - `setVertices(System.UInt32 index, via.vec3 p) -> System.Void [native]`
+  - `setVerticesCount(System.UInt32 cnt) -> System.Void [native]`
+  - `set_AttributeColors(via.navigation.ManagedColorList value) -> System.Void [native]`
+  - `set_DrawMode(via.navigation.GraphDrawMode value) -> System.Void [native]`
+  - `set_WorldMatrix(via.mat4 value) -> System.Void [native]`
+
+### `via.navigation.FailReport`
+- Parent: `System.Object`
+- Chain: `via.Object -> System.Object -> via.navigation.FailReport`
+- Flags: `Public | BeforeFieldInit | NativeType | NativeCtor`
+- Methods (8/8 shown):
+  - `.ctor() -> System.Void`
+  - `CopyTo(via.navigation.FailReport report) -> System.Void [native]`
+  - `getFailLevel() -> via.navigation.FailReport.FailLevel [native]`
+  - `get_DestNodeID() -> System.UInt32 [native]`
+  - `get_DestPos() -> via.vec3 [native]`
+  - `get_StartNodeID() -> System.UInt32 [native]`
+  - `get_StartPos() -> via.vec3 [native]`
+  - `isFailed(via.navigation.FailReport.FailAttribute attr) -> System.Boolean [native]`
+
+## Key `snow.*` Signatures
+
+### `snow.TrialNaviSignToTargetMonster`
+- Parent: `via.Behavior`
+- Flags: `Public | BeforeFieldInit | NativeCtor`
+- Fields (17):
+  - `BasePlJointName: System.String` (Private | Static | InitOnly)
+  - `DelayEffectDipsSec: System.Single` (Private | Static | InitOnly)
+  - `_BasePlJoint: via.Joint`
+  - `_CurrentCondition: snow.TrialNaviSignToTargetMonster.NaviDisplayCondition`
+  - `_EffectNotDispTimerSec: System.Single`
+  - `_LocalTargetPos: via.vec3`
+  - `_NaviCalcResult: snow.TrialNaviSignToTargetMonster.NaviCalcResult`
+  - `_NaviSignData: snow.TrialNaviSignData`
+  - `_NaviSignEffect: snow.TrialNaviSignToTargetMonster.NaviSignEffect`
+  - `_NaviSurface: via.navigation.NavigationSurface`
+  - `_NaviWaitTimerSec: System.Single`
+  - `_ObjEffectManager: via.effect.script.ObjectEffectManager`
+  - `_OtomoDog: snow.otomo.OtomoQuestDog`
+  - `_SaveNaviPath: System.Collections.Generic.List`1<via.vec3>`
+  - `_SaveNaviPathCount: System.Int32`
+  - `_TargetEmBase: snow.enemy.EnemyCharacterBase`
+  - `_WaitSecUpdatePosAfterNaviCalc: System.Single`
+- Methods (16/16 shown):
+  - `.cctor() -> System.Void [static]`
+  - `.ctor() -> System.Void`
+  - `calcDirectLocalTargetPos() -> via.vec3`
+  - `calcLocalTargetPosFromSavePath() -> via.vec3`
+  - `changeNaviDisplayCondition(snow.TrialNaviSignToTargetMonster.NaviDisplayCondition nextCondition) -> System.Void`
+  - `checkDesiredCondition() -> snow.TrialNaviSignToTargetMonster.NaviDisplayCondition`
+  - `checkUserData(snow.TrialNaviSignData data) -> System.Boolean`
+  - `findBasePlJoint() -> via.Joint`
+  - `findTargetMonster() -> snow.enemy.EnemyCharacterBase`
+  - `lateUpdate() -> System.Void [virtual]`
+  - `onDestroy() -> System.Void [virtual]`
+  - `onNaviFailed(via.navigation.FailReport report) -> System.Void`
+  - `onNaviUpdate(via.navigation.NavigationInfo Info) -> System.Void`
+  - `onPauseEvent(System.Boolean isPause) -> System.Void`
+  - `setupNavigation() -> System.Void`
+  - `start() -> System.Void [virtual]`
+
+### `snow.TrialNaviSignData`
+- Parent: `via.UserData`
+- Flags: `Public | BeforeFieldInit | Finalize | NativeCtor`
+- Fields (14):
+  - `ChangeBoundaryDistance: System.Single`
+  - `DeactivateDistance: System.Single`
+  - `HideMaps: System.Collections.Generic.List`1<snow.QuestMapManager.MapNoType>`
+  - `LocalOffset: via.vec3`
+  - `MaxDistColor: via.Color`
+  - `MaxDistEmissiveIntensity: System.Single`
+  - `MinDistColor: via.Color`
+  - `MinDistEmissiveIntensity: System.Single`
+  - `MinDistNaviTargetPosLimit: System.Single`
+  - `NumOfSaveNaviPath: System.Int32`
+  - `Offset: via.vec3`
+  - `UpdateSecLocalPosAfterNaviCalc: System.Single`
+  - `UsedPortalRange: via.RangeI`
+  - `WaitSecAtNaviCalc: System.Single`
+- Methods (1/1 shown):
+  - `.ctor() -> System.Void`
+
+### `snow.player.PlayerAIControlNavi`
+- Parent: `snow.player.AbstractPlayerAIControl`
+- Chain: `via.Object -> System.Object`
+- Flags: `Public | BeforeFieldInit | LocalHeap | ManagedVTable`
+- Fields (39):
+  - `<EnemyTargetExtractiveFilter>k__BackingField: snow.enemy.EnemyDef.ExtractiveType`
+  - `<IsPrioryMysteryGroupTarget>k__BackingField: System.Boolean`
+  - `<IsSizeXLSelectCenterPosEnable>k__BackingField: System.Boolean`
+  - `<NaviCollisionDetected>k__BackingField: System.Boolean`
+  - `<NaviCompleteFlag>k__BackingField: System.Boolean`
+  - `<NaviDirection>k__BackingField: via.vec3`
+  - `<NaviDistance>k__BackingField: System.Single`
+  - `<NaviFailedFlag>k__BackingField: System.Boolean`
+  - `<NaviFailedMasterFlying>k__BackingField: System.Boolean`
+  - `<NaviFailedPos>k__BackingField: via.vec3`
+  - `<NaviLastDirection>k__BackingField: via.vec3`
+  - `<NaviLimitAutoFollow>k__BackingField: System.Boolean`
+  - `<NaviLimitAutoFollowTime>k__BackingField: System.Single`
+  - `<NaviLimitMaxDist>k__BackingField: System.Single`
+  - `<NaviLimitMaxHeight>k__BackingField: System.Single`
+  - `<NaviLimitMinDist>k__BackingField: System.Single`
+  - `<NaviMapType>k__BackingField: snow.player.PlayerAIControlNavi.NavigationMapType`
+  - `<NaviMarioExistClimbWall>k__BackingField: System.Boolean`
+  - `<NaviMarioWallBeforeClimbing>k__BackingField: System.Boolean`
+  - `<NaviMarioWallClimbing>k__BackingField: System.Boolean`
+  - `<NaviMarioWallClimbingAfterAdjust>k__BackingField: System.Boolean`
+  - `<NaviNextNode>k__BackingField: via.vec3`
+  - `<NaviObstacleFixEnable>k__BackingField: System.Boolean`
+  - `<NaviProgressFlag>k__BackingField: System.Boolean`
+  - `<NaviRequestType>k__BackingField: snow.player.PlayerAIControlNavi.NavigationRequestType`
+  - `<NaviUseLateRequest>k__BackingField: System.Boolean`
+  - `_AvoidPushObstacleID: System.Int32`
+  - `_EnemyTargetParts: snow.EnemyTargetHelper.PartsInfo`
+  - `_FollowType: snow.player.PlayerAIControlNavi.FollowType`
+  - `_MarioFreeRunAdjustTimer: snow.SubTimer`
+  - `_MarioFreeRunCurrentNodeID: System.UInt32`
+  - `_Master: snow.player.PlayerBase`
+  - `_OffsetVec: via.vec3`
+  - `_RefGimmickActionData: snow.ai.ServantGimmickActionData`
+  - `_RefObstacleControl: snow.ai.ObstacleControl`
+  - `_ShortestDirection: via.vec3`
+  - `_TargetEnemy: snow.enemy.EnemyCharacterBase`
+  - `_TargetOriginPos: via.vec3`
+  - `_TargetPos: via.vec3`
+- Methods (90/101 shown):
+  - `checkMarioNaviWallBeforeClimbing(snow.enemy.EnemyCharacterBase em, via.navigation.map.NodeInfo currentNode) -> System.Boolean`
+  - `checkNaviSettingParam(snow.ai.ServantDefine.NavigationSettings type) -> System.Boolean`
+  - `checkmarionaviWallClimbing(snow.enemy.EnemyCharacterBase em) -> System.Boolean`
+  - `clearTargetInfo() -> System.Void`
+  - `getTargetDirection() -> via.vec3`
+  - `getTargetDirectionSimple() -> via.vec3`
+  - `getTargetEnemyHeightFilter(snow.enemy.EnemyCharacterBase em, System.Single defaultHeight) -> System.Single`
+  - `getTargetEnemyPartsPosition() -> via.vec3`
+  - `getTargetEnemyPartsRelativeDirection(snow.TargetPositioningHelper.RelativeDir dirType) -> System.Boolean`
+  - `getTargetEnemyPartsToPlayerFrontDirection(snow.TargetPositioningHelper.RelativeDir dirType, System.Single rangeDegree) -> System.Boolean`
+  - `getTargetEnemyRelativeDirection(snow.TargetPositioningHelper.RelativeDir dirType) -> System.Boolean`
+  - `getTargetOriginPos() -> via.vec3`
+  - `getTargetPosition() -> via.vec3`
+  - `get_EnemyTargetExtractiveFilter() -> snow.enemy.EnemyDef.ExtractiveType`
+  - `get_EnemyTargetHeightFilter() -> System.Single`
+  - `get_IsPrioryMysteryGroupTarget() -> System.Boolean`
+  - `get_IsSizeXLSelectCenterPosEnable() -> System.Boolean`
+  - `get_NaviCollisionDetected() -> System.Boolean`
+  - `get_NaviCompleteFlag() -> System.Boolean`
+  - `get_NaviDirection() -> via.vec3`
+  - `get_NaviDistance() -> System.Single`
+  - `get_NaviFailedFlag() -> System.Boolean`
+  - `get_NaviFailedMasterFlying() -> System.Boolean`
+  - `get_NaviFailedPos() -> via.vec3`
+  - `get_NaviLastDirection() -> via.vec3`
+  - `get_NaviLimitAutoFollow() -> System.Boolean`
+  - `get_NaviLimitAutoFollowTime() -> System.Single`
+  - `get_NaviLimitMaxDist() -> System.Single`
+  - `get_NaviLimitMaxHeight() -> System.Single`
+  - `get_NaviLimitMinDist() -> System.Single`
+  - `get_NaviMapType() -> snow.player.PlayerAIControlNavi.NavigationMapType`
+  - `get_NaviMarioExistClimbWall() -> System.Boolean`
+  - `get_NaviMarioWallBeforeClimbing() -> System.Boolean`
+  - `get_NaviMarioWallClimbing() -> System.Boolean`
+  - `get_NaviMarioWallClimbingAfterAdjust() -> System.Boolean`
+  - `get_NaviNextNode() -> via.vec3`
+  - `get_NaviObstacleFixEnable() -> System.Boolean`
+  - `get_NaviProgressFlag() -> System.Boolean`
+  - `get_NaviRequestType() -> snow.player.PlayerAIControlNavi.NavigationRequestType`
+  - `get_NaviUseLateRequest() -> System.Boolean`
+  - `get_ValidEnemyParts() -> System.Boolean`
+  - `isAvailableNaviDirection() -> System.Boolean`
+  - `isTargetEnemyDegreeWithinRange(System.Single min, System.Single max) -> System.Boolean`
+  - `navigationAdjust() -> System.Void`
+  - `navigationAdjust(via.vec3 pos) -> System.Void`
+  - `navigationApplySettings() -> System.Void`
+  - `navigationIsActive() -> System.Boolean`
+  - `navigationIsValid() -> System.Boolean`
+  - `navigationRecoveryFailedInfo() -> System.Void`
+  - `navigationResetParam() -> System.Void`
+  - `navigationResetSettings() -> System.Void`
+  - `navigationSetup(snow.player.PlayerAIControlNavi.NavigationMapType type) -> System.Void`
+  - `navigationStart() -> System.Void`
+  - `navigationStop() -> System.Void`
+  - `navigationValidationType(via.vec3 targetPos, via.vec3 currentPos) -> snow.player.PlayerAIControlNavi.NavigationValidationType`
+  - `onNaviComplete() -> System.Void`
+  - `onNaviFailed(via.navigation.FailReport report) -> System.Void`
+  - `onNaviUpdate(via.navigation.NavigationInfo Info) -> System.Void`
+  - `resetTargetOffset() -> System.Void`
+  - `setFollowEnemy(snow.enemy.EnemyCharacterBase targetEnemy, System.Boolean usePartsOffset, System.Boolean useHeightFilter, System.UInt32 groupBitFilter, System.UInt32 meatBitFilter, System.UInt32 mysteryGroupBit) -> System.Void`
+  - `setFollowMaster(snow.player.PlayerAIControlFollow.TargetPosType targetPosType, snow.player.PlayerBase followPlayer) -> System.Void`
+  - `setFollowTypeFollowTargetEnemy() -> System.Void`
+  - `setGotoPosition(via.vec3 gotoPosition) -> System.Void`
+  - `setNavigationRequest(snow.player.PlayerAIControlNavi.NavigationRequestType requestType, System.Boolean callOnLateUpdate) -> System.Void`
+  - `set_EnemyTargetExtractiveFilter(snow.enemy.EnemyDef.ExtractiveType value) -> System.Void`
+  - `set_IsPrioryMysteryGroupTarget(System.Boolean value) -> System.Void`
+  - `set_IsSizeXLSelectCenterPosEnable(System.Boolean value) -> System.Void`
+  - `set_NaviCollisionDetected(System.Boolean value) -> System.Void`
+  - `set_NaviCompleteFlag(System.Boolean value) -> System.Void`
+  - `set_NaviDirection(via.vec3 value) -> System.Void`
+  - `set_NaviDistance(System.Single value) -> System.Void`
+  - `set_NaviFailedFlag(System.Boolean value) -> System.Void`
+  - `set_NaviFailedMasterFlying(System.Boolean value) -> System.Void`
+  - `set_NaviFailedPos(via.vec3 value) -> System.Void`
+  - `set_NaviLastDirection(via.vec3 value) -> System.Void`
+  - `set_NaviLimitAutoFollow(System.Boolean value) -> System.Void`
+  - `set_NaviLimitAutoFollowTime(System.Single value) -> System.Void`
+  - `set_NaviLimitMaxDist(System.Single value) -> System.Void`
+  - `set_NaviLimitMaxHeight(System.Single value) -> System.Void`
+  - `set_NaviLimitMinDist(System.Single value) -> System.Void`
+  - ... (+10 more in JSON)
+
+### `snow.player.PlayerAIControl`
+- Parent: `snow.BehaviorRoot`
+- Flags: `Public | BeforeFieldInit | NativeCtor`
+- Fields (26):
+  - `<ServantInfo>k__BackingField: snow.ai.ServantInfo`
+  - `Fadein_Time: System.Single` (Private | Static | Literal)
+  - `GroupSeparator_Control: System.Boolean` (Private | Static | Literal | ExposeMember)
+  - `_Camera: snow.camera.ServantCamera`
+  - `_CmnAct: snow.player.PlayerAIControlCommonAction`
+  - `_Combo: snow.player.PlayerAIControlCombo`
+  - `_ExAct: snow.player.PlayerAIControlExtraAction`
+  - `_FadeInTimeCustom: System.Single`
+  - `_Follow: snow.player.PlayerAIControlFollow`
+  - `_Input: snow.player.PlayerAIControlInput`
+  - `_IsFade: System.Boolean`
+  - `_Item: snow.player.PlayerAIControlItem`
+  - `_Mario: snow.player.PlayerAIControlMarionette`
+  - `_MasterPlayer: snow.player.PlayerBase`
+  - `_Navi: snow.player.PlayerAIControlNavi`
+  - `_PadInfo: snow.player.PlayerInput.PlPadAuto.ReferencePadInfo`
+  - `_PlayerControls: System.Collections.Generic.List`1<snow.player.AbstractPlayerAIControl>`
+  - `_RefNavigationSurface: via.navigation.NavigationSurface`
+  - `_RefPlayerBase: snow.player.PlayerBase`
+  - `_RefPopSensor: snow.access.ServantPopSensor`
+  - `_RefServantNetwork: snow.ServantNetwork`
+  - `_Sensor: snow.player.PlayerAIControlSensor`
+  - `_Status: snow.player.PlayerAIControlStatus`
+  - `_Support: snow.player.PlayerAIControlSupportAction`
+  - `_TargetAlpha: System.Single`
+  - `_Think: snow.player.PlayerAIControlThink`
+- Methods (18/18 shown):
+  - `.ctor() -> System.Void`
+  - `CreateServantInfo(System.String name, snow.ai.ServantDefine.ServantId servantId, snow.player.PlayerWeaponType weaponType, snow.player.PlayerWeaponType favoriteWeapon, snow.player.PlayerIndex playerIndex) -> System.Void`
+  - `awake() -> System.Void [virtual]`
+  - `delegateGetPadInfo() -> snow.player.PlayerInput.PlPadAuto.ReferencePadInfo`
+  - `getMasterPlayer() -> snow.player.PlayerBase`
+  - `get_FadeInEnable() -> System.Boolean`
+  - `get_ServantInfo() -> snow.ai.ServantInfo`
+  - `get_VirtualCameraDir() -> via.vec3`
+  - `lateUpdate() -> System.Void [virtual]`
+  - `onDestroy() -> System.Void [virtual]`
+  - `onQuestHostChange(System.UInt32 newNetworkId, System.Boolean isDontDestroy) -> System.Void`
+  - `resetControls() -> System.Void`
+  - `resetExecNum() -> System.Void`
+  - `set_ServantInfo(snow.ai.ServantInfo value) -> System.Void`
+  - `start() -> System.Void [virtual]`
+  - `startFadeIn(System.Single time) -> System.Void`
+  - `update() -> System.Void [virtual]`
+  - `updateFadeIn() -> System.Void`
+
+### `snow.stage.StageManager`
+- Parent: `snow.SnowSingletonBehaviorRoot`1<snow.stage.StageManager>`
+- Flags: `Public | BeforeFieldInit | NativeCtor | ManagedVTable`
+- Fields (96):
+  - `<CurrentTimeSituation>k__BackingField: snow.stage.StageDef.StageTimeSituationType`
+  - `<CurrentWarpFlow>k__BackingField: snow.stage.StageManager.WarpFlow`
+  - `<ExistPostEffectCategory>k__BackingField: System.UInt32`
+  - `<IsQuestOnline>k__BackingField: System.Boolean`
+  - `<IsQuestOnlineOld>k__BackingField: System.Boolean`
+  - `<IsTutorialQuestHyakuryu>k__BackingField: System.Boolean`
+  - `<IsTutorialQuestNormal>k__BackingField: System.Boolean`
+  - `<LateJoinState>k__BackingField: snow.stage.StageManager.StageLateJoinState`
+  - `<OnChangedStageTutorialPhase>k__BackingField: System.Action`1<snow.stage.StageDef.StageTutorialPhase>`
+  - `<StageEmissiveIntensity>k__BackingField: System.Single`
+  - `<StageTimeLineBlendRateTotal>k__BackingField: System.Single`
+  - `<TutorialPhase>k__BackingField: snow.stage.StageDef.StageTutorialPhase`
+  - `_ActiveBlendGroup: snow.stage.StageDef.PostEffectBlendGroup`
+  - `_AreaMoveReceivers: System.Collections.Generic.List`1<snow.stage.StageManager.IAreaMoveReceiver>`
+  - `_AreaMoveType: snow.stage.StageManager.AreaMoveQuest`
+  - `_ArenaEntryFenceList: snow.stage.props.movingprops.arena.ArenaEntryFence[]`
+  - `_BackyardList: snow.stage.StageBackyard[]`
+  - `_BoxZoneCullingManager: snow.stage.StageBoxZoneCullingManager`
+  - `_CollisionInfo: snow.stage.StageCollisionInfoHolder`
+  - `_ControlEffectByQuestPhase: System.Collections.Generic.List`1<snow.stage.effect.EffectControlByQuestPhase>`
+  - `_DemoCameraListener: System.Collections.Generic.List`1<snow.stage.IDemoCameraListener>`
+  - `_ExcludeWallRunCollisionInfo: snow.stage.StageCollisionInfoHolder`
+  - `_ExistCampList: System.Collections.Generic.List`1<snow.stage.StageDef.CampType>`
+  - `_FieldBlockInfo: snow.stage.StageManager.FieldBlockInfo[]`
+  - `_FishingPointArray: snow.stage.pop.FishingPoint[]`
+  - `_FixedStageEmissiveIntensity: System.Single`
+  - `_GS_FieldBlock_: System.Boolean` (Private | Static | Literal | ExposeMember)
+  - `_GS_PostEffect_: System.Boolean` (Private | Static | Literal | ExposeMember)
+  - `_IgnoreStepClimbCollisionInfo: snow.stage.StageCollisionInfoHolder`
+  - `_LateJoinRequestResendTimer: System.Single`
+  - `_MarionetteFinishShootIgnoreCollisionInfo: snow.stage.StageCollisionInfoHolder`
+  - `_MysteryItemPopManager: snow.stage.MysteryItemPopManager`
+  - `_MysteryQuestEffectManagerPrefab: via.Prefab`
+  - `_OtomoReconSpotData: snow.data.OtomoReconSpotUserData.SpotData`
+  - `_PostEffectBlendGroup: snow.stage.StageManager.PostEffectBlendGroup[]`
+  - `_PostEffectBlendInfo: snow.stage.StageManager.PostEffectBlendInfo[]`
+  - `_PostEffectForceActiveIndex: snow.stage.StageDef.PostEffectType`
+  - `_PostEffectIndexList: System.Collections.Generic.List`1<snow.stage.StageManager.PostEffectInfoIndex>`
+  - `_QuestAreaMovePopManager: snow.access.QuestAreaMovePopManager`
+  - `_QuestStartActions: System.Collections.Generic.List`1<snow.stage.StageManager.QuestStartAction>`
+  - `_RefKiteList: snow.stage.props.UniqueBehavior_Kite[]`
+  - `_RefMapAddressFolderList: System.Collections.Generic.List`1<via.Folder>`
+  - `_RefMapBaseFolder: via.Folder`
+  - `_RefMapSystemInfo: snow.stage.MapSystemInfo`
+  - `_RefOtomoShrine: snow.stage.props.UniqueBehavior_sm813_057`
+  - `_RefOwlNest: snow.stage.pop.OwlNest`
+  - `_RefSubmarineList: snow.stage.props.UniqueBehavior_Submarine[]`
+  - `_RelicNoteMessageIdData: snow.stage.RelicNoteMessageIdData`
+  - `_RequestSetGeneratedTerrain: System.Boolean`
+  - `_RequestedQuestAreaMove: snow.stage.StageManager.QuestAreaMoveRequest`
+  - `_RequestedQuestAreaMovePopMarker: snow.access.QuestAreaMovePopMarker`
+  - `_RequestedQuestStart: System.Boolean`
+  - `_ReservedPostEffectCategory: System.UInt32`
+  - `_RouteGuidList_Camp: System.Collections.Generic.List`1<snow.stage.props.StageRouteGuide>`
+  - `_RouteGuidList_Combat: System.Collections.Generic.List`1<snow.stage.props.StageRouteGuide>`
+  - `_SceneLoadManager: snow.stage.StageSceneLoadManager`
+  - `_SceneStateControllerHolder: snow.stage.StageSceneStateControllerHolder`
+  - `_SingleObjectRemoteSyncHolder: snow.stage.StageObjectRemoteSyncHolder`1<snow.stage.SingleObjectRemoteSync>`
+  - `_StageEmissiveSwitchTime: System.Int32`
+  - `_StageEmissiveSwitchTimer: System.Int32`
+  - ... (+8 more in JSON)
+- Methods (145/288 shown):
+  - `<questInitAfterMapActivation>g__addFolder|101_0(System.Collections.Generic.HashSet`1<via.Folder> set, via.Folder folder) -> System.Void [static]`
+  - `addQuestStartAction(System.Action`1<System.Boolean> action, System.Boolean arg, via.GameObject owner) -> System.Void`
+  - `calcPostEffectBlendRate() -> System.Void`
+  - `callAreaMoveQuest() -> System.Void`
+  - `checkCampUnlocked(snow.stage.StageDef.CampType campType) -> System.Boolean`
+  - `checkConnectBlockSection_First2Any(System.Int32 blockNo) -> System.Boolean`
+  - `checkIsSendTarget(snow.stage.StageManager.StagePacketBase packet) -> System.Boolean`
+  - `checkOpenHunterNoteOnAreaMove(snow.stage.StageDef.AreaNoType currentAreaNo, snow.stage.StageDef.AreaNoType previousAreaNo) -> System.Void`
+  - `checkQuestStartAction() -> System.Void`
+  - `checkReadyInitializeAfterMapActivation() -> System.Boolean`
+  - `checkSeparatedBlockSectionAny(System.Int32 blockNo) -> System.Boolean`
+  - `checkStageTimeNight() -> System.Boolean`
+  - `checkStageTimeSpecialSituation() -> System.Boolean`
+  - `checkSubCampUnlocked(snow.stage.StageDef.SubCampId id) -> System.Boolean`
+  - `clearBlockSectionInfo() -> System.Void`
+  - `entryBlockSectionSeparateProps(System.Int32 blockNo, snow.stage.props.PropsBase props) -> System.Void`
+  - `entryOtomoShrine(snow.stage.props.UniqueBehavior_sm813_057 shrine) -> System.Void`
+  - `forceUpdatePostEffectBlendInfo() -> System.Void`
+  - `getFishingPointBehavior(snow.stage.StageDef.FishingPointId id) -> snow.stage.pop.FishingPoint`
+  - `getNaviMap(System.Int32 mapIndex) -> via.navigation.MapHandle`
+  - `getPostEffectBlendRate(System.Int32 layerIndex) -> System.Single`
+  - `getStageTimeChange(System.Int32 index) -> snow.stage.StageTimeChange`
+  - `getStageTimeChangeCount() -> System.Int32`
+  - `getStageTimeRatio() -> System.Single`
+  - `getTimeChangeTime() -> snow.stage.StageTimeChange.StageTime`
+  - `getVisibleBlockSections(System.Int32 blockNo, snow.ZoneDef.BlockSectionAttr section) -> snow.ZoneDef.BlockSectionAttr`
+  - `get_AreaMoveType() -> snow.stage.StageManager.AreaMoveQuest`
+  - `get_BoxZoneCullingManager() -> snow.stage.StageBoxZoneCullingManager`
+  - `get_CollisionInfo() -> snow.stage.StageCollisionInfoHolder`
+  - `get_CurrentTimeSituation() -> snow.stage.StageDef.StageTimeSituationType`
+  - `get_CurrentWarpFlow() -> snow.stage.StageManager.WarpFlow`
+  - `get_ExcludeWallRunCollisionInfo() -> snow.stage.StageCollisionInfoHolder`
+  - `get_ExistCampList() -> System.Collections.Generic.List`1<snow.stage.StageDef.CampType>`
+  - `get_ExistPostEffectCategory() -> System.UInt32`
+  - `get_FixedStageEmissiveIntensity() -> System.Single`
+  - `get_IgnoreStepClimbCollisionInfo() -> snow.stage.StageCollisionInfoHolder`
+  - `get_IsQuestOnline() -> System.Boolean`
+  - `get_IsQuestOnlineOld() -> System.Boolean`
+  - `get_IsStageEmissiveIntensityFixed() -> System.Boolean`
+  - `get_IsTutorialQuestHyakuryu() -> System.Boolean`
+  - `get_IsTutorialQuestNormal() -> System.Boolean`
+  - `get_LateJoinState() -> snow.stage.StageManager.StageLateJoinState`
+  - `get_MarionetteFinishShootIgnoreCollisionInfo() -> snow.stage.StageCollisionInfoHolder`
+  - `get_MysteryItemPopManager() -> snow.stage.MysteryItemPopManager`
+  - `get_NetworkSelfIndex() -> System.Int32`
+  - `get_OnChangedStageTutorialPhase() -> System.Action`1<snow.stage.StageDef.StageTutorialPhase>`
+  - `get_PostEffectForceActiveIndex() -> snow.stage.StageDef.PostEffectType`
+  - `get_QuestAreaMovePopManager() -> snow.access.QuestAreaMovePopManager`
+  - `get_SceneLoadManager() -> snow.stage.StageSceneLoadManager`
+  - `get_SceneStateControllerHolder() -> snow.stage.StageSceneStateControllerHolder`
+  - `get_StageEmissiveIntensity() -> System.Single`
+  - `get_StageTimeLineBlendRateTotal() -> System.Single`
+  - `get_TutorialPhase() -> snow.stage.StageDef.StageTutorialPhase`
+  - `get_WallRunCollisionInfo() -> snow.stage.StageCollisionInfoHolder`
+  - `initOtomoSpotSetting() -> System.Void`
+  - `initStageRouteGuide() -> System.Void`
+  - `initStageTutorialPhase() -> System.Void`
+  - `invokeQuestStartActions() -> System.Void`
+  - `isUnlockedWireLongJump(snow.stage.StageDef.WireLongJumpId id) -> System.Boolean`
+  - `notifyAreaMove() -> System.Void`
+  - `onChangedQuestPhase(snow.quest.QuestPhase phase) -> System.Void`
+  - `onLeaveQuest(System.Int32 leavedPlayerIndex, snow.LobbyManager.HallStatus status, via.network.session.MemberInfo memInfo) -> System.Void`
+  - `onLeaveTrainingArea(System.Int32 leavedPlayerIndex) -> System.Void`
+  - `onQuestClear() -> System.Void`
+  - `onQuestEnd() -> System.Void`
+  - `onQuestHostChange() -> System.Void`
+  - `onQuestHostChangeAdditional() -> System.Void`
+  - `onQuestInitAfterMapActivation() -> System.Void`
+  - `onQuestInitBeforeMapActivation() -> System.Void`
+  - `onQuestStart() -> System.Void`
+  - `onQuestStartAdditional() -> System.Void`
+  - `onUnregisterMapSystemInfo() -> System.Void`
+  - `postprocessPlayEvent() -> System.Void`
+  - `questEnd() -> System.Void`
+  - `questInitAfterMapActivation() -> System.Void`
+  - `questInitBeforeMapActivation() -> System.Void`
+  - `receiveLateJoinRequest(snow.stage.StageManager.StageLateJoinRequestPacket packet) -> System.Void`
+  - `registerAreaMoveReceiver(snow.stage.StageManager.IAreaMoveReceiver receiver) -> System.Void`
+  - `registerEffectControlByQuestPhase(snow.stage.effect.EffectControlByQuestPhase controller) -> System.Void`
+  - `registerMapSystemInfo(snow.stage.MapSystemInfo msi) -> System.Void`
+  - ... (+65 more in JSON)
+
+### `snow.stage.pop.WireLongJumpUnlock`
+- Parent: `snow.BehaviorRoot`
+- Flags: `Public | BeforeFieldInit | NativeCtor`
+- Fields (13):
+  - `<IsFound>k__BackingField: System.Boolean`
+  - `<IsUnlocked>k__BackingField: System.Boolean`
+  - `_FindCheckDist: System.Single`
+  - `_FindCheckUnderDist: System.Single`
+  - `_GuidList: System.Collections.Generic.List`1<snow.stage.pop.WireLongJumpUnlock.WireGuide>`
+  - `_MapNo: snow.QuestMapManager.MapNoType`
+  - `_NotifiedCannotUnlock: System.Boolean`
+  - `_RefLongWireList: System.Collections.Generic.List`1<snow.envCreature.EnvironmentCreatureLongWire>`
+  - `_RefMarker: snow.access.PlayerInfluencePopMarker`
+  - `_UnlockCost: System.Int32`
+  - `_UnlockTimeLag: System.Single`
+  - `_UnlockTimer: System.Single`
+  - `_WireLongJumpId: snow.stage.StageDef.WireLongJumpId`
+- Methods (12/12 shown):
+  - `.ctor() -> System.Void`
+  - `get_IsFound() -> System.Boolean`
+  - `get_IsUnlocked() -> System.Boolean`
+  - `get_UnlockCost() -> System.Int32`
+  - `onDetect() -> System.Void`
+  - `set_IsFound(System.Boolean value) -> System.Void`
+  - `set_IsUnlocked(System.Boolean value) -> System.Void`
+  - `start() -> System.Void [virtual]`
+  - `unlockWireLongJump() -> System.Void`
+  - `update() -> System.Void [virtual]`
+  - `updatePopAccessible() -> System.Void`
+  - `updatePopAccessible(System.UInt32 itemCount) -> System.Void`
+
+### `snow.otomo.OtomoBase`
+- Parent: `snow.CharacterBase`
+- Flags: `Public | Abstract | BeforeFieldInit | NativeCtor`
+- Fields (127):
+  - `<ActiveCommand>k__BackingField: snow.otomo.OtomoDef.OtomoCommandActiveData`
+  - `<CmdMode>k__BackingField: snow.otomo.OtomoDef.OtomoCommandMode`
+  - `<Condition>k__BackingField: snow.otomo.OtomoCondition`
+  - `<HaveBall>k__BackingField: snow.otomo.OtomoCommonItem500`
+  - `<IsRidePlayerAccess>k__BackingField: System.Boolean`
+  - `<MotionParam>k__BackingField: snow.otomo.OtomoMotionParam`
+  - `<NaviCompleteFlag>k__BackingField: System.Boolean`
+  - `<NaviDirection>k__BackingField: via.vec3`
+  - `<NaviFailedFlag>k__BackingField: System.Boolean`
+  - `<NaviFindingFlag>k__BackingField: System.Boolean`
+  - `<NaviStartPos>k__BackingField: via.vec3`
+  - `<NaviVecToNextNode>k__BackingField: via.vec3`
+  - `<OtActParam>k__BackingField: snow.otomo.OtomoActParam`
+  - `<OtCreateData>k__BackingField: snow.otomo.OtomoCreateData`
+  - `<OtEquipParam>k__BackingField: snow.otomo.OtomoRequestEquipsData`
+  - `<OtMakeParam>k__BackingField: snow.otomo.OtomoMakeParam`
+  - `<OtQuestParam>k__BackingField: snow.otomo.OtomoQuestParam`
+  - `<OverridePosJoint>k__BackingField: via.Joint`
+  - `<ParalyzeRequest>k__BackingField: System.Boolean`
+  - `<RefAirouEyeCtrl>k__BackingField: snow.otomo.OtomoAirouEyeJointCtrl`
+  - `<RefCommunicationMarker>k__BackingField: snow.access.PlayerInfluencePopMarker`
+  - `<RefMaterialCtrl>k__BackingField: snow.otomo.OtomoMaterialCtrl`
+  - `<RefNaviSurface>k__BackingField: via.navigation.NavigationSurface`
+  - `<RefOtIkCtrl>k__BackingField: snow.otomo.OtomoIkCtrl`
+  - `<RefOtItemCtrl>k__BackingField: snow.otomo.OtomoItemCtrl`
+  - `<RefOtomoNetwork>k__BackingField: snow.otomo.OtomoNetwork`
+  - `<RefPartsCtrl>k__BackingField: snow.otomo.OtomoPartsCtrl`
+  - `<RefRideMarker>k__BackingField: snow.access.PlayerInfluencePopMarker`
+  - `<RefTurnDir>k__BackingField: snow.otomo.OtomoBase_TurnDir`
+  - `<RefUserData>k__BackingField: snow.otomo.OtBaseUserData`
+  - `<RidePlayerDist>k__BackingField: System.Single`
+  - `<SleepRequest>k__BackingField: System.Boolean`
+  - `<StunRequest>k__BackingField: System.Boolean`
+  - `<SupportLotList>k__BackingField: System.Collections.Generic.List`1<snow.otomo.OtAirouSupportLotData>`
+  - `<TrackBall>k__BackingField: snow.otomo.OtomoCommonItem500`
+  - `<WeaponDefaultState>k__BackingField: snow.otomo.OtomoWeaponTrack.ConstType`
+  - `_IkSpineBendSetting: snow.otomo.OtomoBase.IkSpineBendSettingData`
+  - `_NaviFailedTimer: System.Single`
+  - `_NaviPathCheckTimer: System.Single`
+  - `_OtSkill032EnablePlayerHeal: System.Boolean`
+  - `_PoisonLv: snow.player.PlayerDamageDefine.PoisonLv`
+  - `_RefOtomoHeadUIObject: via.GameObject`
+  - `_RidePlayerAccessFixTimer: System.Single`
+  - `_RidePlayerAccessTimer: System.Single`
+  - `_RideState: snow.otomo.OtomoDef.DogRideState`
+  - `_StunAccumulator: snow.otomo.ConditionAccumulator`
+  - `_eyeMotSequence: snow.otomo.OtomoEyeMotionTrack`
+  - `_hitInfo: snow.otomo.OtomoHitInfo`
+  - `_ikDogDisableSequence: snow.otomo.OtomoIkDogDisableTrack`
+  - `_ikSpineBendSequence: snow.otomo.OtomoIkSpineBendTrack`
+  - `_ikSpineBendType: snow.otomo.OtomoIkSpineBendTrack.BendType`
+  - `_ikSpineBlendRateY: snow.otomo.ConstantSpeedValue`
+  - `_ikSpineBlendRateZ: snow.otomo.ConstantSpeedValue`
+  - `_ikSpineJointResetY: snow.otomo.ConstantSpeedValue[]`
+  - `_ikSpineJointResetZ: snow.otomo.ConstantSpeedValue[]`
+  - `_ikTailJointResetY: snow.otomo.ConstantSpeedValue[]`
+  - `_ikTailJointResetZ: snow.otomo.ConstantSpeedValue[]`
+  - `_lotSupportActionList: System.Collections.Generic.List`1<snow.otomo.OtAirouSupportLotData>`
+  - `_mouthMotSequence: snow.otomo.OtomoMouthMotionTrack`
+  - `_rideHitInfo: snow.otomo.OtomoHitInfo`
+  - ... (+2 more in JSON)
+- Methods (163/493 shown):
+  - `<calcHitAttackResultForEnemy>g__applyBuffPipeAttack|460_0(snow.otomo.BuffPipeEffectAirou.EffectType buffType, snow.otomo.OtomoBase.<>c__DisplayClass460_0, snow.otomo.OtomoBase.<>c__DisplayClass460_1) -> System.Void [static]`
+  - `adjustWallClimbPos(System.Boolean antiFlag) -> System.Void`
+  - `calcHitAttackResultForEnemy(snow.hit.DamageFlowInfoBase damageInfo, snow.DamageReceiver.HitInfo hitInfo, snow.CharacterBase owner, snow.hit.OtomoCalcDamageInfo.PreCalcInfo_AttackSide outInfo) -> System.Void`
+  - `checkClearOtomoCommand() -> System.Void`
+  - `checkDamageDirectionFB(via.vec3 damageDir, via.vec3 baseDir, System.Nullable`1<System.Single> angleY) -> snow.otomo.OtomoDamageInfo.DamageDirection2`
+  - `checkDamageDirectionFBLR(via.vec3 damageDir, via.vec3 baseDir, System.Nullable`1<System.Single> angleY) -> snow.otomo.OtomoDamageInfo.DamageDirection4`
+  - `checkDogStepJump(via.vec3 ofs, System.Single height, System.Single dist, via.physics.MaterialInfo wallMat) -> System.Boolean`
+  - `checkEnemyKehai() -> System.Boolean [virtual]`
+  - `checkExtarnalRequestExecutable() -> System.Boolean`
+  - `checkNaviPath(via.navigation.map.PathInfo pathInfo) -> System.Boolean`
+  - `checkNaviRoundErrorTimer(System.Single errorAng) -> System.Boolean`
+  - `checkOtomoCommandExecuteOk() -> System.Boolean`
+  - `checkOtomoCommandStatus(snow.otomo.OtomoDef.OtomoCommandStatus status) -> System.Boolean`
+  - `checkRequestCookingAction() -> System.Void`
+  - `checkRequestQuestFailedAction() -> System.Void`
+  - `checkStepClimbTopEndAirou(System.Single checkDist) -> System.Boolean`
+  - `clearNaviInfo() -> System.Void`
+  - `clearParalyzeRequest() -> System.Void`
+  - `clearSleepRequest() -> System.Void`
+  - `clearStunRequest() -> System.Void`
+  - `entryOtomoCommand(snow.otomo.OtomoDef.OtomoCommandActiveData cmd) -> System.Boolean`
+  - `entryOtomoCommand(snow.otomo.OtomoDef.DogCmdID cmdID) -> System.Boolean`
+  - `executeOtomoCommand() -> System.Void`
+  - `executeOtomoCommand(snow.otomo.OtomoDef.DogCmdID id) -> System.Void [virtual]`
+  - `finishOtomoCommand() -> System.Void [virtual]`
+  - `getAirouChatActNo(snow.otomo.OtomoDef.OtomoChatActionID id, System.Int32 order) -> System.Nullable`1<snow.otomo.OtomoDef.AirouActNo> [virtual]`
+  - `getBindWireConnectJoint() -> via.Joint`
+  - `getBindWireConnectJointOfs() -> via.vec3`
+  - `getConstAtkAimPos(snow.otomo.OtomoConstParam param) -> via.vec3`
+  - `getCurrentExtraProcessList() -> System.Collections.Generic.IEnumerable`1<snow.otomo.OtomoPartsExtraProcessInfo>`
+  - `getDogChatActNo(snow.otomo.OtomoDef.OtomoChatActionID id, System.Int32 order) -> System.Nullable`1<snow.otomo.OtomoDef.DogActNo> [virtual]`
+  - `getDogRideSelfJumpClimbMax() -> System.Single`
+  - `getEnemyBlockNo(snow.enemy.EnemyCharacterBase em) -> System.Int32`
+  - `getFollowPosition() -> via.vec3`
+  - `getIkSpineBlendZforPlayer() -> System.Single`
+  - `getMyOtomoData() -> snow.data.OtomoData`
+  - `getNearestEnemy(snow.otomo.OtomoDef.OtSearchEmType type, System.Single dist) -> snow.enemy.EnemyCharacterBase`
+  - `getNowGroundData(via.vec3 pos) -> snow.LandData`
+  - `getNowGroundY(via.vec3 ofs) -> System.Single`
+  - `getNowHeightToGround() -> System.Single`
+  - `getOtGuardReaction(snow.hit.userdata.BaseHitAttackRSData atkRSData) -> snow.otomo.OtomoDamageDefine.OtGuardReaction`
+  - `getOwnerMasterPlayer() -> snow.player.PlayerBase`
+  - `getPositioningSphr(via.Sphere posSphere, snow.CharacterBase target) -> System.Void`
+  - `getTargetAngleY(snow.otomo.OtomoDef.TurnDirType type) -> System.Single`
+  - `getTentLayoutPoint() -> snow.stage.StagePointManager.TentLayoutPoint`
+  - `getToGroundDist() -> System.Single`
+  - `get_ActiveCommand() -> snow.otomo.OtomoDef.OtomoCommandActiveData`
+  - `get_CmdMode() -> snow.otomo.OtomoDef.OtomoCommandMode`
+  - `get_Condition() -> snow.otomo.OtomoCondition`
+  - `get_HaveBall() -> snow.otomo.OtomoCommonItem500`
+  - `get_HitInfo() -> snow.otomo.OtomoHitInfo`
+  - `get_IsBossCombat() -> System.Boolean`
+  - `get_IsRidePlayerAccess() -> System.Boolean`
+  - `get_IsServantOtomo() -> System.Boolean`
+  - `get_MotionParam() -> snow.otomo.OtomoMotionParam`
+  - `get_NaviCompleteFlag() -> System.Boolean`
+  - `get_NaviDirection() -> via.vec3`
+  - `get_NaviFailedFlag() -> System.Boolean`
+  - `get_NaviFailedTimer() -> System.Single`
+  - `get_NaviFindingFlag() -> System.Boolean`
+  - `get_NaviStartPos() -> via.vec3`
+  - `get_NaviVecToNextNode() -> via.vec3`
+  - `get_OtActParam() -> snow.otomo.OtomoActParam`
+  - `get_OtCreateData() -> snow.otomo.OtomoCreateData`
+  - `get_OtEquipParam() -> snow.otomo.OtomoRequestEquipsData`
+  - `get_OtMakeParam() -> snow.otomo.OtomoMakeParam`
+  - `get_OtQuestParam() -> snow.otomo.OtomoQuestParam`
+  - `get_OtSkill032EnablePlayerHeal() -> System.Boolean`
+  - `get_OverridePosJoint() -> via.Joint`
+  - `get_ParalyzeRequest() -> System.Boolean`
+  - `get_RefAirouEyeCtrl() -> snow.otomo.OtomoAirouEyeJointCtrl`
+  - `get_RefCommunicationMarker() -> snow.access.PlayerInfluencePopMarker`
+  - `get_RefMaterialCtrl() -> snow.otomo.OtomoMaterialCtrl`
+  - `get_RefNaviSurface() -> via.navigation.NavigationSurface`
+  - `get_RefOtIkCtrl() -> snow.otomo.OtomoIkCtrl`
+  - `get_RefOtItemCtrl() -> snow.otomo.OtomoItemCtrl`
+  - `get_RefOtomoNetwork() -> snow.otomo.OtomoNetwork`
+  - `get_RefPartsCtrl() -> snow.otomo.OtomoPartsCtrl`
+  - `get_RefRideBehavior() -> snow.access.OtomoDogRideBehavior`
+  - `get_RefRideMarker() -> snow.access.PlayerInfluencePopMarker`
+  - ... (+83 more in JSON)
+
+### `snow.otomo.OtomoManager`
+- Parent: `snow.SnowSingletonBehaviorRoot`1<snow.otomo.OtomoManager>`
+- Flags: `Public | BeforeFieldInit | NativeCtor | ManagedVTable`
+- Fields (65):
+  - `<IsInOnlineQuest>k__BackingField: System.Boolean`
+  - `<IsResumeSecondMasterOtomo>k__BackingField: System.Boolean`
+  - `<RefUserData>k__BackingField: snow.otomo.OtomoManagerUserData`
+  - `<TimeBombPlayer>k__BackingField: snow.player.PlayerIndex`
+  - `<_MasterOtomoRequestStatus>k__BackingField: snow.otomo.OtomoManager.MasterOtomoRequestStatus`
+  - `<_PreviewOtomoObject>k__BackingField: via.GameObject`
+  - `<_PreviewOtomoPartsObject>k__BackingField: via.GameObject`
+  - `<_ServantOtomoData>k__BackingField: snow.data.OtomoData[]`
+  - `<_TutorialOtomoData>k__BackingField: snow.data.OtomoData[]`
+  - `OtomoCount: System.UInt32`
+  - `OtomoObject: snow.otomo.OtomoBase[]`
+  - `SoundTrg_CommandUse_Whistle: System.Action`1<snow.otomo.OtomoDef.DogCmdID>`
+  - `_CallOtomoToCamera: System.Single`
+  - `_CharamakeOtomoGameObject: via.GameObject[]`
+  - `_CommandDispData: snow.otomo.OtomoDef.OtomoCommandDispData[]`
+  - `_CommandRequestFlag: System.Boolean`
+  - `_ExternalRequests: System.Collections.Generic.List`1<snow.otomo.OtomoDef.ExternalRequestInfo>`
+  - `_LoadStatus: snow.otomo.LoadStatus`
+  - `_MasterOtomoInfo: snow.otomo.OtomoCreateData[]`
+  - `_OtPlayerDamageCallback: snow.otomo.OtomoManager.void__OtPlayerDamageCallback__`
+  - `_OtPlayerHitCallback: snow.otomo.OtomoManager.void__OtPlayerHitCallback__`
+  - `_OtomoReconQuestExp: System.UInt32`
+  - `_PreviewOtomoDataSelectObject: via.GameObject[]`
+  - `_QuestExpEarnList: System.UInt32[,]`
+  - `_RefOtReconManager: snow.otomo.OtomoReconCharaManager`
+  - `_RegisterOtomoList: System.Collections.Generic.List`1<snow.otomo.OtomoBase>`
+  - `_RequestChangeMasterOtomoDataList: System.Collections.Generic.List`1<snow.data.OtomoData>`
+  - `_RequestCreateData: snow.otomo.OtomoCreateData[]`
+  - `_RequestDestroyOtomoList: System.Collections.Generic.List`1<snow.otomo.OtomoBase>`
+  - `_TimeBombChatEnable: snow.otomo.OtomoManager.TimeBombChatPhase`
+  - `_TutorialOtomoInfo: snow.otomo.OtomoCreateData[]`
+  - `_dogCommandRequestId: snow.otomo.OtomoDef.DogCmdID`
+  - `_entryAirouBodyPrefab: System.Collections.Generic.List`1<via.Prefab>`
+  - `_entryAirouEarPrefab: System.Collections.Generic.List`1<via.Prefab>`
+  - `_entryAirouHelmPrefab: System.Collections.Generic.List`1<via.Prefab>`
+  - `_entryAirouTailPrefab: System.Collections.Generic.List`1<via.Prefab>`
+  - `_entryAirouWeaponPrefab: System.Collections.Generic.List`1<via.Prefab>`
+  - `_entryPreviewOtomoDataSelectPrefab: System.Collections.Generic.List`1<via.Prefab>`
+  - `_entryQuestMainPrefab: System.Collections.Generic.List`1<via.Prefab>`
+  - `_entryQuestMainPrefab_DLC: System.Collections.Generic.List`1<via.Prefab>`
+- Methods (169/242 shown):
+  - `<initTutorialOtomoInfo>g__hsv2rgb|140_0(System.Int32 h, System.Int32 s, System.Int32 v) -> via.Color [static]`
+  - `CheckMasterDogCanItemCollect() -> System.Boolean`
+  - `RequestWarpDogToPL(System.Int32 masterID) -> System.Void`
+  - `addOtomoQuestExp(snow.enemy.EnemyDef.EmTypes emType) -> System.Void`
+  - `calcOtomoExpQuestEnd() -> System.Void`
+  - `calcOtomoTotalStatus(snow.otomo.OtomoQuestParam outputParam, snow.data.OtomoData otomoData, snow.otomo.OtomoBase otomoObj, snow.data.OtWeaponData overwriteWeapon, snow.data.OtArmorData overwriteHelm, snow.data.OtArmorData overwriteBody, System.Boolean isCalcKitchenSkill, System.Boolean isCalcHyakuryuSkill) -> System.Void`
+  - `callOtomoToCamera() -> System.Void`
+  - `callbackPlayerDamage(snow.player.PlayerIndex index, System.Single damage, System.Single heal, snow.player.PlayerDamageInfo dmi) -> System.Void`
+  - `callbackPlayerHitEnemy(snow.player.PlayerIndex index, snow.hit.DamageFlowInfoBase calcDamageResult, snow.DamageReceiver.HitInfo hitInfo) -> System.Void`
+  - `cancelOtomoLoad() -> System.Void`
+  - `changeMasterOtomo(snow.otomo.OtomoDef.OtOrder order, snow.otomo.OtomoRequestEquipsData data) -> System.Void`
+  - `changeMasterOtomo(snow.data.OtomoData data) -> System.Void`
+  - `changeOtomoIndex(snow.player.PlayerIndex org, snow.player.PlayerIndex index, System.UInt32 networkId) -> System.Boolean`
+  - `checkIsRequestedChatAction(System.Boolean isAll) -> System.Boolean`
+  - `checkIsRequestedCommand(System.Boolean isAll) -> System.Boolean`
+  - `checkResultOtAirouExist() -> System.Boolean`
+  - `checkSecondOtomoCreateOk() -> System.Boolean`
+  - `checkSecondOtomoResumeOk() -> System.Boolean`
+  - `clearOnlineQuestFlag() -> System.Void`
+  - `clearOtomoQuestExp() -> System.Void`
+  - `convertToOtomoID(snow.player.PlayerIndex index, snow.otomo.OtomoDef.OtOrder order) -> System.Int32`
+  - `copyRequestCreateData(System.Int32 idx) -> snow.otomo.OtomoCreateData`
+  - `createCharamakeOtomo(snow.otomo.OtomoCreateData data, via.GameObject parent) -> System.Collections.IEnumerator`
+  - `createOtomo(System.UInt32 index, snow.otomo.OtomoCreateData createData) -> via.GameObject`
+  - `createOtomoParts(snow.otomo.OtomoCreateData data, snow.otomo.OtomoRequestEquipsData.EquipPack equip_pack, via.Transform root, via.Folder inst_folder) -> System.Void`
+  - `createPacket_RareSupport() -> snow.otomo.OtomoManager.OtomoManagerPacket_RareSupport`
+  - `createPacket_TimeBomb(snow.otomo.OtomoManager.OtomoManagerPacket_TimeBomb.PacketPhase phase) -> snow.otomo.OtomoManager.OtomoManagerPacket_TimeBomb`
+  - `createPreviewOtomo(snow.otomo.OtomoCreateData data, via.GameObject parent, System.Boolean draw_weapon) -> System.Collections.IEnumerator`
+  - `createPreviewOtomoDataSelect(snow.otomo.OtomoCreateData data, via.vec3 pos, via.Quaternion rot, System.Boolean isFirst, System.Boolean draw_weapon) -> System.Collections.IEnumerator`
+  - `createPreviewOtomoParts(snow.otomo.OtomoCreateData data, snow.otomo.OtomoRequestEquipsData.EquipPack type, via.Transform obj_trans, via.GameObject parent) -> System.Collections.IEnumerator`
+  - `createServantOtomo(snow.player.PlayerBase servant, snow.otomo.OtomoSetPresetData presetData) -> System.Void`
+  - `destroyAllCharamakeOtomo() -> System.Void`
+  - `destroyAllOtomo() -> System.Void`
+  - `destroyMasterOtomo(snow.otomo.OtomoDef.OtOrder order) -> System.Void`
+  - `destroyOtomo(snow.otomo.OtomoIndex index) -> System.Void`
+  - `destroyPreviewOtomoDataSelect() -> System.Void`
+  - `destroySecondOtomo() -> System.Void`
+  - `destroySlaveOtomo() -> System.Void`
+  - `duplicateOtomoVoicePrefab(snow.otomo.OtomoDef.OtVariation otType, snow.otomo.OtomoDef.OtVoiceType voiceType) -> via.Prefab`
+  - `entryOtomo(System.UInt32 index, snow.otomo.OtomoBase otomoData) -> System.Void`
+  - `entryOtomoCommand() -> System.Void`
+  - `finishDestroyOtomo(snow.otomo.OtomoIndex index) -> System.Boolean`
+  - `getAllOtomoList() -> System.Collections.Generic.List`1<snow.otomo.OtomoBase>`
+  - `getAnotherOtomo(snow.otomo.OtomoBase self) -> snow.otomo.OtomoBase`
+  - `getAttendantOtomoDataListInQuest() -> snow.data.OtomoData[]`
+  - `getBuffPipeParam(snow.otomo.OtomoDef.SupportActionType type) -> snow.otomo.BuffPipeEffectAirou`
+  - `getBuffPipeParam(snow.otomo.OtomoDef.OtDogItemType type) -> snow.otomo.BuffPipeEffectDogTool`
+  - `getCommandUserData(snow.otomo.OtomoDef.DogCmdID id) -> snow.otomo.OtomoCommandUserData`
+  - `getFirstOtomoQuestDog(System.Int32 masterId) -> snow.otomo.OtomoQuestDog`
+  - `getKitcheSkill_054Param() -> snow.player.KitcheSkill_054`
+  - `getMasterFirstOtomo() -> snow.otomo.OtomoBase`
+  - `getMasterFirstOtomoIndex() -> System.Int32`
+  - `getMasterOtomoInfo(snow.otomo.OtomoDef.OtOrder order) -> snow.otomo.OtomoCreateData`
+  - `getMasterOtomoList(snow.player.PlayerIndex masterIndex) -> System.Collections.Generic.List`1<snow.otomo.OtomoBase>`
+  - `getMasterSecondOtomo() -> snow.otomo.OtomoBase`
+  - `getOtAirouBoomerangColor(snow.data.OtWeaponData.AtkTypes type, snow.data.ElementData.ElementType index) -> via.Color`
+  - `getOtomo(System.Int32 index) -> snow.otomo.OtomoBase`
+  - `getOtomoAirouNum() -> System.UInt32`
+  - `getOtomoByMemberId(snow.player.PlayerIndex index, snow.otomo.OtomoDef.OtOrder order) -> snow.otomo.OtomoBase`
+  - `getOtomoByUniqueID(snow.otomo.OtomoIndex id) -> snow.otomo.OtomoBase`
+  - `getOtomoCommandDispData(snow.otomo.OtomoDef.DogCmdID id) -> snow.otomo.OtomoDef.OtomoCommandDispData`
+  - `getOtomoDog(System.Int32 masterId) -> snow.otomo.OtomoBase`
+  - `getOtomoDogList(System.Int32 masterId) -> System.Collections.Generic.List`1<snow.otomo.OtomoBase>`
+  - `getOtomoDogNum() -> System.UInt32`
+  - `getOtomoExpQuestEnd(snow.otomo.OtomoDef.OtOrder order) -> System.UInt32`
+  - `getOtomoInstanceFolder() -> via.Folder`
+  - `getOtomoListByMemberId(snow.player.PlayerIndex index) -> System.Collections.Generic.List`1<snow.otomo.OtomoBase>`
+  - `getOtomoLobbyAirouList(System.Int32 masterId) -> System.Collections.Generic.List`1<snow.otomo.OtomoLobbyAirou>`
+  - `getOtomoLobbyDogList(System.Int32 masterId) -> System.Collections.Generic.List`1<snow.otomo.OtomoLobbyDog>`
+  - `getOtomoNum(System.Boolean isCountRegister) -> System.UInt32`
+  - `getOtomoPreviewDataSelect(System.Int32 index) -> snow.otomo.OtomoPreviewDataSelect`
+  - `getOtomoQuestAirouList(System.Int32 masterId, System.Boolean isAll) -> System.Collections.Generic.List`1<snow.otomo.OtomoQuestAirou>`
+  - `getOtomoQuestBaseList() -> System.Collections.Generic.List`1<snow.otomo.OtomoQuestBase>`
+  - `getOtomoQuestDogList(System.Int32 masterId, System.Boolean isAll) -> System.Collections.Generic.List`1<snow.otomo.OtomoQuestDog>`
+  - `getOtomoVoicePrefab(snow.otomo.OtomoDef.OtVariation otType, snow.otomo.OtomoDef.OtVoiceType voiceType) -> via.Prefab`
+  - `getPlayerRideItemOffset(snow.otomo.OtomoDef.PlayerRideItemOffsetCategory category) -> via.vec3 [static]`
+  - `getRideAccessOtomoDog(System.Int32 masterId) -> snow.otomo.OtomoBase`
+  - `getServantOtomoData(snow.otomo.OtomoIndex index) -> snow.data.OtomoData`
+  - `getServantOtomoList() -> System.Collections.Generic.List`1<snow.otomo.OtomoBase>`
+  - `getSupportParam(snow.otomo.OtomoDef.SupportActionType type) -> snow.otomo.OtAirouSupportBaseData`
+  - ... (+89 more in JSON)
+
+### `snow.enemy.EnemyCharacterBase`
+- Parent: `snow.CharacterBase`
+- Flags: `Public | Abstract | NativeCtor`
+- Fields (222):
+  - `<ActionEndEvent>k__BackingField: System.Action`2<snow.enemy.EnemyDef.EmActCategory,System.UInt16>`
+  - `<ActionParam>k__BackingField: snow.enemy.EnemyActionParam`
+  - `<ActionSetEvent>k__BackingField: System.Action`2<snow.enemy.EnemyDef.EmActCategory,System.UInt16>`
+  - `<ActionTableParam>k__BackingField: snow.enemy.EnemyActionTableParam`
+  - `<AngerLoopEffect>k__BackingField: snow.enemy.LoopEffectConsignment`
+  - `<AngerParam>k__BackingField: snow.enemy.EnemyAngerParam`
+  - `<AngerSystemBlendMotionController>k__BackingField: snow.enemy.modules.SystemBlendMotionConnectController`
+  - `<ArrangeParam>k__BackingField: snow.enemy.EnemyArrangeParam`
+  - `<BaseHitMarkType>k__BackingField: snow.enemy.EnemyDef.BaseHitMarkType`
+  - `<BlockMoveParam>k__BackingField: snow.enemy.EnemyBlockMoveParam`
+  - `<BlockNoCheckTimer>k__BackingField: System.Single`
+  - `<BloodColor>k__BackingField: snow.enemy.EnemyDef.BloodColor`
+  - `<CameraParam>k__BackingField: snow.enemy.EnemyCameraParam`
+  - `<CatchParam>k__BackingField: snow.enemy.EnemyCatchParam`
+  - `<CollisionParam>k__BackingField: snow.enemy.EnemyCollisionParam`
+  - `<CombatMonsterParam>k__BackingField: snow.enemy.EnemyCombatMonsterParam`
+  - `<ConstShellParam>k__BackingField: snow.enemy.EnemyConstShellParam`
+  - `<CuriaParam>k__BackingField: snow.enemy.EnemyCuriaParam`
+  - `<DamageParam>k__BackingField: snow.enemy.EnemyDamageParam`
+  - `<DieParam>k__BackingField: snow.enemy.EnemyDieParam`
+  - `<EmTypeIndex>k__BackingField: snow.enemy.EnemyDef.EnemyTypeIndex`
+  - `<EnemyDropItemTableDataManager>k__BackingField: System.Collections.Generic.List`1<snow.enemy.EnemyDropItemInfoData.EnemyDropItemTableDataManager>`
+  - `<EnemySoakedInfo>k__BackingField: snow.stage.StuckFloorZone.EnemySoakedInfo`
+  - `<EnemyType>k__BackingField: snow.enemy.EnemyDef.EmTypes`
+  - `<ExitParam>k__BackingField: snow.enemy.EnemyExitParam`
+  - `<FieldParam>k__BackingField: snow.enemy.EnemyFieldParam`
+  - `<FriendCallParam>k__BackingField: snow.enemy.EnemyFriendCallParam`
+  - `<HyakuryuHateGuidedLoopEffect>k__BackingField: snow.enemy.LoopEffectConsignment`
+  - `<HyakuryuParam>k__BackingField: snow.enemy.EnemyHyakuryuParam`
+  - `<IsDummyEnemy>k__BackingField: System.Boolean`
+  - `<IsLateJoinDelayCogLock>k__BackingField: System.Boolean`
+  - `<IsLeadTargetInSafeZone>k__BackingField: System.Boolean`
+  - `<IsLeadTargetInSameBlock>k__BackingField: System.Boolean`
+  - `<IsLeadTargetOnHalfLostRange>k__BackingField: System.Boolean`
+  - `<IsLeadTargetOnLostRange>k__BackingField: System.Boolean`
+  - `<LeadDetectPos>k__BackingField: via.vec3`
+  - `<LeadLoopEffect>k__BackingField: snow.enemy.LoopEffectConsignment`
+  - `<LeadPlayerIndex>k__BackingField: snow.player.PlayerIndex`
+  - `<MarioEndEvent>k__BackingField: System.Action`1<snow.player.PlayerIndex>`
+  - `<MarioParam>k__BackingField: snow.enemy.EnemyMarioParam`
+  - `<MarioStartEvent>k__BackingField: System.Action`1<snow.player.PlayerIndex>`
+  - `<MarionetteDropItemTableDataManager>k__BackingField: snow.enemy.EnemyDropItemInfoData.EnemyDropItemTableDataManager`
+  - `<MarionetteModeDropItemTableDataManager>k__BackingField: snow.enemy.EnemyDropItemInfoData.EnemyDropItemTableDataManager`
+  - `<MaterialParam>k__BackingField: snow.enemy.EnemyMaterialParam`
+  - `<MotSeqParam>k__BackingField: snow.enemy.EnemyMotSeqParam`
+  - `<MotionParam>k__BackingField: snow.enemy.EnemyMotionParam`
+  - `<MoveParam>k__BackingField: snow.enemy.EnemyMoveParam`
+  - `<MysteryParam>k__BackingField: snow.enemy.EnemyMysteryParam`
+  - `<NaviParam>k__BackingField: snow.enemy.EnemyNaviParam`
+  - `<NetworkParam>k__BackingField: snow.enemy.EnemyNetworkParam`
+  - `<OverMysteryParam>k__BackingField: snow.enemy.EnemyOverMysteryParam`
+  - `<PhysicalParam>k__BackingField: snow.enemy.EnemyPhysicalParam`
+  - `<PosRelationCheckResult>k__BackingField: snow.enemy.EnemyDef.PosRelationFloor`
+  - `<PosRelationNearWallAttr>k__BackingField: System.UInt64`
+  - `<PosRelationNearWallDistSq>k__BackingField: System.Single`
+  - `<PosRelationNearWallPos>k__BackingField: via.vec3`
+  - `<ProcessCullingParam>k__BackingField: snow.enemy.EnemyProcessCullingParam`
+  - `<RefEmAngerManager>k__BackingField: snow.enemy.EnemyAngerManager`
+  - `<RefEmBlinkPartsController>k__BackingField: snow.enemy.EnemyBlinkPartsController`
+  - `<RefEmCancelCheck>k__BackingField: snow.enemy.EnemyCancelCheck`
+  - ... (+100 more in JSON)
+- Methods (1316/3385 shown):
+  - `BlockMoveBlockLeaveFlagProcess() -> System.Void`
+  - `ClearRequestShell() -> System.Void`
+  - `CounterAttackBecausePlayerPushedProcess() -> System.Void`
+  - `CreateSetupActionData(snow.enemy.SetupActionInfo setupActionInfo) -> snow.enemy.SetupActionData`
+  - `EnemyBlockMoveInfoSetupUniqueProc() -> System.Void [virtual]`
+  - `EnemyTrainSpeedLimitAdjust(System.Single speed) -> System.Single [virtual]`
+  - `GetShellRequestID() -> System.UInt32`
+  - `InstantiateEnemyDropItemPop(System.Int32 dataTblIndex, via.vec3 instantiatePos, System.Int32 overwritePercentage, System.Nullable`1<via.vec3> landingPoint, snow.enemy.DropEnemyRewardPopModule.RotationAlongGround rotationAlongGroundType, System.Nullable`1<via.Quaternion> instantiateRot, snow.enemy.EnemyDropItemPopBehavior.EnemyDropItemDeleteType deleteType, System.Nullable`1<via.vec3> instantiateScale, System.Boolean isAllowFailure) -> snow.enemy.EnemyDropItemPopBehavior`
+  - `InstantiateEnemyDropItemPopPrefabDirect(via.vec3 instantiatePos, snow.enemy.SystemEnemyDropItemMoveData.ModelTypes modelType, snow.data.LotDataManager.EnemyRewardPopTypes enemyRewardPopType, System.Nullable`1<via.vec3> landingPoint, System.Int32 uniqueId, snow.enemy.DropEnemyRewardPopModule.RotationAlongGround rotationAlongGroundType, System.Nullable`1<via.Quaternion> instantiateRot, snow.enemy.EnemyDropItemPopBehavior.EnemyDropItemDeleteType deleteType, System.Boolean isManagedDropItem, System.Nullable`1<via.vec3> instantiateScale, System.Boolean isAllowFailure) -> snow.enemy.EnemyDropItemPopBehavior`
+  - `InstantiateMarionetteDropItemPop(via.vec3 instantiatePos, System.Boolean isRequestModeReward) -> snow.enemy.EnemyDropItemPopBehavior`
+  - `IsBetweenBlockMoveViaPoints() -> System.Boolean`
+  - `PartsLossHagiPopBehaviorOnGroundEvent(via.vec3 pos, via.physics.MaterialInfo matInfo, snow.enemy.EnemyDef.PartsGroup partsGroup) -> System.Void`
+  - `RequestCloseEyeReflex(snow.enemy.EnemyDef.DamageCategory category) -> System.Void`
+  - `RequestShellCreate(System.Func`1<snow.shell.EnemyShellBase> func, snow.enemy.EnemyDef.EnemyHitIDGroup hitIdGroup, System.Int32 collRSID, System.Int16 marionUniqueDamageIndex) -> System.Void`
+  - `RequestShellCreateCore(System.Func`1<snow.shell.EnemyShellBase> func, System.UInt32 requestId, snow.enemy.EnemyDef.EnemyHitIDGroup hitIdGroup, System.Int32 collRSID, System.Int16 marionUniqueDamageIndex) -> System.Void`
+  - `RequestShellCreateWithID(System.Func`1<snow.shell.EnemyShellBase> func, snow.enemy.EnemyDef.EnemyHitIDGroup hitIdGroup, System.Int32 collRSID, System.Int16 marionUniqueDamageIndex) -> System.UInt32`
+  - `RequestShellDestroy(System.UInt32 requestID) -> System.Void`
+  - `RunRequestShell() -> System.Void`
+  - `SearchBlockViaLinkList(System.UInt32 startBlockNo, System.UInt32 finishBlockNo, snow.enemy.EnemyFieldParam.MoveStatusType status) -> System.Single`
+  - `addBindWire(via.vec3 pullPos, via.Joint connectJoint, snow.enemy.BindWireStrength strength, System.Single time, snow.player.PlayerDefine.MarionetteModeType mode) -> System.Void`
+  - `addBindWireRecvPacketInfo(snow.enemy.EnemyBindWireRecvPacketInfo.ProcType proc, snow.enemy.EnemyBindWireRecvPacketInfo.ExecuteTiming execTiming, snow.enemy.network.EnemyPacketBase packet) -> System.Void`
+  - `addConnectJointBindWire(via.vec3 pullPos, via.Joint connectJoint, via.Joint connectTargetJoint, via.vec3 connectTargetJointOfs, snow.enemy.BindWireStrength strength, System.Single time) -> System.Void`
+  - `addHyakuryuQuestTargetCount() -> System.Void`
+  - `addHyakuryuTargetPlayerModePoint(System.Single damage) -> System.Void`
+  - `addKehaiPointBlockOut(snow.enemy.EnemySearchParam.SearchInfo info) -> System.Void`
+  - `addMarionetteControlWire(via.Joint startJoint, via.Joint connectJoint, snow.player.PlayerIndex index, snow.player.PlayerDefine.MarionetteModeType mode) -> System.Void`
+  - `add_OnGroundPartsLossHagiPopBehaviorEvent(snow.enemy.PartsLossPopBehavior.OnPartsLossPopGroundCallBack value) -> System.Void`
+  - `add_OnMaximumActivityEndSign(void___ value) -> System.Void`
+  - `add__OnGroundPartsLossHagiPopBehaviorEvent(snow.enemy.PartsLossPopBehavior.OnPartsLossPopGroundCallBack value) -> System.Void`
+  - `adjustEnemyMotSpeed() -> System.Void`
+  - `adjustRootPos() -> System.Void`
+  - `appearBlockMoveProcedure(snow.enemy.EnemyBlockMoveData.RouteBlockInfo routeBlockInfo) -> System.Int32`
+  - `applyEnemyMotSpeed() -> System.Void`
+  - `askBlockMoveResult(snow.enemy.EnemyBlockMoveData.RouteBlockInfo routeBlockInfo, System.Int32 blkNo, snow.enemy.EnemyFieldParam.MoveStatusType[] statusList, snow.enemy.EnemyCharacterBase.SearchType searchType) -> System.Int32`
+  - `askBlockMoveResultLongest(System.Int32 blkNo, snow.enemy.EnemyFieldParam.MoveStatusType[] statusList, System.Boolean isReflect) -> System.Void`
+  - `askBlockMoveResultShortest(System.Int32 blkNo, snow.enemy.EnemyFieldParam.MoveStatusType[] statusList, System.Boolean isReflect) -> System.Void`
+  - `blockMoveViaPointFailed() -> System.Void`
+  - `buildBlockMoveActionPacket(snow.enemy.network.EnemyBlockMoveActionPacket packet) -> System.Void`
+  - `calcBlockMovePattern(snow.enemy.EnemyFieldParam.BlockMovePatternType lotChoiceMovePattern, System.Int32 prevRegisterBlockNo, System.Int32 registerBlockNo) -> snow.enemy.EnemyFieldParam.BlockMovePatternType`
+  - `calcDamageCore(snow.enemy.EnemyDamageCalcParam param) -> snow.hit.EnemyCalcDamageInfo.AfterCalcInfo_DamageSide`
+  - `calcNaviTargetPos(via.vec3 tarPos) -> via.vec3`
+  - `calcWarpInsurancePosAdjust(via.vec3 warpPos) -> via.vec3`
+  - `callbackAttackHitEnemy(snow.enemy.EnemyAttackHitResult_Enemy result) -> System.Void [virtual]`
+  - `callbackAttackHitOtomo(snow.enemy.EnemyAttackHitResult_Otomo result) -> System.Void [virtual]`
+  - `callbackAttackHitPlayer(snow.enemy.EnemyAttackHitResult_Player result) -> System.Void [virtual]`
+  - `callbackDamageHitEnemy(snow.enemy.EnemyDamageHitResult_Enemy result) -> System.Void [virtual]`
+  - `callbackDamageHitOtomo(snow.enemy.EnemyDamageHitResult_Otomo result) -> System.Void [virtual]`
+  - `callbackDamageHitPlayer(snow.enemy.EnemyDamageHitResult_Player result) -> System.Void [virtual]`
+  - `callbackUniqueCompleteBlockMove() -> System.Void [virtual]`
+  - `callbackUniquesetRegisterBlockNo() -> System.Void [virtual]`
+  - `canStealItemFromPlayer(snow.player.PlayerBase pl, System.Boolean checkIsMaster) -> System.Boolean`
+  - `cancelAngerBlockMoveRequest() -> System.Void`
+  - `cancelBlockMoveForInvite() -> System.Void`
+  - `cancelRequestBlockMoveProcess() -> System.Void`
+  - `captureEnemyTrap() -> System.Void`
+  - `changeMaster(System.Int32 id, System.Boolean isForceThinkRestart, System.Boolean isInit) -> System.Void`
+  - `changeMasterOffline(System.Int32 id) -> System.Void`
+  - `changeMasterToQuestHost(System.Boolean isForceThinkRestart) -> System.Void`
+  - `checkBlockMoveCauseByHinshi() -> System.Boolean`
+  - `checkBlockMoveCauseByNikuEat() -> System.Boolean`
+  - `checkBlockMoveEm023WanderAround() -> System.Boolean`
+  - `checkBlockMoveEm132_05() -> System.Boolean`
+  - `checkBlockMovePatternNo(snow.enemy.EnemyFieldParam.BlockMovePatternType ckPatternNo) -> System.Boolean`
+  - `checkBlockMoveSpTechnique() -> System.Boolean`
+  - `checkCatchTargetDistance(via.vec3 targetPos) -> System.Boolean`
+  - `checkCombatMonsterBlockInfo(snow.enemy.EnemyCharacterBase em) -> System.Boolean`
+  - `checkCombatMonsterNaviMove() -> System.Boolean`
+  - `checkEnableRequestVibration(System.Boolean isSelf, System.Single enableRange) -> System.Boolean`
+  - `checkEnableTarget(snow.enemy.EnemyCharacterBase target, snow.enemy.EnemyCharacterBase myObj, System.Int32 bossCnt) -> System.Boolean [static]`
+  - `checkEnemyDiscovery() -> System.Void`
+  - `checkEnemyMotSpeedLimit(System.Single setSpeed) -> System.Void`
+  - `checkEnemyStatusOnBlockMove(snow.enemy.aifsm.EnemyStatusCheck.CheckType checkType) -> System.Boolean`
+  - `checkEnemyVisible() -> System.Void`
+  - `checkExitDamagedByOtomoMasterOnly(snow.DamageReceiver.HitInfo hitInfo) -> System.Void`
+  - `checkGrappleBeginSetupParam(snow.enemy.EnemyCharacterBase targetEm) -> snow.enemy.EnemyDef.GrappleCheckResult`
+  - `checkHosyokuBlockMove(snow.enemy.EnemyCharacterBase.HosyokuCheckType ckType) -> System.Boolean`
+  - `checkHyakuryuTargetObjectUpdate() -> System.Boolean`
+  - `checkLeadMovePointEndTarget() -> System.Void`
+  - `checkNoFloorWarp() -> System.Void`
+  - `checkNowHyakuryuTargetHateClear() -> System.Void`
+  - ... (+1236 more in JSON)
+
+### `snow.enemy.EnemyNaviParam.SnowNavigationInfo`
+- Parent: `System.Object`
+- Chain: `via.Object -> System.Object`
+- Flags: `NestedPublic | BeforeFieldInit | LocalHeap | ManagedVTable`
+- Fields (2):
+  - `<DirectionVectorXZ>k__BackingField: via.vec3`
+  - `<PathInfo>k__BackingField: snow.enemy.EnemyNaviParam.SnowPathInfo`
+- Methods (6/6 shown):
+  - `.ctor(via.navigation.NavigationInfo info) -> System.Void`
+  - `get_DirectionVectorXZ() -> via.vec3`
+  - `get_PathInfo() -> snow.enemy.EnemyNaviParam.SnowPathInfo`
+  - `set_DirectionVectorXZ(via.vec3 value) -> System.Void`
+  - `set_PathInfo(snow.enemy.EnemyNaviParam.SnowPathInfo value) -> System.Void`
+  - `setupNavigationInfo(via.navigation.NavigationInfo info) -> System.Void`
+
+### `snow.enemy.EnemyNaviParam.SnowNodeInfo`
+- Parent: `System.Object`
+- Chain: `via.Object -> System.Object`
+- Flags: `NestedPublic | BeforeFieldInit | LocalHeap | ManagedVTable`
+- Fields (6):
+  - `<ID>k__BackingField: System.UInt32`
+  - `<LinkWallNodesToCenterNode>k__BackingField: System.Collections.Generic.List`1<snow.enemy.EnemyNaviParam.SnowNodeInfo>`
+  - `<Normal>k__BackingField: via.vec3`
+  - `<Pos>k__BackingField: via.vec3`
+  - `<Wall>k__BackingField: System.Boolean`
+  - `<WallHeight>k__BackingField: System.Single`
+- Methods (19/19 shown):
+  - `.ctor() -> System.Void`
+  - `.ctor(via.navigation.map.NodeInfo nodeInfo) -> System.Void`
+  - `collectLinkWallNodes(via.navigation.map.NodeInfo wallNodeInfo, System.Collections.Generic.HashSet`1<System.UInt32> wallNodeIDHashSet, System.Collections.Generic.List`1<via.navigation.map.NodeInfo> wallNodeList) -> System.Void`
+  - `findLinkWallNodesToCenterNode(via.navigation.map.NodeInfo wallNodeInfo) -> System.Collections.Generic.List`1<via.navigation.map.NodeInfo>`
+  - `get_ID() -> System.UInt32`
+  - `get_LinkWallNodesToCenterNode() -> System.Collections.Generic.List`1<snow.enemy.EnemyNaviParam.SnowNodeInfo>`
+  - `get_Normal() -> via.vec3`
+  - `get_Pos() -> via.vec3`
+  - `get_Wall() -> System.Boolean`
+  - `get_WallHeight() -> System.Single`
+  - `set_ID(System.UInt32 value) -> System.Void`
+  - `set_LinkWallNodesToCenterNode(System.Collections.Generic.List`1<snow.enemy.EnemyNaviParam.SnowNodeInfo> value) -> System.Void`
+  - `set_Normal(via.vec3 value) -> System.Void`
+  - `set_Pos(via.vec3 value) -> System.Void`
+  - `set_Wall(System.Boolean value) -> System.Void`
+  - `set_WallHeight(System.Single value) -> System.Void`
+  - `setupNodeInfo(via.navigation.map.NodeInfo nodeInfo) -> System.Void`
+  - `setupNodeInfoCommon(via.navigation.map.NodeInfo nodeInfo) -> System.Void`
+  - `setupNodeInfoWall(via.navigation.map.NodeInfo nodeInfo) -> System.Void`
+
+### `snow.enemy.EnemyNaviParam.SnowPathInfo`
+- Parent: `System.Object`
+- Flags: `NestedPublic | BeforeFieldInit | LocalHeap | ManagedVTable`
+- Fields (10):
+  - `<CurrentPortalPos>k__BackingField: System.Nullable`1<via.vec3>`
+  - `<NextGroundNode>k__BackingField: snow.enemy.EnemyNaviParam.SnowNodeInfo`
+  - `<NextGroundPortalPos>k__BackingField: System.Nullable`1<via.vec3>`
+  - `<NextPortalNode>k__BackingField: snow.enemy.EnemyNaviParam.SnowNodeInfo`
+  - `<PathPointCount>k__BackingField: System.UInt32`
+  - `<PrevGroundNode>k__BackingField: snow.enemy.EnemyNaviParam.SnowNodeInfo`
+  - `<PrevPortalPos>k__BackingField: System.Nullable`1<via.vec3>`
+  - `<WallNode>k__BackingField: snow.enemy.EnemyNaviParam.SnowNodeInfo`
+  - `<WallOverInfo>k__BackingField: snow.enemy.EnemyNaviParam.SnowWallOverInfo`
+  - `_NodeType: snow.enemy.EnemyMoveActionController.NodeType`
+- Methods (20/20 shown):
+  - `.ctor(via.navigation.map.PathInfo pathInfo) -> System.Void`
+  - `get_CurrentPortalPos() -> System.Nullable`1<via.vec3>`
+  - `get_NextGroundNode() -> snow.enemy.EnemyNaviParam.SnowNodeInfo`
+  - `get_NextGroundPortalPos() -> System.Nullable`1<via.vec3>`
+  - `get_NextPortalNode() -> snow.enemy.EnemyNaviParam.SnowNodeInfo`
+  - `get_PathPointCount() -> System.UInt32`
+  - `get_PrevGroundNode() -> snow.enemy.EnemyNaviParam.SnowNodeInfo`
+  - `get_PrevPortalPos() -> System.Nullable`1<via.vec3>`
+  - `get_WallNode() -> snow.enemy.EnemyNaviParam.SnowNodeInfo`
+  - `get_WallOverInfo() -> snow.enemy.EnemyNaviParam.SnowWallOverInfo`
+  - `set_CurrentPortalPos(System.Nullable`1<via.vec3> value) -> System.Void`
+  - `set_NextGroundNode(snow.enemy.EnemyNaviParam.SnowNodeInfo value) -> System.Void`
+  - `set_NextGroundPortalPos(System.Nullable`1<via.vec3> value) -> System.Void`
+  - `set_NextPortalNode(snow.enemy.EnemyNaviParam.SnowNodeInfo value) -> System.Void`
+  - `set_PathPointCount(System.UInt32 value) -> System.Void`
+  - `set_PrevGroundNode(snow.enemy.EnemyNaviParam.SnowNodeInfo value) -> System.Void`
+  - `set_PrevPortalPos(System.Nullable`1<via.vec3> value) -> System.Void`
+  - `set_WallNode(snow.enemy.EnemyNaviParam.SnowNodeInfo value) -> System.Void`
+  - `set_WallOverInfo(snow.enemy.EnemyNaviParam.SnowWallOverInfo value) -> System.Void`
+  - `setupPathInfo(via.navigation.map.PathInfo pathInfo) -> System.Void`
+
+### `snow.player.PlayerManager`
+- Parent: `snow.SnowSingletonBehaviorRoot`1<snow.player.PlayerManager>`
+- Flags: `Public | BeforeFieldInit | NativeCtor | ManagedVTable`
+- Fields (79):
+  - `<ChangeRequestPlayerData>k__BackingField: snow.player.PlayerManager.SuccessionPlayer`
+  - `<ChangeRequestPlayerID>k__BackingField: snow.player.PlayerIndex`
+  - `<ChangeRequestPlayerPos>k__BackingField: via.vec3`
+  - `<CharamakeCamCtrl>k__BackingField: snow.player.PlayerCharamakeCameraControl`
+  - `<IsChangeRequestPlayerMaster>k__BackingField: System.Boolean`
+  - `<IsCharamakeRequest>k__BackingField: System.Boolean`
+  - `<PlayerBaseData>k__BackingField: snow.player.PlayerManager.PlayerCreateBaseData[]`
+  - `<PlayerData>k__BackingField: snow.player.PlayerData[]`
+  - `<PlayerParam>k__BackingField: snow.player.PlayerRequestEquipsData[]`
+  - `<PlayerSkill>k__BackingField: snow.player.PlayerSkillList[]`
+  - `<_HelmToHairData>k__BackingField: System.Int32[]`
+  - `<_masterData>k__BackingField: snow.player.PlayerManager.MasterPlayerData`
+  - `IsDestroyPlayer: System.Boolean[]`
+  - `PlayerList: snow.player.PlayerBase[]`
+  - `PlayerListPrivate: snow.player.PlayerBase[]`
+  - `RequestPlayerBuf: snow.player.PlayerManager.RequestPlayer[]`
+  - `_KpiFlags: snow.BitSetFlag`1<snow.player.PlayerManager.KpiFlags>`
+  - `_PlayerUserDataFaceChangeEquip: snow.player.PlayerUserDataFaceChangeEquip`
+  - `_PlayerUserDataItemParameter: snow.player.PlayerUserDataItemParameter`
+  - `_PlayerUserDataSkillParameter: snow.player.PlayerUserDataSkillParameter`
+  - `_PlayerUserDataWireAttackDamage: snow.player.PlayerUserDataWireAttackDamage`
+  - `_PlayerUserDataWireSkillSubtractGage: snow.player.PlayerUserDataWireSkillSubtractGage`
+  - `_ReqLoadLockObj: System.Object`
+  - `_RequestPhotoActionIndex: System.Int16[]`
+  - `_ResultDogPos: via.vec3`
+  - `_ResultPos: via.vec3`
+  - `_createPlayerFolder: via.Folder`
+  - `_debugPlayerReq: snow.player.PlayerRequestEquipsData`
+  - `_loadReqAccessoryManagerState: snow.player.AccessoryManagerState`
+  - `_loadReqAreaNo: snow.stage.StageDef.AreaNoType`
+  - `_loadReqID: snow.player.PlayerIndex`
+  - `_loadReqPos: via.vec3`
+  - `_loadState: snow.player.PlayerManager.LoadStateType`
+  - `entryHairPrefab: via.GameObjectRef`
+  - `savePlayerMaterialCtrlCharaMake: snow.player.PlayerMaterialCtrlCharaMake`
+- Methods (127/159 shown):
+  - `activeResultPlayer() -> System.Void`
+  - `addPlayer(snow.player.PlayerBase player, snow.player.PlayerIndex index) -> System.Void`
+  - `addRequestPhotoActionIndex(snow.player.PlayerDefine.PhotoActionType type) -> System.Void`
+  - `changeMasterPlayerID(snow.player.PlayerIndex id) -> System.Void`
+  - `changePlayerIndex(snow.player.PlayerIndex org, snow.player.PlayerIndex index) -> snow.player.PlayerBase`
+  - `changePlayerNetworkName(snow.player.PlayerIndex index, System.UInt32 networkId) -> System.Void`
+  - `clearMasterPlayerKitchenSkill() -> System.Void`
+  - `copyPlayerParts(via.Transform parent, snow.player.PlayerIndex plIdx) -> System.Void`
+  - `createHairAllObject(via.GameObject parentObj) -> System.Void`
+  - `createHunterWireObj(via.vec3 pos, via.Quaternion rot, snow.player.PlayerHunterWireObj.initParam param, snow.player.PlayerBase owner) -> snow.player.PlayerHunterWireObj`
+  - `createPlayer(snow.player.PlayerIndex index, via.vec3 initPos, System.Boolean isMaster) -> via.GameObject`
+  - `createPlayer(snow.player.PlayerIndex index, via.vec3 initPos, snow.stage.StageDef.AreaNoType areaNo, System.Boolean isMaster) -> via.GameObject`
+  - `createPlayer(snow.player.PlayerIndex index, snow.player.PlayerRequestEquipsData equipsData, via.vec3 initPos, snow.stage.StageDef.AreaNoType areaNo, System.Boolean isMaster) -> via.GameObject`
+  - `createPlayerName(snow.player.PlayerIndex index) -> System.String`
+  - `destroyAllPlayer() -> System.Void`
+  - `destroyPlayer(snow.player.PlayerIndex index) -> System.Void`
+  - `destroyResultPlayerObj() -> System.Void`
+  - `findMasterPlayer() -> snow.player.PlayerBase`
+  - `findMasterPlayerNoLock() -> snow.player.PlayerBase`
+  - `finishDestroyPlayer(snow.player.PlayerIndex index) -> System.Boolean`
+  - `getDrawPlayer(snow.player.PlayerIndex index) -> System.Boolean`
+  - `getFaceChangeEquipFaceIndex(snow.player.PlayerRequestEquipsData equipParam) -> snow.player.FacePrefab`
+  - `getFaceChangeEquipSex(snow.player.PlayerRequestEquipsData equipParam) -> snow.player.PlayerBase.NNSex`
+  - `getFlashlight() -> snow.player.PlayerFlashlight`
+  - `getHasPlayerSkillLvInQuest(snow.player.PlayerIndex index, snow.data.DataDef.PlEquipSkillId skillId) -> System.UInt32`
+  - `getHasPlayerSkillLvInQuestAndTrainingArea(snow.player.PlayerIndex index, snow.data.DataDef.PlEquipSkillId skillId) -> System.UInt32`
+  - `getMasterKitchenSkillLvInQuest(snow.data.DataDef.PlKitchenSkillId skillId) -> System.UInt32`
+  - `getMasterPlayerAreaNo() -> snow.stage.StageDef.AreaNoType`
+  - `getMasterPlayerID() -> snow.player.PlayerIndex`
+  - `getMasterPlayerRequestData() -> System.ValueTuple`2<snow.player.PlayerManager.RequestPlayer,snow.player.PlayerManager.PlayerCreateBaseData>`
+  - `getMasterPlayerSkillLvInQuest(snow.data.DataDef.PlEquipSkillId skillId) -> System.UInt32`
+  - `getPlayer(snow.player.PlayerIndex index) -> snow.player.PlayerBase`
+  - `getPlayerAIStatus(snow.player.PlayerRequestEquipsData equipsData) -> System.Boolean`
+  - `getPlayerNoLock(snow.player.PlayerIndex index) -> snow.player.PlayerBase`
+  - `getPlayerSexType(snow.player.PlayerRequestEquipsData equipsData) -> snow.player.PlayerBase.PlSex`
+  - `getPlayerWeaponType(snow.player.PlayerRequestEquipsData equipsData) -> snow.player.PlayerWeaponType`
+  - `getRequestPhotoActionIndex(snow.player.PlayerDefine.PhotoActionType type) -> System.Int16`
+  - `getUpdatePlayer(snow.player.PlayerIndex index) -> System.Boolean`
+  - `get_ChangeRequestPlayerData() -> snow.player.PlayerManager.SuccessionPlayer`
+  - `get_ChangeRequestPlayerID() -> snow.player.PlayerIndex`
+  - `get_ChangeRequestPlayerPos() -> via.vec3`
+  - `get_CharamakeCamCtrl() -> snow.player.PlayerCharamakeCameraControl`
+  - `get_IsChangeRequestPlayerMaster() -> System.Boolean`
+  - `get_IsCharamakeRequest() -> System.Boolean`
+  - `get_PlayerBaseData() -> snow.player.PlayerManager.PlayerCreateBaseData[]`
+  - `get_PlayerData() -> snow.player.PlayerData[]`
+  - `get_PlayerParam() -> snow.player.PlayerRequestEquipsData[]`
+  - `get_PlayerSkill() -> snow.player.PlayerSkillList[]`
+  - `get_RefItemParameter() -> snow.player.PlayerUserDataItemParameter`
+  - `get_RefSkillParameter() -> snow.player.PlayerUserDataSkillParameter`
+  - `get_RefWireAttackDamageData() -> snow.player.PlayerUserDataWireAttackDamage`
+  - `get_RefWireSkillSubtractGageData() -> snow.player.PlayerUserDataWireSkillSubtractGage`
+  - `get__HelmToHairData() -> System.Int32[]`
+  - `get__masterData() -> snow.player.PlayerManager.MasterPlayerData`
+  - `hasAnyoneHighestKitchenSkillInQuest(snow.data.DataDef.PlKitchenSkillId skillId) -> System.UInt32`
+  - `hasAnyoneKitchenSkillInQuest(snow.data.DataDef.PlKitchenSkillId skillId) -> System.Boolean`
+  - `hasMasterKitchenSkillInQuest(snow.data.DataDef.PlKitchenSkillId skillId) -> System.Boolean`
+  - `hasMasterPlayerHyakuryuSkillInQuest(snow.data.DataDef.PlHyakuryuSkillId skillId) -> System.Boolean`
+  - `hasMasterPlayerSkillInQuest(snow.data.DataDef.PlEquipSkillId skillId, System.UInt32 skillLv) -> System.Boolean`
+  - `hasPlayerHyakuryuSkillInQuest(snow.player.PlayerIndex index, snow.data.DataDef.PlHyakuryuSkillId skillId) -> System.Boolean`
+  - `hasPlayerHyakuryuSkillInQuestAndTrainingArea(snow.player.PlayerIndex index, snow.data.DataDef.PlHyakuryuSkillId skillId) -> System.Boolean`
+  - `hasPlayerSkillInQuest(snow.player.PlayerIndex index, snow.data.DataDef.PlEquipSkillId skillId, System.UInt32 skillLv) -> System.Boolean`
+  - `initNormalQuestStart() -> System.Void`
+  - `initializePlayerCreateBaseData() -> System.Void`
+  - `instanciatePlayerParts(via.Transform parent, snow.player.PlayerRequestEquipsData equipData) -> System.Void`
+  - `instantiatePlayerParts(via.Transform parent, snow.player.PlayerRequestEquipsData.EquipPack equipPackId, snow.player.PlayerRequestEquipsData equipsData, via.vec3 initPos) -> via.GameObject`
+  - `isActiveAllPlayer() -> System.Boolean`
+  - `isHairAllObject() -> System.Boolean`
+  - `isReadyPlayer(snow.player.PlayerIndex index) -> System.Boolean`
+  - `isReadyPlayerLoad() -> System.Boolean`
+  - `isReadyPlayerLoadState() -> System.Boolean`
+  - `isReqPlayerLoad(snow.player.PlayerRequestEquipsData equipsData) -> System.Boolean`
+  - `isReqPlayerLoad(snow.player.PlayerIndex index) -> System.Boolean`
+  - `isResultPlayerObj() -> System.Boolean`
+  - `isSameReqPrefabWithOtherPlayer(snow.player.PlayerRequestEquipsData.EquipPack type, System.Int32 index) -> System.Boolean`
+  - `jumpScene() -> System.Void`
+  - `removePlayer(snow.player.PlayerBase player) -> System.Void`
+  - `reqPlayer(snow.player.PlayerIndex index) -> System.Void`
+  - `reqPlayer(snow.player.PlayerRequestEquipsData equipsData) -> System.Void`
+  - `requestChangePlayerLoad(snow.player.PlayerIndex index, snow.player.PlayerRequestEquipsData data) -> System.Boolean`
+  - ... (+47 more in JSON)
+
+### `snow.enemy.EnemyManager`
+- Parent: `snow.SnowSingletonBehaviorRoot`1<snow.enemy.EnemyManager>`
+- Flags: `Public | BeforeFieldInit | NativeCtor | ManagedVTable`
+- Fields (193):
+  - `<ArbiterEnemyDropItemPopBehaviorList>k__BackingField: System.Collections.Generic.List`1<snow.enemy.EnemyDropItemPopBehavior>`
+  - `<BlockMoveController>k__BackingField: snow.enemy.EnemyExternalBlockMoveController`
+  - `<CombatMonsterSystem>k__BackingField: snow.enemy.EnemyCombatMonsterManager`
+  - `<HyakuryuSystem>k__BackingField: snow.enemy.EnemyHyakuryuSystemManager`
+  - `<IsQuestHostOld>k__BackingField: System.Boolean`
+  - `<IsQuestOnline>k__BackingField: System.Boolean`
+  - `<IsQuestOnlineOld>k__BackingField: System.Boolean`
+  - `<IsResetTargetMarionetteTimerRequest>k__BackingField: System.Boolean`
+  - `<LateJoinSyncSystem>k__BackingField: snow.enemy.EnemyManager.LateJoinSyncManager`
+  - `<SequenceRegisterSystem>k__BackingField: snow.enemy.EnemySequenceRegisterManager`
+  - `<StageFilterSystem>k__BackingField: snow.enemy.EnemyManager.EnemyStageImagePlaneFilterManager`
+  - `<_BlockPopList>k__BackingField: System.Collections.Generic.List`1<snow.enemy.EnemyManager.ItemPopWork>`
+  - `<_Ems093MimicDeleteList>k__BackingField: System.Collections.Generic.List`1<snow.enemy.Ems093MimicWork>`
+  - `<_Ems093MimicWork>k__BackingField: System.Collections.Generic.List`1<snow.enemy.Ems093MimicWork>`
+  - `<_MureDeleteList>k__BackingField: System.Collections.Generic.List`1<snow.enemy.EnemyManager.MureWork>`
+  - `<_MureWork>k__BackingField: System.Collections.Generic.List`1<snow.enemy.EnemyManager.MureWork>`
+  - `<_TerritoryPopList>k__BackingField: System.Collections.Generic.List`1<snow.enemy.EnemyManager.ItemPopWork>`
+  - `<_summonList>k__BackingField: System.Collections.Generic.List`1<snow.enemy.EnemyManager.ZakoCallData>`
+  - `BlockDistanceGroup: System.Boolean` (Private | Static | Literal | ExposeMember)
+  - `BlockDistanceList: System.Int32[,]`
+  - `BlockMoveGroup: System.Boolean` (Private | Static | Literal | ExposeMember)
+  - `BossPacketStackNum: System.Int32` (FamANDAssem | Family | Static | Literal)
+  - `DebugAllEnemyCreateToolGroup: System.Boolean` (Private | Static | Literal | ExposeMember)
+  - `DebugEnemyCreateGroup: System.Boolean` (Private | Static | Literal | ExposeMember)
+  - `DebugEntryBlockMove: System.Boolean` (Private | Static | Literal | ExposeMember)
+  - `DebugHinshiBlockMove: System.Boolean` (Private | Static | Literal | ExposeMember)
+  - `DebugInviteBlockMove: System.Boolean` (Private | Static | Literal | ExposeMember)
+  - `DebugLeavingBlockMove: System.Boolean` (Private | Static | Literal | ExposeMember)
+  - `DebugNaviMoveToolGroup: System.Boolean` (Private | Static | Literal | ExposeMember)
+  - `DebugStaminaRecoverBlockMove: System.Boolean` (Private | Static | Literal | ExposeMember)
+  - `DebugThinkNaviMeshGroup: System.Boolean` (Private | Static | Literal | ExposeMember)
+  - `EnemyConvertIndex: System.Collections.Generic.Dictionary`2<snow.enemy.EnemyDef.EmTypes,snow.enemy.EnemyDef.EnemyTypeIndex>` (Private | Static | InitOnly)
+  - `InvalidEnemyIndexCache: System.Int32` (Private | Static | Literal)
+  - `MAX_BLOCK_NUM: System.Int32` (FamANDAssem | Family | Static | Literal)
+  - `MapDataGroup: System.Boolean` (Private | Static | Literal | ExposeMember)
+  - `OtomoRelatedGroup: System.Boolean` (Private | Static | Literal | ExposeMember)
+  - `PlayerRelatedGroup: System.Boolean` (Private | Static | Literal | ExposeMember)
+  - `_AdjustMotionData: snow.enemy.EnemyAdjustMotionData`
+  - `_ArbiterEnemyDropItemPopBehaviorListLockObj: System.Object`
+  - `_BossEnemyList: System.Collections.Generic.List`1<snow.enemy.EnemyCharacterBase>`
+  - `_BossInitSetDataList: snow.BossInitSetPosSetData[]`
+  - `_BossRandomScale: snow.enemy.EnemyBossRandomScaleData`
+  - `_BossSearchViewSetFlag: System.UInt32`
+  - `_CombatMonsterLockObj: System.Object`
+  - `_CombatMonsterSystemData: snow.enemy.EnemyCombatMonsterSystemData`
+  - `_CombatSystemData: snow.enemy.EnemyCombatSystemData`
+  - `_CommonMotionData: snow.enemy.EnemyCommonMotionData`
+  - `_ConditionPresetData: snow.enemy.EnemyConditionPresetData`
+  - `_ConstMureBossMissing: System.Int32` (FamANDAssem | Family | Static | Literal)
+  - `_DragonSpeciesData: snow.enemy.SystemEnemyDragonSpeciesData`
+  - `_EffectKillPhase: snow.enemy.EnemyDef.EffectKillPhase`
+  - `_EmSetLockObj: System.Object`
+  - `_EnableMapUserDataComponent: System.Boolean`
+  - `_EnemyBossInitLotData: snow.enemy.EnemyBossInitSetData[]`
+  - `_EnemySetInfoList: System.Collections.Generic.List`1<snow.enemy.EnemySetInfo>`
+  - `_ExistBossDropEnemyRewardPopList: System.Collections.Generic.List`1<snow.enemy.EnemyDropItemPopBehavior>`
+  - `_ExistBossDropEnemyRewardPopListLockObj: System.Object`
+  - `_ExistMarionetteDropEnemyRewardPopList: System.Collections.Generic.List`1<snow.enemy.EnemyDropItemPopBehavior>`
+  - `_ExistMarionetteDropEnemyRewardPopListLockObj: System.Object`
+  - `_ExistMarionetteModeDropEnemyRewardPopList: System.Collections.Generic.List`1<snow.enemy.EnemyDropItemPopBehavior>`
+  - ... (+74 more in JSON)
+- Methods (435/1246 shown):
+  - `<createQuestZakoEnemy>b__1107_0(snow.enemy.EnemySetInfo emSetInfo) -> System.Void`
+  - `BlockDistanceProcess() -> System.Void`
+  - `CheckFollowPos(via.vec3 followPos, via.vec3 ParentPos) -> System.Void`
+  - `GetBlinkParam(System.UInt32 index) -> snow.enemy.BlinkParam`
+  - `GetFollowMemberWork(snow.enemy.EnemyManager.MureWork data, System.Int32 uniqueId) -> snow.enemy.EnemyManager.MureFollowMemberWork`
+  - `IsArenaQuest() -> System.Boolean`
+  - `IsPreyingBlockBit(System.Int32 blockNo) -> System.Boolean`
+  - `IssuedNaviStartCount() -> System.Void`
+  - `OnLeaveQuest(System.Int32 index, snow.LobbyManager.HallStatus hallStatus, via.network.session.MemberInfo memInfo) -> System.Void`
+  - `SetOffIsPreyingBlockBit(System.Int32 blockNo) -> System.Void`
+  - `SetOnIsPreyingBlockBit(System.Int32 blockNo) -> System.Boolean`
+  - `addArbiterEnemyDropItemPopBehaviorList(snow.enemy.EnemyDropItemPopBehavior newDropItemPopBehavior) -> System.Void`
+  - `addExistDropEnemyRewardPopList(snow.enemy.EnemyManager.DropItemType dropItemType, snow.enemy.EnemyDropItemPopBehavior newDropEnemyRewardPopBehavior) -> System.Void`
+  - `allBossEnemyAnger() -> System.Void`
+  - `allDestroyEnemyInstance() -> System.Void`
+  - `cbAfterMapActivation_SetupMapRelation() -> System.Void`
+  - `cbIsBusyWithMapActivation_SetupPopRelation() -> System.Void`
+  - `cbQuestMapManagerAwake() -> System.Void`
+  - `cbQuestMapManagerDestroy() -> System.Void`
+  - `checkAbsenceMaster() -> System.Void`
+  - `checkActiveRegisterReserveEnemy() -> System.Void`
+  - `checkChangeMaster() -> System.Void`
+  - `checkChangeQuestHostMasterSync() -> System.Void`
+  - `checkChangeQuestPlayerCount() -> System.Boolean`
+  - `checkInSafeAreaFromEm135Vacuum(via.vec3 pos) -> System.Boolean`
+  - `checkLeaveChangeMasterInfo(System.Int32 id) -> System.Void`
+  - `checkOtomoKehaiHateUpdate(snow.otomo.OtomoBase ot) -> System.Boolean`
+  - `checkPlayerKehaiHateUpdate(snow.player.PlayerQuestBase pl) -> System.Boolean`
+  - `checkVsBossMonsterContactManager() -> System.Void`
+  - `ckPermitCombatMonsterQuest() -> System.Boolean`
+  - `clearBossSearchViewSetFlag(System.Int32 index) -> System.Void`
+  - `clearEnemyCreateInstance() -> System.Void`
+  - `clearEnemySetInfoList() -> System.Void`
+  - `clearQuestManageInfo() -> System.Void`
+  - `clearRequestLoadEnemyList() -> System.Void`
+  - `convertEnemyType(snow.enemy.EnemyDef.EnemyTypeIndex typeIndex) -> snow.enemy.EnemyDef.EmTypes`
+  - `convertEnemyTypeIndex(snow.enemy.EnemyDef.EmTypes types) -> snow.enemy.EnemyDef.EnemyTypeIndex`
+  - `createEmTypesBoss(snow.enemy.EnemyDef.EmGenus genus, snow.enemy.EnemyDef.EmSpecies species) -> snow.enemy.EnemyDef.EmTypes`
+  - `createEmTypesZako(snow.enemy.EnemyDef.EmGenus genus, snow.enemy.EnemyDef.EmSpecies species) -> snow.enemy.EnemyDef.EmTypes`
+  - `createEnemy(snow.enemy.EnemyDef.EmTypes emType, via.vec3 setPos, System.Single degY) -> snow.enemy.EnemyCharacterBase`
+  - `createEnemyFromSetInfo(snow.enemy.EnemySetInfo emSetInfo, snow.enemy.EnemyDef.EnemySetType setType, System.Int32 summonBossId) -> snow.enemy.EnemyCharacterBase`
+  - `createEnemyFromSetInfoNetSend(snow.enemy.EnemySetInfo emSetInfo, System.Boolean isHyakuryu, snow.enemy.EnemyDef.EnemySetType settype, System.Int32 summonBossId) -> snow.enemy.EnemyCharacterBase`
+  - `createEnemyHyakuryuEnemySetInfo(snow.enemy.EnemySetInfo emSetInfo) -> System.Void`
+  - `createEnemySetInfo(snow.quest.EnemySetParam setParam) -> snow.enemy.EnemySetInfo`
+  - `createEnemySetInfoSimple(snow.enemy.EnemyDef.EmTypes emType, via.vec3 pos) -> snow.enemy.EnemySetInfo`
+  - `createEnemySetInfo_Dummy() -> snow.enemy.EnemySetInfo`
+  - `createEnemyTypeIndexBoss(snow.enemy.EnemyDef.EmGenus genus, snow.enemy.EnemyDef.EmSpecies species) -> snow.enemy.EnemyDef.EnemyTypeIndex`
+  - `createEnemyTypeIndexZako(snow.enemy.EnemyDef.EmGenus genus, snow.enemy.EnemyDef.EmSpecies species) -> snow.enemy.EnemyDef.EnemyTypeIndex`
+  - `createQuestZakoEnemy() -> System.Void`
+  - `destroyEnemy(snow.enemy.EnemyCharacterBase enemy) -> System.Void`
+  - `destroyEnemyGameObject(snow.enemy.EnemyCharacterBase em) -> System.Void`
+  - `detectLeadFollowPlayer() -> System.Void`
+  - `endLeadFollowPlayer(System.Int32 playerIndex, System.Int32 uniqueId) -> System.Void`
+  - `entryBossEnemy(snow.enemy.EnemyCharacterBase boss_enemy) -> System.Boolean`
+  - `entryEnemyList(snow.enemy.EnemyCharacterBase enemy) -> System.Void`
+  - `entryZakoEnemy(snow.enemy.EnemyCharacterBase zakoEnemy) -> System.Boolean`
+  - `enumerateEnemies(System.Func`2<snow.enemy.EnemyCharacterBase,System.Boolean> filter) -> System.Collections.Generic.IEnumerable`1<snow.enemy.EnemyCharacterBase>`
+  - `establishRequestEnemy() -> System.Void`
+  - `existBossEnemyFriendList(System.Collections.Generic.List`1<snow.enemy.EnemyDef.EmTypes> list, System.Int32 myUniqueID) -> System.Boolean`
+  - `findAllEnemy(System.Int32 uniqueId) -> snow.enemy.EnemyCharacterBase`
+  - `findBlockMovePosSetData(snow.QuestMapManager.MapNoType mapNo) -> snow.BlockMovePosSetData`
+  - `findBlockMoveViaPointData(snow.QuestMapManager.MapNoType mapNo) -> snow.enemy.EnemyViaPointConnectionData`
+  - `findBossEnemEmTypes(snow.enemy.EnemyDef.EmTypes type) -> snow.enemy.EnemyCharacterBase`
+  - `findBossEnemy(System.Int32 uniqueId) -> snow.enemy.EnemyCharacterBase`
+  - `findBossEnemyTypeIndex(snow.enemy.EnemyDef.EnemyTypeIndex index) -> snow.enemy.EnemyCharacterBase`
+  - `findBossEnemyUniqueId(System.Int32 uniqueId) -> snow.enemy.EnemyCharacterBase`
+  - `findBossInitPosition(snow.enemy.EnemyBossInitSetData.SetInfo inInfo, System.Int32 index) -> snow.EnemyBossInitSetInfo`
+  - `findBossInitPosition(System.Int32 blkNo, System.Int32 id, snow.QuestMapManager.MapNoType mapNo, System.Boolean isSafety) -> snow.EnemyBossInitSetInfo`
+  - `findBossInitSetInfo(snow.enemy.EnemyDef.EnemyTypeIndex typeIndex, snow.QuestMapManager.MapNoType mapNo, System.String searchName) -> snow.enemy.EnemyBossInitSetData.SetInfo`
+  - `findBossInitSetInfoFirstData(snow.enemy.EnemyDef.EnemyTypeIndex typeIndex) -> snow.enemy.EnemyBossInitSetData.SetInfo`
+  - `findBossInitSetPosSetData(snow.QuestMapManager.MapNoType mapNo) -> snow.BossInitSetPosSetData`
+  - `findBossSameBlockMarioStart(System.Int32 blkNo) -> snow.enemy.EnemyCharacterBase`
+  - `findCallZakoInfo(snow.enemy.EnemyDef.EmTypes type) -> snow.enemy.EnemyCallZakoData.CallZakoInfo`
+  - `findCenterPointInfo(System.UInt32 blockNo) -> snow.EnemyNaviViaPointInfo`
+  - `findEm089GrappleStartPosData(System.Int32 blockNo, System.Boolean isSurpriseOnly) -> snow.EnemyGrappleStartPosSetData.GrapplePosInfo`
+  - `findEms090GatewayList(System.UInt32 teriNo) -> System.Collections.Generic.List`1<snow.EnemyGatewayInfo>`
+  - `findEnemy(System.Int32 uniqueId) -> snow.enemy.EnemyCharacterBase`
+  - `findEnemyCharacterDummy(System.Int32 uniqueId) -> snow.enemy.EnemyCharacterDummy`
+  - `findEnemyCommonPosSetData() -> snow.EnemyCommonPosSetData`
+  - `findEnemyCommonPosition(System.Int32 blkNo, System.Int32 id) -> snow.EnemyCommonPosInfo`
+  - ... (+355 more in JSON)
+
+### `snow.QuestMapManager`
+- Parent: `snow.SnowSingletonBehaviorRoot`1<snow.QuestMapManager>`
+- Chain: `via.Object -> System.Object -> via.Component -> via.Behavior`
+- Flags: `Public | BeforeFieldInit | NativeCtor`
+- Fields (8):
+  - `_MapNames: System.String[]` (FamANDAssem | Family | Static | InitOnly)
+  - `_QuestMapFolder: via.Folder`
+  - `_activateState: snow.QuestMapManager.ActivateState`
+  - `_currentMapNo: snow.QuestMapManager.MapNoType`
+  - `_isMapSwitching: System.Boolean`
+  - `_mapList: System.Collections.Generic.List`1<via.Folder>`
+  - `_nextMapNo: snow.QuestMapManager.MapNoType`
+  - `_previousMapNo: snow.QuestMapManager.MapNoType`
+- Methods (15/15 shown):
+  - `.cctor() -> System.Void [static]`
+  - `.ctor() -> System.Void`
+  - `awake() -> System.Void [virtual]`
+  - `getCurrentMapFolder() -> via.Folder`
+  - `get_CurrentMapNo() -> snow.QuestMapManager.MapNoType`
+  - `get_IsMapSwitching() -> System.Boolean`
+  - `isExistMap(snow.QuestMapManager.MapNoType mapNo) -> System.Boolean`
+  - `isIdle() -> System.Boolean`
+  - `isReady() -> System.Boolean`
+  - `jump(snow.QuestMapManager.MapNoType mapNo) -> System.Void`
+  - `onDestroy() -> System.Void [virtual]`
+  - `onEndMapActivation() -> System.Void`
+  - `onQuestEnd() -> System.Void`
+  - `start() -> System.Void [virtual]`
+  - `update() -> System.Void [virtual]`

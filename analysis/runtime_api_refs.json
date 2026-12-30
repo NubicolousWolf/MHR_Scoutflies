@@ -1,0 +1,2900 @@
+{
+  "snow.CameraManager": {
+    "parent": "snow.SnowSingletonBehaviorRoot`1<snow.CameraManager>",
+    "flags": "Public | BeforeFieldInit | NativeCtor | ManagedVTable",
+    "id": 90161,
+    "fields": {
+      "<_RefDemoCameraBehavior>k__BackingField": {
+        "type": "snow.camera.DemoCamera",
+        "flags": "Private"
+      },
+      "<_RefGameCameraBehavior>k__BackingField": {
+        "type": "snow.GameCamera",
+        "flags": "Private"
+      },
+      "Action_FastTravelStart": {
+        "type": "System.Action",
+        "flags": "FamANDAssem | Family"
+      },
+      "Action_FastTravelStart_Angle": {
+        "type": "System.Single",
+        "flags": "FamANDAssem | Family | ExposeMember"
+      },
+      "Action_FastTravelStart_Pos": {
+        "type": "via.vec3",
+        "flags": "FamANDAssem | Family | ExposeMember"
+      },
+      "_CameraComponentInfoList": {
+        "type": "snow.CameraManager.CameraComponentInfo[]",
+        "flags": "Private | ExposeMember"
+      },
+      "_CameraTargetList": {
+        "type": "System.Collections.Generic.List`1<via.GameObject>",
+        "flags": "Private"
+      },
+      "_CameraTargetLockObj": {
+        "type": "System.Object",
+        "flags": "Private"
+      },
+      "_CollisionParam": {
+        "type": "snow.camera.CameraUserData_CollisionParam",
+        "flags": "Private | ExposeMember"
+      },
+      "_DefaultParameter": {
+        "type": "snow.camera.CameraUserData_DefaultParameter",
+        "flags": "Private | ExposeMember"
+      },
+      "_Event_AfterAreaActivation_Village": {
+        "type": "System.Action",
+        "flags": "Private"
+      },
+      "_Event_AfterMapActivation_Quest": {
+        "type": "System.Action",
+        "flags": "Private"
+      },
+      "_Event_QuestPlayerLoadSyncAfter": {
+        "type": "System.Action",
+        "flags": "Private"
+      },
+      "_GS_BEHAVIOR_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": true
+      },
+      "_GS_BehaviorReference_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": false
+      },
+      "_GS_COMPONENT_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": true
+      },
+      "_GS_ComponentReference_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": false
+      },
+      "_GS_ConfirmationParam_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": false
+      },
+      "_GS_Debug_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": false
+      },
+      "_GS_DummyObject_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": false
+      },
+      "_GS_End_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": true
+      },
+      "_GS_FSM_FIELD_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": false
+      },
+      "_GS_FSM_FIELD_END_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": false
+      },
+      "_GS_FishingPoint_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": false
+      },
+      "_GS_GameProgress_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": false
+      },
+      "_GS_UserData_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": false
+      },
+      "_GameProgress_GetOwl": {
+        "type": "System.Boolean",
+        "flags": "Private | ExposeMember"
+      },
+      "_IsActivationList": {
+        "type": "System.Boolean[]",
+        "flags": "Private | ExposeMember"
+      },
+      "_IsActiveDroneCamera": {
+        "type": "System.Boolean",
+        "flags": "Private | ExposeMember"
+      },
+      "_IsActiveFreeCamera": {
+        "type": "System.Boolean",
+        "flags": "Private | ExposeMember"
+      },
+      "_IsCanPlayerRevival": {
+        "type": "System.Boolean",
+        "flags": "FamANDAssem | Family | ExposeMember"
+      },
+      "_IsFastTravelDemo": {
+        "type": "System.Boolean",
+        "flags": "Private | ExposeMember"
+      },
+      "_IsPlayerDie": {
+        "type": "System.Boolean",
+        "flags": "Private | ExposeMember"
+      },
+      "_IsQuestStartDemo": {
+        "type": "System.Boolean",
+        "flags": "Private | ExposeMember"
+      },
+      "_IsQuestStartOnline": {
+        "type": "System.Boolean",
+        "flags": "Private | ExposeMember"
+      },
+      "_IsTentIn": {
+        "type": "System.Boolean",
+        "flags": "Private | ExposeMember"
+      },
+      "_IsTransportNekotaku": {
+        "type": "System.Boolean",
+        "flags": "Private | ExposeMember"
+      },
+      "_MarionetteType": {
+        "type": "snow.CameraManager.MarionetteType",
+        "flags": "Private | ExposeMember"
+      },
+      "_NowCameraType": {
+        "type": "snow.CameraManager.CameraType",
+        "flags": "Private | ExposeMember"
+      },
+      "_OldCameraType": {
+        "type": "snow.CameraManager.CameraType",
+        "flags": "Private | ExposeMember"
+      },
+      "_OutlineColorData": {
+        "type": "snow.camera.CameraUserData_OutlineColor",
+        "flags": "Private | ExposeMember"
+      },
+      "_PlayerWarpPosAngY": {
+        "type": "System.Tuple`2<via.vec3,System.Single>",
+        "flags": "Private"
+      },
+      "_RefCameraAdjustCollision": {
+        "type": "snow.camera.CameraAdjustCollision",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefCameraAdjustHorizonOffset": {
+        "type": "snow.camera.CameraAdjustHorizonOffset",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefCameraAdjustSlopeAngle": {
+        "type": "snow.camera.CameraAdjustSlopeAngle",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefCameraDissolveStage": {
+        "type": "snow.camera.CameraDissolveStage",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefCameraFsmVariables": {
+        "type": "snow.camera.CameraFsmVariables",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefCameraInput": {
+        "type": "snow.camera.CameraInput",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefCameraInterpolation": {
+        "type": "snow.camera.CameraInterpolation",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefCameraInterrupt": {
+        "type": "snow.camera.CameraInterrupt",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefCameraLight": {
+        "type": "via.render.SpotLight",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefCameraParam_StaticData": {
+        "type": "snow.camera.CameraParam_StaticData",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefCameraParam_UserData": {
+        "type": "snow.camera.CameraParam_UserData",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefCameraSituationCheck": {
+        "type": "snow.camera.CameraSituationCheck",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefCameraUIHelper": {
+        "type": "snow.camera.CameraUIHelper",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefCameraVibration": {
+        "type": "snow.camera.CameraVibration",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefDroneCameraBehavior": {
+        "type": "snow.camera.DroneCamera",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefDummyObject": {
+        "type": "via.GameObject",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefFishinPointPopMarker": {
+        "type": "snow.access.StageFacilityPopMarker",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefFishingPointBehavior": {
+        "type": "snow.stage.pop.FishingPoint",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefFixedCameraBehavior": {
+        "type": "snow.camera.FixedCamera",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefFixedCameraFsmController": {
+        "type": "snow.CameraFsmController",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefFreeCameraBehavior": {
+        "type": "snow.camera.FreeCameraBehavior",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefHeatEndEnemy": {
+        "type": "snow.enemy.EnemyCharacterBase",
+        "flags": "FamANDAssem | Family | ExposeMember"
+      },
+      "_RefMarionetteEnemy": {
+        "type": "snow.enemy.EnemyCharacterBase",
+        "flags": "FamANDAssem | Family | ExposeMember"
+      },
+      "_RefPhotoCameraBehavior": {
+        "type": "snow.camera.PhotoCamera",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefPhotoTextureControl": {
+        "type": "snow.camera.Test_PhotoTextureControl",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefPlAccessProps": {
+        "type": "snow.stage.props.PropsBase",
+        "flags": "FamANDAssem | Family | ExposeMember"
+      },
+      "_RefPlayerCameraBehavior": {
+        "type": "snow.camera.PlayerCamera",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefPlayerCameraFsmController": {
+        "type": "snow.CameraFsmController",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefPreviewCameraBehavior_Equip": {
+        "type": "snow.camera.PreviewCamera",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefPreviewCameraBehavior_Main": {
+        "type": "snow.camera.PreviewCamera",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefRestraintEnemy": {
+        "type": "snow.enemy.EnemyCharacterBase",
+        "flags": "FamANDAssem | Family | ExposeMember"
+      },
+      "_RefTargetCameraManager": {
+        "type": "snow.camera.TargetCameraManager",
+        "flags": "Private | ExposeMember"
+      },
+      "_RequestTransitionToCamera": {
+        "type": "snow.CameraManager.RequestTransitionToCamera",
+        "flags": "Private | ExposeMember"
+      },
+      "_RequestTransitionToPlayer": {
+        "type": "snow.CameraManager.RequestTransitionToPlayer",
+        "flags": "Private | ExposeMember"
+      },
+      "_SaveTargetEnemyPartsDataIndex": {
+        "type": "System.Int32",
+        "flags": "Private | ExposeMember"
+      },
+      "_SaveTargetEnemyUniqueId": {
+        "type": "System.Int32",
+        "flags": "Private | ExposeMember"
+      },
+      "_SetLog": {
+        "type": "System.Action`2<snow.CameraManager.LogType,System.String>",
+        "flags": "Private"
+      },
+      "_TempPlayerCameraVec": {
+        "type": "via.vec3",
+        "flags": "Private"
+      },
+      "dofDistancebuf": {
+        "type": "System.Single",
+        "flags": "FamANDAssem | Family | ExposeMember"
+      },
+      "dofFbuf": {
+        "type": "System.ValueTuple`2<System.Single,System.Int32>",
+        "flags": "FamANDAssem | Family | ExposeMember"
+      },
+      "filterbuf": {
+        "type": "System.Int32",
+        "flags": "Private"
+      },
+      "fovbuf": {
+        "type": "System.Single",
+        "flags": "FamANDAssem | Family | ExposeMember"
+      },
+      "isUseDofbuf": {
+        "type": "System.Boolean",
+        "flags": "FamANDAssem | Family | ExposeMember"
+      }
+    },
+    "methods": {
+      ".ctor382293": {
+        "name": ".ctor",
+        "id": 382293,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName | RTSpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "CheckPlayerCameraActionType382278": {
+        "name": "CheckPlayerCameraActionType",
+        "id": 382278,
+        "flags": "Private | HideBySig",
+        "params": [
+          {
+            "name": "CheckId",
+            "type": "snow.camera.PlayerCameraActionCtrl.ActionId"
+          },
+          {
+            "name": "InterpolationEnable",
+            "type": "System.Boolean"
+          },
+          {
+            "name": "ActiveCameraEnable",
+            "type": "System.Boolean"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "ChoiceNowCamera382268": {
+        "name": "ChoiceNowCamera",
+        "id": 382268,
+        "flags": "Private | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.CameraManager.CameraType"
+        }
+      },
+      "CopyCameraParams382270": {
+        "name": "CopyCameraParams",
+        "id": 382270,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "OutputCamera",
+            "type": "snow.CameraManager.CameraType"
+          },
+          {
+            "name": "InputCamera",
+            "type": "snow.CameraManager.CameraType"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "DestroyIllegalCamera382288": {
+        "name": "DestroyIllegalCamera",
+        "id": 382288,
+        "flags": "Private | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "FinishStagingCamera382221": {
+        "name": "FinishStagingCamera",
+        "id": 382221,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "GetCameraComponent382269": {
+        "name": "GetCameraComponent",
+        "id": 382269,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "Type",
+            "type": "snow.CameraManager.CameraType"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "via.Camera"
+        }
+      },
+      "GetCameraDirectionVec382272": {
+        "name": "GetCameraDirectionVec",
+        "id": 382272,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "via.vec3"
+        }
+      },
+      "GetCameraParam382271": {
+        "name": "GetCameraParam",
+        "id": 382271,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "Type",
+            "type": "snow.CameraManager.CameraType"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "snow.CameraManager.CameraParam"
+        }
+      },
+      "GetCharacterBase382276": {
+        "name": "GetCharacterBase",
+        "id": 382276,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "Type",
+            "type": "snow.CameraManager.GameObjectType"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "snow.CharacterBase"
+        }
+      },
+      "GetEnemyAbsoluteSize382277": {
+        "name": "GetEnemyAbsoluteSize",
+        "id": 382277,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "CheckEnemy",
+            "type": "snow.enemy.EnemyCharacterBase"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Single"
+        }
+      },
+      "GetGameObject382273": {
+        "name": "GetGameObject",
+        "id": 382273,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "Type",
+            "type": "snow.CameraManager.GameObjectType"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "via.GameObject"
+        }
+      },
+      "GetGameProgress_GetOwl382226": {
+        "name": "GetGameProgress_GetOwl",
+        "id": 382226,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "GetPosAng382275": {
+        "name": "GetPosAng",
+        "id": 382275,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "Type",
+            "type": "snow.CameraManager.GameObjectType"
+          },
+          {
+            "flags": "Optional | HasDefault",
+            "name": "JointName",
+            "type": "System.String"
+          },
+          {
+            "flags": "Optional | HasDefault",
+            "name": "IsUseJointRotation",
+            "type": "System.Boolean"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.CameraUtility.PosAng"
+        }
+      },
+      "GetTransform382274": {
+        "name": "GetTransform",
+        "id": 382274,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "Type",
+            "type": "snow.CameraManager.GameObjectType"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "via.Transform"
+        }
+      },
+      "IsPlayerCameraOwlDressUp382279": {
+        "name": "IsPlayerCameraOwlDressUp",
+        "id": 382279,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "LoadPlayerCameraVec382218": {
+        "name": "LoadPlayerCameraVec",
+        "id": 382218,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "RegisterCameraTarget382209": {
+        "name": "RegisterCameraTarget",
+        "id": 382209,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "go",
+            "type": "via.GameObject"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "RequestActive382266": {
+        "name": "RequestActive",
+        "id": 382266,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "Type",
+            "type": "snow.CameraManager.CameraType"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "RequestChangeCamera382265": {
+        "name": "RequestChangeCamera",
+        "id": 382265,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "Type",
+            "type": "snow.CameraManager.CameraType"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "RequestEnemyStagingCamera382219": {
+        "name": "RequestEnemyStagingCamera",
+        "id": 382219,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "Type",
+            "type": "snow.CameraManager.EnemyStagingCameraType"
+          },
+          {
+            "name": "RefTargetEnemy",
+            "type": "snow.enemy.EnemyCharacterBase"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "RequestRoomServiceCamera382216": {
+        "name": "RequestRoomServiceCamera",
+        "id": 382216,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "Type",
+            "type": "snow.camera.FixedCamera.UserDataKind_RoomService"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "RequestSleep382267": {
+        "name": "RequestSleep",
+        "id": 382267,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "Type",
+            "type": "snow.CameraManager.CameraType"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "RequestStagingCamera382220": {
+        "name": "RequestStagingCamera",
+        "id": 382220,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "RefTarge",
+            "type": "snow.CharacterBase"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "SavePlayerCameraVec382217": {
+        "name": "SavePlayerCameraVec",
+        "id": 382217,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "SetDummyObjectParams382225": {
+        "name": "SetDummyObjectParams",
+        "id": 382225,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "Pos",
+            "type": "via.vec3"
+          },
+          {
+            "name": "EulerAngle",
+            "type": "via.vec3"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "SetFishingPointPopMarker382215": {
+        "name": "SetFishingPointPopMarker",
+        "id": 382215,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "RefPop",
+            "type": "snow.access.StageFacilityPopMarker"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "SetupPreviewCameraBehavior382290": {
+        "name": "SetupPreviewCameraBehavior",
+        "id": 382290,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "SoundCall_OnCameraBackPlayer382281": {
+        "name": "SoundCall_OnCameraBackPlayer",
+        "id": 382281,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "SoundCall_OnCameraForwardPlayer382280": {
+        "name": "SoundCall_OnCameraForwardPlayer",
+        "id": 382280,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "flags": "Optional | HasDefault",
+            "name": "Type",
+            "type": "snow.wwise.WwiseListenerManager.ListenerType"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "UnregisterCameraTarget382210": {
+        "name": "UnregisterCameraTarget",
+        "id": 382210,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "go",
+            "type": "via.GameObject"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "UpdateNowCamera382289": {
+        "name": "UpdateNowCamera",
+        "id": 382289,
+        "flags": "Private | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "add_Event_AfterAreaActivation_Village382251": {
+        "name": "add_Event_AfterAreaActivation_Village",
+        "id": 382251,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Action"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "add_Event_AfterMapActivation_Quest382255": {
+        "name": "add_Event_AfterMapActivation_Quest",
+        "id": 382255,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Action"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "add_Event_QuestPlayerLoadSyncAfter382259": {
+        "name": "add_Event_QuestPlayerLoadSyncAfter",
+        "id": 382259,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Action"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "add__Event_AfterAreaActivation_Village382249": {
+        "name": "add__Event_AfterAreaActivation_Village",
+        "id": 382249,
+        "flags": "Private | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Action"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "add__Event_AfterMapActivation_Quest382253": {
+        "name": "add__Event_AfterMapActivation_Quest",
+        "id": 382253,
+        "flags": "Private | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Action"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "add__Event_QuestPlayerLoadSyncAfter382257": {
+        "name": "add__Event_QuestPlayerLoadSyncAfter",
+        "id": 382257,
+        "flags": "Private | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Action"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "awake382261": {
+        "name": "awake",
+        "id": 382261,
+        "flags": "FamANDAssem | Family | Virtual | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "cbAfterAreaActivation_Village382282": {
+        "name": "cbAfterAreaActivation_Village",
+        "id": 382282,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "PrevAreaNo",
+            "type": "snow.stage.StageDef.AreaNoType"
+          },
+          {
+            "name": "CurrentAreaNo",
+            "type": "snow.stage.StageDef.AreaNoType"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "cbAfterMapActivation_Quest382284": {
+        "name": "cbAfterMapActivation_Quest",
+        "id": 382284,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "PrevMapNo",
+            "type": "snow.QuestMapManager.MapNoType"
+          },
+          {
+            "name": "CurrentMapNo",
+            "type": "snow.QuestMapManager.MapNoType"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "cbAfterMapActivation_Village382283": {
+        "name": "cbAfterMapActivation_Village",
+        "id": 382283,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "PrevAreaNo",
+            "type": "snow.stage.StageDef.AreaNoType"
+          },
+          {
+            "name": "CurrentAreaNo",
+            "type": "snow.stage.StageDef.AreaNoType"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "cbMarionette_FinalAttackPointMax382287": {
+        "name": "cbMarionette_FinalAttackPointMax",
+        "id": 382287,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "cbQuestEnd382286": {
+        "name": "cbQuestEnd",
+        "id": 382286,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "cbQuestPlayerLoadSyncAfter382285": {
+        "name": "cbQuestPlayerLoadSyncAfter",
+        "id": 382285,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "getFilterbuf382222": {
+        "name": "getFilterbuf",
+        "id": 382222,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.StmOptionDef.FilterOption"
+        }
+      },
+      "get_CameraTargetList382207": {
+        "name": "get_CameraTargetList",
+        "id": 382207,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Collections.Generic.List`1<via.GameObject>"
+        }
+      },
+      "get_CameraTargetLockObj382208": {
+        "name": "get_CameraTargetLockObj",
+        "id": 382208,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Object"
+        }
+      },
+      "get_CollisionParam382212": {
+        "name": "get_CollisionParam",
+        "id": 382212,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.CameraUserData_CollisionParam"
+        }
+      },
+      "get_DefaultParameter382211": {
+        "name": "get_DefaultParameter",
+        "id": 382211,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.CameraUserData_DefaultParameter"
+        }
+      },
+      "get_IsActiveDroneCamera382203": {
+        "name": "get_IsActiveDroneCamera",
+        "id": 382203,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "get_IsActiveFreeCamera382204": {
+        "name": "get_IsActiveFreeCamera",
+        "id": 382204,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "get_IsFastTravelDemo382235": {
+        "name": "get_IsFastTravelDemo",
+        "id": 382235,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "get_IsPlayerDie382239": {
+        "name": "get_IsPlayerDie",
+        "id": 382239,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "get_IsQuestStartDemo382233": {
+        "name": "get_IsQuestStartDemo",
+        "id": 382233,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "get_IsQuestStartOnline382243": {
+        "name": "get_IsQuestStartOnline",
+        "id": 382243,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "get_IsTentIn382241": {
+        "name": "get_IsTentIn",
+        "id": 382241,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "get_IsTransportNekotaku382237": {
+        "name": "get_IsTransportNekotaku",
+        "id": 382237,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "get_MarionetteCameraType382205": {
+        "name": "get_MarionetteCameraType",
+        "id": 382205,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.CameraManager.MarionetteType"
+        }
+      },
+      "get_NowCameraType382201": {
+        "name": "get_NowCameraType",
+        "id": 382201,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.CameraManager.CameraType"
+        }
+      },
+      "get_OldCameraType382202": {
+        "name": "get_OldCameraType",
+        "id": 382202,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.CameraManager.CameraType"
+        }
+      },
+      "get_OutlineColorData382213": {
+        "name": "get_OutlineColorData",
+        "id": 382213,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.CameraUserData_OutlineColor"
+        }
+      },
+      "get_PlayerWarpPosAngY382227": {
+        "name": "get_PlayerWarpPosAngY",
+        "id": 382227,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Tuple`2<via.vec3,System.Single>"
+        }
+      },
+      "get_RefCameraAdjustCollision382186": {
+        "name": "get_RefCameraAdjustCollision",
+        "id": 382186,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.CameraAdjustCollision"
+        }
+      },
+      "get_RefCameraAdjustHorizonOffset382197": {
+        "name": "get_RefCameraAdjustHorizonOffset",
+        "id": 382197,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.CameraAdjustHorizonOffset"
+        }
+      },
+      "get_RefCameraAdjustSlopeAngle382196": {
+        "name": "get_RefCameraAdjustSlopeAngle",
+        "id": 382196,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.CameraAdjustSlopeAngle"
+        }
+      },
+      "get_RefCameraDissolveStage382192": {
+        "name": "get_RefCameraDissolveStage",
+        "id": 382192,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.CameraDissolveStage"
+        }
+      },
+      "get_RefCameraFsmVariables382191": {
+        "name": "get_RefCameraFsmVariables",
+        "id": 382191,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.CameraFsmVariables"
+        }
+      },
+      "get_RefCameraInput382198": {
+        "name": "get_RefCameraInput",
+        "id": 382198,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.CameraInput"
+        }
+      },
+      "get_RefCameraInterpolation382194": {
+        "name": "get_RefCameraInterpolation",
+        "id": 382194,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.CameraInterpolation"
+        }
+      },
+      "get_RefCameraInterrupt382195": {
+        "name": "get_RefCameraInterrupt",
+        "id": 382195,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.CameraInterrupt"
+        }
+      },
+      "get_RefCameraLight382199": {
+        "name": "get_RefCameraLight",
+        "id": 382199,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "via.render.SpotLight"
+        }
+      },
+      "get_RefCameraParam_StaticData382189": {
+        "name": "get_RefCameraParam_StaticData",
+        "id": 382189,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.CameraParam_StaticData"
+        }
+      },
+      "get_RefCameraParam_UserData382190": {
+        "name": "get_RefCameraParam_UserData",
+        "id": 382190,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.CameraParam_UserData"
+        }
+      },
+      "get_RefCameraSituationCheck382188": {
+        "name": "get_RefCameraSituationCheck",
+        "id": 382188,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.CameraSituationCheck"
+        }
+      },
+      "get_RefCameraUIHelper382193": {
+        "name": "get_RefCameraUIHelper",
+        "id": 382193,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.CameraUIHelper"
+        }
+      },
+      "get_RefCameraVibration382187": {
+        "name": "get_RefCameraVibration",
+        "id": 382187,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.CameraVibration"
+        }
+      },
+      "get_RefDroneCameraBehavior382181": {
+        "name": "get_RefDroneCameraBehavior",
+        "id": 382181,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.DroneCamera"
+        }
+      },
+      "get_RefDummyObject382224": {
+        "name": "get_RefDummyObject",
+        "id": 382224,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "via.GameObject"
+        }
+      },
+      "get_RefFishingPointBehavior382214": {
+        "name": "get_RefFishingPointBehavior",
+        "id": 382214,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.stage.pop.FishingPoint"
+        }
+      },
+      "get_RefFixedCameraBehavior382177": {
+        "name": "get_RefFixedCameraBehavior",
+        "id": 382177,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.FixedCamera"
+        }
+      },
+      "get_RefFixedCameraFsmController382184": {
+        "name": "get_RefFixedCameraFsmController",
+        "id": 382184,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.CameraFsmController"
+        }
+      },
+      "get_RefFreeCameraBehavior382182": {
+        "name": "get_RefFreeCameraBehavior",
+        "id": 382182,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.FreeCameraBehavior"
+        }
+      },
+      "get_RefPhotoCameraBehavior382178": {
+        "name": "get_RefPhotoCameraBehavior",
+        "id": 382178,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.PhotoCamera"
+        }
+      },
+      "get_RefPhotoTextureControl382200": {
+        "name": "get_RefPhotoTextureControl",
+        "id": 382200,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.Test_PhotoTextureControl"
+        }
+      },
+      "get_RefPlayerCameraBehavior382176": {
+        "name": "get_RefPlayerCameraBehavior",
+        "id": 382176,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.PlayerCamera"
+        }
+      },
+      "get_RefPlayerCameraFsmController382183": {
+        "name": "get_RefPlayerCameraFsmController",
+        "id": 382183,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.CameraFsmController"
+        }
+      },
+      "get_RefPreviewCameraBehavior_Equip382180": {
+        "name": "get_RefPreviewCameraBehavior_Equip",
+        "id": 382180,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.PreviewCamera"
+        }
+      },
+      "get_RefPreviewCameraBehavior_Main382179": {
+        "name": "get_RefPreviewCameraBehavior_Main",
+        "id": 382179,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.PreviewCamera"
+        }
+      },
+      "get_RefTargetCameraManager382185": {
+        "name": "get_RefTargetCameraManager",
+        "id": 382185,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.TargetCameraManager"
+        }
+      },
+      "get_RequestTransition_Camera382229": {
+        "name": "get_RequestTransition_Camera",
+        "id": 382229,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.CameraManager.RequestTransitionToCamera"
+        }
+      },
+      "get_RequestTransition_Player382231": {
+        "name": "get_RequestTransition_Player",
+        "id": 382231,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.CameraManager.RequestTransitionToPlayer"
+        }
+      },
+      "get_SaveTargetEnemyPartsDataIndex382247": {
+        "name": "get_SaveTargetEnemyPartsDataIndex",
+        "id": 382247,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Int32"
+        }
+      },
+      "get_SaveTargetEnemyUniqueId382245": {
+        "name": "get_SaveTargetEnemyUniqueId",
+        "id": 382245,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Int32"
+        }
+      },
+      "get_SetLog382292": {
+        "name": "get_SetLog",
+        "id": 382292,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Action`2<snow.CameraManager.LogType,System.String>"
+        }
+      },
+      "get__RefDemoCameraBehavior382174": {
+        "name": "get__RefDemoCameraBehavior",
+        "id": 382174,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.DemoCamera"
+        }
+      },
+      "get__RefGameCameraBehavior382172": {
+        "name": "get__RefGameCameraBehavior",
+        "id": 382172,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.GameCamera"
+        }
+      },
+      "onDestroy382264": {
+        "name": "onDestroy",
+        "id": 382264,
+        "flags": "FamANDAssem | Family | Virtual | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "onPaused382291": {
+        "name": "onPaused",
+        "id": 382291,
+        "flags": "Private | HideBySig",
+        "params": [
+          {
+            "name": "pause",
+            "type": "System.Boolean"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "remove_Event_AfterAreaActivation_Village382252": {
+        "name": "remove_Event_AfterAreaActivation_Village",
+        "id": 382252,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Action"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "remove_Event_AfterMapActivation_Quest382256": {
+        "name": "remove_Event_AfterMapActivation_Quest",
+        "id": 382256,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Action"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "remove_Event_QuestPlayerLoadSyncAfter382260": {
+        "name": "remove_Event_QuestPlayerLoadSyncAfter",
+        "id": 382260,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Action"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "remove__Event_AfterAreaActivation_Village382250": {
+        "name": "remove__Event_AfterAreaActivation_Village",
+        "id": 382250,
+        "flags": "Private | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Action"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "remove__Event_AfterMapActivation_Quest382254": {
+        "name": "remove__Event_AfterMapActivation_Quest",
+        "id": 382254,
+        "flags": "Private | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Action"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "remove__Event_QuestPlayerLoadSyncAfter382258": {
+        "name": "remove__Event_QuestPlayerLoadSyncAfter",
+        "id": 382258,
+        "flags": "Private | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Action"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "setFilterbuf382223": {
+        "name": "setFilterbuf",
+        "id": 382223,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "filter",
+            "type": "snow.StmOptionDef.FilterOption"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_IsFastTravelDemo382236": {
+        "name": "set_IsFastTravelDemo",
+        "id": 382236,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Boolean"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_IsPlayerDie382240": {
+        "name": "set_IsPlayerDie",
+        "id": 382240,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Boolean"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_IsQuestStartDemo382234": {
+        "name": "set_IsQuestStartDemo",
+        "id": 382234,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Boolean"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_IsQuestStartOnline382244": {
+        "name": "set_IsQuestStartOnline",
+        "id": 382244,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Boolean"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_IsTentIn382242": {
+        "name": "set_IsTentIn",
+        "id": 382242,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Boolean"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_IsTransportNekotaku382238": {
+        "name": "set_IsTransportNekotaku",
+        "id": 382238,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Boolean"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_MarionetteCameraType382206": {
+        "name": "set_MarionetteCameraType",
+        "id": 382206,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "snow.CameraManager.MarionetteType"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_PlayerWarpPosAngY382228": {
+        "name": "set_PlayerWarpPosAngY",
+        "id": 382228,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Tuple`2<via.vec3,System.Single>"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_RequestTransition_Camera382230": {
+        "name": "set_RequestTransition_Camera",
+        "id": 382230,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "snow.CameraManager.RequestTransitionToCamera"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_RequestTransition_Player382232": {
+        "name": "set_RequestTransition_Player",
+        "id": 382232,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "snow.CameraManager.RequestTransitionToPlayer"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_SaveTargetEnemyPartsDataIndex382248": {
+        "name": "set_SaveTargetEnemyPartsDataIndex",
+        "id": 382248,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Int32"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_SaveTargetEnemyUniqueId382246": {
+        "name": "set_SaveTargetEnemyUniqueId",
+        "id": 382246,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Int32"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set__RefDemoCameraBehavior382175": {
+        "name": "set__RefDemoCameraBehavior",
+        "id": 382175,
+        "flags": "Private | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "snow.camera.DemoCamera"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set__RefGameCameraBehavior382173": {
+        "name": "set__RefGameCameraBehavior",
+        "id": 382173,
+        "flags": "Private | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "snow.GameCamera"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "start382262": {
+        "name": "start",
+        "id": 382262,
+        "flags": "FamANDAssem | Family | Virtual | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "update382263": {
+        "name": "update",
+        "id": 382263,
+        "flags": "FamANDAssem | Family | Virtual | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      }
+    }
+  },
+  "snow.QuestManager.Status": {
+    "parent": "System.Enum",
+    "flags": "NestedPublic | Sealed | LocalHeap | ManagedVTable",
+    "id": 82286,
+    "fields": {
+      "Failed": {
+        "type": "snow.QuestManager.Status",
+        "flags": "FamANDAssem | Family | Static | Literal",
+        "default": 4
+      },
+      "None": {
+        "type": "snow.QuestManager.Status",
+        "flags": "FamANDAssem | Family | Static | Literal",
+        "default": 0
+      },
+      "Play": {
+        "type": "snow.QuestManager.Status",
+        "flags": "FamANDAssem | Family | Static | Literal",
+        "default": 2
+      },
+      "Ready": {
+        "type": "snow.QuestManager.Status",
+        "flags": "FamANDAssem | Family | Static | Literal",
+        "default": 1
+      },
+      "Reset": {
+        "type": "snow.QuestManager.Status",
+        "flags": "FamANDAssem | Family | Static | Literal",
+        "default": 5
+      },
+      "Return": {
+        "type": "snow.QuestManager.Status",
+        "flags": "FamANDAssem | Family | Static | Literal",
+        "default": 7
+      },
+      "Success": {
+        "type": "snow.QuestManager.Status",
+        "flags": "FamANDAssem | Family | Static | Literal",
+        "default": 3
+      },
+      "SuccessSub": {
+        "type": "snow.QuestManager.Status",
+        "flags": "FamANDAssem | Family | Static | Literal",
+        "default": 6
+      },
+      "value__": {
+        "type": "System.Int32",
+        "flags": "FamANDAssem | Family | SpecialName | RTSpecialName | ExposeMember"
+      }
+    }
+  },
+  "snow.camera.TargetCameraManager": {
+    "parent": "snow.BehaviorRoot",
+    "flags": "Public | BeforeFieldInit | NativeCtor | ManagedVTable",
+    "id": 1139,
+    "fields": {
+      "_CameraAttribute_NoReset": {
+        "type": "System.Boolean",
+        "flags": "Private | ExposeMember"
+      },
+      "_CameraAttribute_NoTarget": {
+        "type": "System.Boolean",
+        "flags": "Private | ExposeMember"
+      },
+      "_CameraAttribute_UseLStick": {
+        "type": "System.Boolean",
+        "flags": "Private | ExposeMember"
+      },
+      "_GS_AdjustmentParam_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": false
+      },
+      "_GS_AttributeFlag_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": false
+      },
+      "_GS_ConfirmationParam_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": false
+      },
+      "_GS_End_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": true
+      },
+      "_GS_TestParam_": {
+        "type": "System.Boolean",
+        "flags": "Private | Static | Literal | ExposeMember",
+        "default": false
+      },
+      "_LastLockEmPartsDataIndex": {
+        "type": "System.Int32",
+        "flags": "Private | ExposeMember"
+      },
+      "_LastLockEmUniqueId": {
+        "type": "System.Int32",
+        "flags": "Private | ExposeMember"
+      },
+      "_OptionMenuCameraType": {
+        "type": "snow.camera.TargetCameraManager.TargetCameraType",
+        "flags": "Private | ExposeMember"
+      },
+      "_RefTargetCameraList": {
+        "type": "snow.camera.TargetCamera_Base[]",
+        "flags": "Private | ExposeMember"
+      },
+      "_TargetCameraType": {
+        "type": "snow.camera.TargetCameraManager.TargetCameraType",
+        "flags": "Private | ExposeMember"
+      }
+    },
+    "methods": {
+      ".ctor396377": {
+        "name": ".ctor",
+        "id": 396377,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName | RTSpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "CalcAddRotation396367": {
+        "name": "CalcAddRotation",
+        "id": 396367,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "AddRot",
+            "type": "via.vec2"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "via.vec2"
+        }
+      },
+      "CalcTurnAngXTarget396368": {
+        "name": "CalcTurnAngXTarget",
+        "id": 396368,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "Target",
+            "type": "System.Single"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Single"
+        }
+      },
+      "ChangeTargetCamera396357": {
+        "name": "ChangeTargetCamera",
+        "id": 396357,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "Type",
+            "type": "snow.camera.TargetCameraManager.TargetCameraType"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "ChangeTargetEnemy396358": {
+        "name": "ChangeTargetEnemy",
+        "id": 396358,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "NewTarget",
+            "type": "snow.enemy.EnemyCharacterBase"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "Debug_DrawInfo396372": {
+        "name": "Debug_DrawInfo",
+        "id": 396372,
+        "flags": "Private | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "Debug_DrawTargetCursor396373": {
+        "name": "Debug_DrawTargetCursor",
+        "id": 396373,
+        "flags": "Private | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "GetCameraResetParam396369": {
+        "name": "GetCameraResetParam",
+        "id": 396369,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Tuple`4<System.Single,System.Single,System.Nullable`1<System.Single>,System.Nullable`1<System.Single>>"
+        }
+      },
+      "GetOptionMenuCameraType396356": {
+        "name": "GetOptionMenuCameraType",
+        "id": 396356,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.TargetCameraManager.TargetCameraType"
+        }
+      },
+      "GetTargetCameraType396355": {
+        "name": "GetTargetCameraType",
+        "id": 396355,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.TargetCameraManager.TargetCameraType"
+        }
+      },
+      "GetTargetCursorPos396364": {
+        "name": "GetTargetCursorPos",
+        "id": 396364,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Nullable`1<via.vec3>"
+        }
+      },
+      "GetTargetEnemy396361": {
+        "name": "GetTargetEnemy",
+        "id": 396361,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.enemy.EnemyCharacterBase"
+        }
+      },
+      "GetTargetEnemyList396362": {
+        "name": "GetTargetEnemyList",
+        "id": 396362,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "flags": "Optional | HasDefault",
+            "name": "copyList",
+            "type": "System.Boolean"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Collections.Generic.List`1<snow.camera.TargetCameraManager.TargetEnemyList>"
+        }
+      },
+      "GetTargetEnemyTargetPossibleType396360": {
+        "name": "GetTargetEnemyTargetPossibleType",
+        "id": 396360,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.TargetCameraManager.TargetPossibleType"
+        }
+      },
+      "GetTargetPartsDataIndex396365": {
+        "name": "GetTargetPartsDataIndex",
+        "id": 396365,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Int32"
+        }
+      },
+      "GetTargetPosition396363": {
+        "name": "GetTargetPosition",
+        "id": 396363,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Nullable`1<via.vec3>"
+        }
+      },
+      "InitAllCameraParam396354": {
+        "name": "InitAllCameraParam",
+        "id": 396354,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "IsAnyTargetCameraType396374": {
+        "name": "IsAnyTargetCameraType",
+        "id": 396374,
+        "flags": "FamANDAssem | Family | Static | HideBySig",
+        "params": [
+          {
+            "name": "type",
+            "type": "snow.camera.TargetCameraManager.TargetCameraType"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "SetTargetPartsDataIndex396366": {
+        "name": "SetTargetPartsDataIndex",
+        "id": 396366,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "Index",
+            "type": "System.Int32"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "UnlockTargetEnemy396359": {
+        "name": "UnlockTargetEnemy",
+        "id": 396359,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "UpdateCameraReset396370": {
+        "name": "UpdateCameraReset",
+        "id": 396370,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "RefPlayerObj",
+            "type": "via.GameObject"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "snow.camera.PlayerCamera.ResetState"
+        }
+      },
+      "UpdateChangeTarget396371": {
+        "name": "UpdateChangeTarget",
+        "id": 396371,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "RefPlayerObj",
+            "type": "via.GameObject"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "get_CameraAttribute_NoReset396348": {
+        "name": "get_CameraAttribute_NoReset",
+        "id": 396348,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "get_CameraAttribute_NoTarget396350": {
+        "name": "get_CameraAttribute_NoTarget",
+        "id": 396350,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "get_CameraAttribute_UseLStick396352": {
+        "name": "get_CameraAttribute_UseLStick",
+        "id": 396352,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "set_CameraAttribute_NoReset396349": {
+        "name": "set_CameraAttribute_NoReset",
+        "id": 396349,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Boolean"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_CameraAttribute_NoTarget396351": {
+        "name": "set_CameraAttribute_NoTarget",
+        "id": 396351,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Boolean"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_CameraAttribute_UseLStick396353": {
+        "name": "set_CameraAttribute_UseLStick",
+        "id": 396353,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Boolean"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "start396375": {
+        "name": "start",
+        "id": 396375,
+        "flags": "FamANDAssem | Family | Virtual | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "update396376": {
+        "name": "update",
+        "id": 396376,
+        "flags": "FamANDAssem | Family | Virtual | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      }
+    }
+  },
+  "snow.eventcut.EventManager": {
+    "parent": "snow.SnowSingletonBehaviorRoot`1<snow.eventcut.EventManager>",
+    "flags": "Public | Sealed | BeforeFieldInit | NativeCtor | ManagedVTable",
+    "id": 35843,
+    "fields": {
+      "<CachedAreaNo>k__BackingField": {
+        "type": "snow.stage.StageDef.AreaNoType",
+        "flags": "Private"
+      },
+      "<CachedInGameTime>k__BackingField": {
+        "type": "snow.stage.StageTimeChange.StageTime",
+        "flags": "Private"
+      },
+      "<EnabledCutsceneHandle_Internal>k__BackingField": {
+        "type": "System.Boolean",
+        "flags": "Private"
+      },
+      "<LoadHandlerStack>k__BackingField": {
+        "type": "snow.eventcut.EventcutHandler[]",
+        "flags": "Private | InitOnly"
+      },
+      "<OtomoCreateDataSlots>k__BackingField": {
+        "type": "snow.otomo.OtomoCreateData[]",
+        "flags": "Private | InitOnly"
+      },
+      "<Rpc>k__BackingField": {
+        "type": "via.network.RemoteProcedure",
+        "flags": "Private"
+      },
+      "MaxLoadEvent": {
+        "type": "System.Int32",
+        "flags": "Private | Static | Literal",
+        "default": 4
+      },
+      "_ConfigList": {
+        "type": "snow.eventcut.UniqueEventConfigDataList",
+        "flags": "Private | ExposeMember"
+      },
+      "_EventEnemyPartsEnables": {
+        "type": "System.Collections.Generic.List`1<snow.eventcut.EventManager.EventEnemyPartsEnable>",
+        "flags": "FamANDAssem | Family | ExposeMember"
+      },
+      "_ProgressDemoDrawShadowIDList": {
+        "type": "snow.eventcut.UniqueEventProgressDemoDrawShadowIDList",
+        "flags": "Private | ExposeMember"
+      },
+      "_SlaveRestaurantEventFlowManager": {
+        "type": "snow.eventcut.SlaveRestaurantEventFlowManager",
+        "flags": "Private | ExposeMember"
+      }
+    },
+    "methods": {
+      ".ctor623136": {
+        "name": ".ctor",
+        "id": 623136,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName | RTSpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "<setupOtomoCreateData>g__core|54_0623137": {
+        "name": "<setupOtomoCreateData>g__core|54_0",
+        "id": 623137,
+        "flags": "Private | FamANDAssem | Static | HideBySig",
+        "params": [
+          {
+            "name": "self",
+            "type": "snow.otomo.OtomoCreateData"
+          },
+          {
+            "name": "other",
+            "type": "snow.otomo.OtomoCreateData"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "snow.otomo.OtomoCreateData"
+        }
+      },
+      "IsTurnDemo623128": {
+        "name": "IsTurnDemo",
+        "id": 623128,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [
+          {
+            "name": "eventId",
+            "type": "snow.eventcut.EventId"
+          },
+          {
+            "name": "roleName",
+            "type": "System.String"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "getConfigData623124": {
+        "name": "getConfigData",
+        "id": 623124,
+        "flags": "FamANDAssem | Family | Static | HideBySig",
+        "params": [
+          {
+            "name": "id",
+            "type": "snow.eventcut.EventId"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "snow.eventcut.UniqueEventConfigData"
+        }
+      },
+      "getOtomoCreateData623126": {
+        "name": "getOtomoCreateData",
+        "id": 623126,
+        "flags": "FamANDAssem | Family | Static | HideBySig",
+        "params": [
+          {
+            "name": "slot",
+            "type": "snow.eventcut.EventOtomoSlot"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "snow.otomo.OtomoCreateData"
+        }
+      },
+      "get_CachedAreaNo623106": {
+        "name": "get_CachedAreaNo",
+        "id": 623106,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.stage.StageDef.AreaNoType"
+        }
+      },
+      "get_CachedInGameTime623108": {
+        "name": "get_CachedInGameTime",
+        "id": 623108,
+        "flags": "Private | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.stage.StageTimeChange.StageTime"
+        }
+      },
+      "get_ConfigList623111": {
+        "name": "get_ConfigList",
+        "id": 623111,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.eventcut.UniqueEventConfigDataList"
+        }
+      },
+      "get_EnabledCutsceneHandle623105": {
+        "name": "get_EnabledCutsceneHandle",
+        "id": 623105,
+        "flags": "FamANDAssem | Family | Static | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "get_EnabledCutsceneHandle_Internal623103": {
+        "name": "get_EnabledCutsceneHandle_Internal",
+        "id": 623103,
+        "flags": "Private | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "get_HoldingHandler623099": {
+        "name": "get_HoldingHandler",
+        "id": 623099,
+        "flags": "FamANDAssem | Family | Static | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "get_LoadHandlerStack623110": {
+        "name": "get_LoadHandlerStack",
+        "id": 623110,
+        "flags": "Private | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.eventcut.EventcutHandler[]"
+        }
+      },
+      "get_OtomoCreateDataSlots623113": {
+        "name": "get_OtomoCreateDataSlots",
+        "id": 623113,
+        "flags": "Private | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.otomo.OtomoCreateData[]"
+        }
+      },
+      "get_Playing623101": {
+        "name": "get_Playing",
+        "id": 623101,
+        "flags": "FamANDAssem | Family | Static | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "get_PlayingOrCheckScene623102": {
+        "name": "get_PlayingOrCheckScene",
+        "id": 623102,
+        "flags": "FamANDAssem | Family | Static | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "get_ProgressDemoDrawShadowIDList623112": {
+        "name": "get_ProgressDemoDrawShadowIDList",
+        "id": 623112,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.eventcut.UniqueEventProgressDemoDrawShadowIDList"
+        }
+      },
+      "get_ReadyToPlay623100": {
+        "name": "get_ReadyToPlay",
+        "id": 623100,
+        "flags": "FamANDAssem | Family | Static | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Boolean"
+        }
+      },
+      "get_Rpc623114": {
+        "name": "get_Rpc",
+        "id": 623114,
+        "flags": "Private | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "via.network.RemoteProcedure"
+        }
+      },
+      "get_SlaveRestaurantEventFlowManager623116": {
+        "name": "get_SlaveRestaurantEventFlowManager",
+        "id": 623116,
+        "flags": "Private | HideBySig | SpecialName",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "snow.eventcut.SlaveRestaurantEventFlowManager"
+        }
+      },
+      "onDestroy623119": {
+        "name": "onDestroy",
+        "id": 623119,
+        "flags": "FamANDAssem | Family | Virtual | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "onReceived623133": {
+        "name": "onReceived",
+        "id": 623133,
+        "flags": "Private | HideBySig",
+        "params": [
+          {
+            "name": "packet",
+            "type": "snow.eventcut.EventManager.NotifyPlayRestaurantEventPacket"
+          },
+          {
+            "name": "src_idx",
+            "type": "System.Int32"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "onReceived623135": {
+        "name": "onReceived",
+        "id": 623135,
+        "flags": "Private | HideBySig",
+        "params": [
+          {
+            "name": "packet",
+            "type": "snow.eventcut.EventManager.NotifyEndRestaurantEventPacket"
+          },
+          {
+            "name": "src_idx",
+            "type": "System.Int32"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "postprocessPlayEvent623123": {
+        "name": "postprocessPlayEvent",
+        "id": 623123,
+        "flags": "FamANDAssem | Family | Static | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "preprocessPlayEvent623122": {
+        "name": "preprocessPlayEvent",
+        "id": 623122,
+        "flags": "FamANDAssem | Family | Static | HideBySig",
+        "params": [
+          {
+            "flags": "Optional | HasDefault",
+            "name": "mix",
+            "type": "snow.wwise.WwiseMixManager.Mix"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "removeLoadHandler623129": {
+        "name": "removeLoadHandler",
+        "id": 623129,
+        "flags": "Private | HideBySig",
+        "params": [
+          {
+            "name": "handler",
+            "type": "snow.eventcut.EventcutHandler"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "requestLoadEventScene623121": {
+        "name": "requestLoadEventScene",
+        "id": 623121,
+        "flags": "FamANDAssem | Family | Static | HideBySig",
+        "params": [
+          {
+            "name": "query",
+            "type": "snow.eventcut.EventLoadQuery"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "snow.eventcut.EventcutHandler"
+        }
+      },
+      "requestLoadGalleryScene623120": {
+        "name": "requestLoadGalleryScene",
+        "id": 623120,
+        "flags": "FamANDAssem | Family | Static | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "via.Folder"
+        }
+      },
+      "rollbackWorldTime623130": {
+        "name": "rollbackWorldTime",
+        "id": 623130,
+        "flags": "Private | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "sendNotifyEndRestaurantEvent623134": {
+        "name": "sendNotifyEndRestaurantEvent",
+        "id": 623134,
+        "flags": "FamANDAssem | Family | Static | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "sendNotifyPlayRetaurantEvent623132": {
+        "name": "sendNotifyPlayRetaurantEvent",
+        "id": 623132,
+        "flags": "FamANDAssem | Family | Static | HideBySig",
+        "params": [
+          {
+            "name": "query",
+            "type": "snow.eventcut.EventLoadQuery"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "setEventEnemyPartsEnable623131": {
+        "name": "setEventEnemyPartsEnable",
+        "id": 623131,
+        "flags": "FamANDAssem | Family | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "setOtomoCreateData623125": {
+        "name": "setOtomoCreateData",
+        "id": 623125,
+        "flags": "FamANDAssem | Family | Static | HideBySig",
+        "params": [
+          {
+            "name": "slot",
+            "type": "snow.eventcut.EventOtomoSlot"
+          },
+          {
+            "name": "data",
+            "type": "snow.otomo.OtomoCreateData"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_CachedAreaNo623107": {
+        "name": "set_CachedAreaNo",
+        "id": 623107,
+        "flags": "FamANDAssem | Family | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "snow.stage.StageDef.AreaNoType"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_CachedInGameTime623109": {
+        "name": "set_CachedInGameTime",
+        "id": 623109,
+        "flags": "Private | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "snow.stage.StageTimeChange.StageTime"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_EnabledCutsceneHandle_Internal623104": {
+        "name": "set_EnabledCutsceneHandle_Internal",
+        "id": 623104,
+        "flags": "Private | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "System.Boolean"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "set_Rpc623115": {
+        "name": "set_Rpc",
+        "id": 623115,
+        "flags": "Private | HideBySig | SpecialName",
+        "params": [
+          {
+            "name": "value",
+            "type": "via.network.RemoteProcedure"
+          }
+        ],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "setupOtomoCreateData623127": {
+        "name": "setupOtomoCreateData",
+        "id": 623127,
+        "flags": "FamANDAssem | Family | Static | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "start623117": {
+        "name": "start",
+        "id": 623117,
+        "flags": "FamANDAssem | Family | Virtual | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      },
+      "update623118": {
+        "name": "update",
+        "id": 623118,
+        "flags": "FamANDAssem | Family | Virtual | HideBySig",
+        "params": [],
+        "returns": {
+          "name": "",
+          "type": "System.Void"
+        }
+      }
+    }
+  }
+}

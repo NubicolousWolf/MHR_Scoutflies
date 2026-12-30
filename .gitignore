@@ -1,0 +1,15 @@
+# Large external game dump
+il2cpp_dump.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime logs and local user configs
+*.log
+*_config.json
+
+# OS clutter
+.DS_Store
+Thumbs.db
